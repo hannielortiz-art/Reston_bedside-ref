@@ -149,6 +149,8 @@ from html import escape as _e
 MAPF = sys.argv[4] if len(sys.argv) > 4 else os.path.join(os.path.dirname(os.path.abspath(data)), 'rpol_map.json')
 RMAP = {k: v for k, v in json.load(open(MAPF, encoding='utf-8')).items() if not k.startswith('_')}
 PBY = {x['id']: x for x in D['policies']}
+FTF = os.path.join(os.path.dirname(os.path.abspath(data)), 'policies_fulltext.json')
+FT = json.load(open(FTF, encoding='utf-8')) if os.path.exists(FTF) else {}
 def rpbox(ids):
     h = '<div class="rpiv"><p class="rpivh">Reston policy</p>'
     for i in ids:
@@ -163,6 +165,7 @@ def rpbox(ids):
               ''.join('<span class="rpchip">' + c + '</span>' for c in chips) + '</span></summary><ul>' +
               ''.join('<li>' + _e(k) + '</li>' for k in x['key_points']) + '</ul>' +
               ('<p class="rpivo"><strong>Open question:</strong> ' + _e(x['open_item']) + '</p>' if x.get('open_item') else '') +
+              ('<details class="rpft" data-id="' + _e(i) + '"><summary>Full text (scanned)</summary><div class="rpftb"></div></details>' if i in FT else '') +
               '<p><a class="rpres" href="#/policies" data-go="policies" data-q="' + _e(x['title']) + '">Open in Reston policies</a></p></details>')
     return h + '</div>'
 placed = 0
@@ -180,6 +183,35 @@ s = s.replace('</style>\n<meta name="robots"', '.rpiv{border:1px solid #7da292;b
     'details.rpivp{margin:4px 0;border-top:1px solid rgba(125,162,146,.5)}details.rpivp summary{cursor:pointer;padding:6px 0}'
     '.rpivm{display:block;font-size:.78em;opacity:.85}.rpivm .rpchip{margin-left:6px}.rpivo{font-size:.9em}</style>\n<meta name="robots"', 1)
 print('book boxes', placed)
+# 12. Full policy text (Hanniel, 12/05: "as much text from the original policies as possible"). OCR of the scans,
+#     from make_fulltext.py; shown on demand under each policy on the Reston policies page and in the book boxes.
+if FT:
+    rep("        '<ul>' + p.key_points.map((k) => '<li>' + mk(k) + '</li>').join('') + '</ul></details>';",
+        "        '<ul>' + p.key_points.map((k) => '<li>' + mk(k) + '</li>').join('') + '</ul>' + (rpolFT()[p.id] ? '<details class=\"rpft\" data-id=\"' + esc(p.id) + '\"' + (ftHit ? ' open' : '') + '><summary>Full text (scanned)' + (ftHit ? ' &middot; your search is in here' : '') + '</summary><div class=\"rpftb\"></div></details>' : '') + '</details>';")
+    rep("      const hay = (p.title + ' ' + p.id + ' ' + p.category + ' ' + p.key_points.join(' ') + ' ' + (p.open_item || '')).toLowerCase();\n      for (const w of terms) if (hay.indexOf(w) < 0) return;",
+        "      const hay = (p.title + ' ' + p.id + ' ' + p.category + ' ' + p.key_points.join(' ') + ' ' + (p.open_item || '')).toLowerCase();\n      let ftHit = false;\n      for (const w of terms) if (hay.indexOf(w) < 0) { if (fts && (rpolFT()[p.id] || '').toLowerCase().indexOf(w) >= 0) ftHit = true; else return; }")
+    rep("    const cv = ($('#rpc') || {}).value || '', fo",
+        "    const fts = ($('#rpf') || {}).checked !== false;\n    const cv = ($('#rpc') || {}).value || '', fo")
+    rep("<label><input id=\"rpn\" type=\"checkbox\"> Current only</label></div>' +",
+        "<label><input id=\"rpn\" type=\"checkbox\"> Current only</label><label><input id=\"rpf\" type=\"checkbox\" checked> Search full text</label></div>' +")
+    rep("  function rpolList() {", r"""  let RPFT = null;
+  function rpolFT() { if (!RPFT) { const el = document.getElementById('rpolft'); RPFT = el ? JSON.parse(el.textContent) : {}; } return RPFT; }
+  function rpftFill(d) {
+    const t = rpolFT()[d.dataset.id] || '', b = d.querySelector('.rpftb'); if (!b) return;
+    const qv = (($('#rpq') || {}).value || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const mk = (x) => { x = esc(x); qv.forEach((w) => { const re = new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'); x = x.replace(re, '<mark class="hit">$1</mark>'); }); return x; };
+    b.innerHTML = '<p class="rpftn">Machine-read from the paper scans, so expect some misread words and numbers, and tables that read out of order. Approval signatures are left out. Check anything important against the current policy.</p>' +
+      t.split(/\n\s*\n/).map((para) => '<p>' + para.split('\n').map(mk).join('<br>') + '</p>').join('');
+    d.dataset.done = '1';
+  }
+  document.addEventListener('toggle', (e) => { const d = e.target; if (d && d.classList && d.classList.contains('rpft') && d.open && !d.dataset.done) rpftFill(d); }, true);
+  document.addEventListener('change', (e) => { if (e.target && e.target.id === 'rpf') rpolList(); });
+  function rpolList() {""")
+    i = s.rfind('<script>')
+    s = s[:i] + '<script id="rpolft" type="application/json">' + json.dumps(FT, ensure_ascii=False).replace('</', '<\\/') + '</script>\n' + s[i:]
+    s = s.replace('</style>\n<meta name="robots"', 'details.rpft{margin:6px 0 8px;border:1px dashed rgba(125,162,146,.9);border-radius:8px;padding:0 10px}details.rpft summary{cursor:pointer;padding:6px 0;font-weight:700}'
+        '.rpftb{font-size:.92em;line-height:1.5;overflow-wrap:anywhere}.rpftn{font-size:.85em;opacity:.85;font-style:italic}</style>\n<meta name="robots"', 1)
+    print('full text', len(FT))
 open(out, 'w', encoding='utf-8').write(s)
 man = os.path.join(os.path.dirname(os.path.abspath(out)), 'manifest.webmanifest')
 if os.path.exists(man):
