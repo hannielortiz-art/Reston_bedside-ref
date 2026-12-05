@@ -83,5 +83,13 @@ data_tag = '<script id="rpol" type="application/json">' + json.dumps(D, ensure_a
 rep('</head>', CSS + '\n<meta name="robots" content="noindex, nofollow">\n</head>')
 i = s.rfind('<script>')
 s = s[:i] + data_tag + '\n' + s[i:]
+# 7. app name: "Reston Bedside Ref" everywhere the app names itself (not "Bedside Reference" in the book title)
+import re, os
+s = re.sub(r'(?<!Reston )Bedside Ref(?!erence)', 'Reston Bedside Ref', s)
 open(out, 'w', encoding='utf-8').write(s)
+man = os.path.join(os.path.dirname(os.path.abspath(out)), 'manifest.webmanifest')
+if os.path.exists(man):
+    M = json.load(open(man, encoding='utf-8'))
+    M['name'] = 'Reston Bedside Ref: Orientation to CCRN'; M['short_name'] = 'Reston Bedside Ref'
+    json.dump(M, open(man, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 print('ok', len(s), D.get('count'))
