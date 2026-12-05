@@ -86,10 +86,24 @@ s = s[:i] + data_tag + '\n' + s[i:]
 # 7. app name: "Reston Bedside Ref" everywhere the app names itself (not "Bedside Reference" in the book title)
 import re, os
 s = re.sub(r'(?<!Reston )Bedside Ref(?!erence)', 'Reston Bedside Ref', s)
+# 8. HCA Virginia colors, sampled from the HCAVa logo Hanniel sent (12/05): navy #163c75, rust #b14e2d, sage #7da292.
+# Rust passes 4.5:1 on white for text; sage is only used for light fills and borders (too light for text).
+NAVY, NAVY_D, RUST, RUST_D = '#163c75', '#0e284f', '#b14e2d', '#8a3a20'
+for a, b in [('--chrome: #8c2f3f', '--chrome: ' + NAVY), ('--chrome: #5a1d28', '--chrome: ' + NAVY_D),
+             ('<meta name="theme-color" content="#8c2f3f">', '<meta name="theme-color" content="' + NAVY + '">'),
+             ("dark ? '#5a1d28' : '#8c2f3f'", "dark ? '" + NAVY_D + "' : '" + NAVY + "'"),
+             ('background: #e9eef3; color: #8c2f3f', 'background: #e9eef3; color: ' + NAVY),
+             ('#bartitle .n { background: #fff; color: #8c2f3f', '#bartitle .n { background: #fff; color: ' + NAVY)]:
+    assert s.count(a) >= 1, a
+    s = s.replace(a, b)
+for a, b in [('#8c2f3f', RUST), ('#6b1f2c', RUST_D), ('#5a1d28', NAVY_D), ('#234a63', NAVY), ('#1f3d52', NAVY),
+             ('#e8c6cc', '#baccc4'), ('#dcb3ba', '#e2b3a2'), ('#e4c0c7', '#c5d6ce'), ('#f7ecee', '#eef3f1'),
+             ('#fbf4f5', '#f6f9f7'), ('#f5e9eb', '#e8f0ec'), ('#eadfe1', '#e3e8e5'), ('#f3e6e8', '#e3ece8')]:
+    s = re.sub(a, b, s, flags=re.I)
 open(out, 'w', encoding='utf-8').write(s)
 man = os.path.join(os.path.dirname(os.path.abspath(out)), 'manifest.webmanifest')
 if os.path.exists(man):
     M = json.load(open(man, encoding='utf-8'))
-    M['name'] = 'Reston Bedside Ref: Orientation to CCRN'; M['short_name'] = 'Reston Bedside Ref'
+    M['name'] = 'Reston Bedside Ref: Orientation to CCRN'; M['short_name'] = 'Reston Bedside Ref'; M['theme_color'] = M['background_color'] = '#163c75'
     json.dump(M, open(man, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 print('ok', len(s), D.get('count'))
