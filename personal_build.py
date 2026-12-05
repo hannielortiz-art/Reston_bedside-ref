@@ -189,19 +189,31 @@ if FT:
     rep("        '<ul>' + p.key_points.map((k) => '<li>' + mk(k) + '</li>').join('') + '</ul></details>';",
         "        '<ul>' + p.key_points.map((k) => '<li>' + mk(k) + '</li>').join('') + '</ul>' + (rpolFT()[p.id] ? '<details class=\"rpft\" data-id=\"' + esc(p.id) + '\"' + (ftHit ? ' open' : '') + '><summary>Full text (scanned)' + (ftHit ? ' &middot; your search is in here' : '') + '</summary><div class=\"rpftb\"></div></details>' : '') + '</details>';")
     rep("      const hay = (p.title + ' ' + p.id + ' ' + p.category + ' ' + p.key_points.join(' ') + ' ' + (p.open_item || '')).toLowerCase();\n      for (const w of terms) if (hay.indexOf(w) < 0) return;",
-        "      const hay = (p.title + ' ' + p.id + ' ' + p.category + ' ' + p.key_points.join(' ') + ' ' + (p.open_item || '')).toLowerCase();\n      let ftHit = false;\n      for (const w of terms) if (hay.indexOf(w) < 0) { if (fts && (rpolFT()[p.id] || '').toLowerCase().indexOf(w) >= 0) ftHit = true; else return; }")
+        "      const hay = (p.title + ' ' + p.id + ' ' + p.category + ' ' + p.key_points.join(' ') + ' ' + (p.open_item || '')).toLowerCase();\n      let ftHit = false;\n      for (const w of terms) if (hay.indexOf(w) < 0) { if (fts && ftText(p.id).toLowerCase().indexOf(w) >= 0) ftHit = true; else return; }")
     rep("    const cv = ($('#rpc') || {}).value || '', fo",
         "    const fts = ($('#rpf') || {}).checked !== false;\n    const cv = ($('#rpc') || {}).value || '', fo")
     rep("<label><input id=\"rpn\" type=\"checkbox\"> Current only</label></div>' +",
         "<label><input id=\"rpn\" type=\"checkbox\"> Current only</label><label><input id=\"rpf\" type=\"checkbox\" checked> Search full text</label></div>' +")
     rep("  function rpolList() {", r"""  let RPFT = null;
   function rpolFT() { if (!RPFT) { const el = document.getElementById('rpolft'); RPFT = el ? JSON.parse(el.textContent) : {}; } return RPFT; }
+  function ftText(id) { const v = rpolFT()[id]; if (!v) return ''; if (typeof v === 'string') return v; return v.map((b) => b.tb ? b.tb.map((r) => r.join(' ')).join(' ') : (b.m ? b.m + ' ' : '') + (b.h || b.p || b.li || '')).join('\n'); }
   function rpftFill(d) {
-    const t = rpolFT()[d.dataset.id] || '', b = d.querySelector('.rpftb'); if (!b) return;
+    const v = rpolFT()[d.dataset.id] || '', b = d.querySelector('.rpftb'); if (!b) return;
     const qv = (($('#rpq') || {}).value || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
     const mk = (x) => { x = esc(x); qv.forEach((w) => { const re = new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'); x = x.replace(re, '<mark class="hit">$1</mark>'); }); return x; };
-    b.innerHTML = '<p class="rpftn">Machine-read from the paper scans, so expect some misread words and numbers, and tables that read out of order. Approval signatures are left out. Check anything important against the current policy.</p>' +
-      t.split(/\n\s*\n/).map((para) => '<p>' + para.split('\n').map(mk).join('<br>') + '</p>').join('');
+    const BUL = /^[*•°®+»«·◦▪o\-–]$/;
+    let h = '<p class="rpftn">Machine-read from the paper scans and laid out to follow the printed page: headings, numbered steps, indents and two-column tables. Expect some misread words, especially where the COPY watermark crosses the text. Approval signatures are left out. Check anything important against the current policy.</p>';
+    if (typeof v === 'string') h += v.split(/\n\s*\n/).map((para) => '<p>' + para.split('\n').map(mk).join('<br>') + '</p>').join('');
+    else v.forEach((x) => {
+      const ind = 'margin-left:' + (1.6 * (x.i || 0)) + 'em';
+      if (x.h) h += '<p class="rpfh">' + mk(x.h) + '</p>';
+      else if (x.li != null) h += '<div class="rpfli" style="' + ind + '"><span class="rpfm">' + (BUL.test(x.m) ? '&bull;' : esc(x.m)) + '</span><span>' + mk(x.li) + '</span></div>';
+      else if (x.tb) {
+        const head = x.tb.length && /procedure|steps|key points|rationale/i.test(x.tb[0].join(' ')) && x.tb[0].join(' ').length < 60;
+        h += '<div class="rpftw"><table class="rpftt c2' + (x.g ? ' rpftg' : '') + '">' + x.tb.map((r, k) => { const c = head && k === 0 ? 'th' : 'td'; return '<tr>' + r.map((cl) => '<' + c + '>' + mk(cl) + '</' + c + '>').join('') + '</tr>'; }).join('') + '</table></div>';
+      } else if (x.p) h += '<p style="' + ind + '">' + mk(x.p) + '</p>';
+    });
+    b.innerHTML = h;
     d.dataset.done = '1';
   }
   document.addEventListener('toggle', (e) => { const d = e.target; if (d && d.classList && d.classList.contains('rpft') && d.open && !d.dataset.done) rpftFill(d); }, true);
@@ -210,7 +222,10 @@ if FT:
     i = s.rfind('<script>')
     s = s[:i] + '<script id="rpolft" type="application/json">' + json.dumps(FT, ensure_ascii=False).replace('</', '<\\/') + '</script>\n' + s[i:]
     s = s.replace('</style>\n<meta name="robots"', 'details.rpft{margin:6px 0 8px;border:1px dashed rgba(125,162,146,.9);border-radius:8px;padding:0 10px}details.rpft summary{cursor:pointer;padding:6px 0;font-weight:700}'
-        '.rpftb{font-size:.92em;line-height:1.5;overflow-wrap:anywhere}.rpftn{font-size:.85em;opacity:.85;font-style:italic}</style>\n<meta name="robots"', 1)
+        '.rpftb{font-size:.92em;line-height:1.5;overflow-wrap:anywhere}.rpftb p{margin:.35em 0}.rpfh{font-weight:800;margin-top:.9em!important;letter-spacing:.02em}'
+        '.rpfli{display:flex;gap:.5em;margin:.25em 0}.rpfm{flex:0 0 1.9em;text-align:right;font-weight:600}'
+        '.rpftw{overflow-x:auto;margin:.5em 0}.rpftt{border-collapse:collapse;width:100%;table-layout:fixed;font-size:.95em}.rpftt td:first-child,.rpftt th:first-child{width:56%}.rpftt.rpftg{table-layout:auto}.rpftt.rpftg td:first-child{width:auto}.rpftt td,.rpftt th{border:1px solid rgba(125,162,146,.7);padding:4px 6px;vertical-align:top;text-align:left}.rpftt th{background:rgba(125,162,146,.18)}'
+        '.rpftn{font-size:.85em;opacity:.85;font-style:italic}</style>\n<meta name="robots"', 1)
     print('full text', len(FT))
 # 13. Personal front matter (Hanniel, 12/05): Foreword, Preface and Introduction rewritten for this edition;
 #     Questions and answers, Recommend this app and Contact the author removed from the menu and About page.
