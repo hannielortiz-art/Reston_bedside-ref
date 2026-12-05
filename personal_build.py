@@ -143,10 +143,47 @@ for a, b in [('#8c2f3f', RUST), ('#6b1f2c', RUST_D), ('#5a1d28', NAVY_D), ('#234
              ('#e8c6cc', '#baccc4'), ('#dcb3ba', '#e2b3a2'), ('#e4c0c7', '#c5d6ce'), ('#f7ecee', '#eef3f1'),
              ('#fbf4f5', '#f6f9f7'), ('#f5e9eb', '#e8f0ec'), ('#eadfe1', '#e3e8e5'), ('#f3e6e8', '#e3ece8')]:
     s = re.sub(a, b, s, flags=re.I)
+# 11. Reston policies inside the book (Hanniel, 12/05): a "Reston policy" box after the first Institutional
+#     Variation Alert of each mapped section (or at the section's end if it has none). Map: rpol_map.json beside the data.
+from html import escape as _e
+MAPF = sys.argv[4] if len(sys.argv) > 4 else os.path.join(os.path.dirname(os.path.abspath(data)), 'rpol_map.json')
+RMAP = {k: v for k, v in json.load(open(MAPF, encoding='utf-8')).items() if not k.startswith('_')}
+PBY = {x['id']: x for x in D['policies']}
+def rpbox(ids):
+    h = '<div class="rpiv"><p class="rpivh">Reston policy</p>'
+    for i in ids:
+        x = PBY[i]
+        chips = []
+        if x.get('review_status') == 'past': chips.append('past review date')
+        if x.get('outdated_emr_steps'): chips.append('Meditech steps, now Expanse')
+        if x.get('on_hold'): chips.append('on hold')
+        if x.get('open_item'): chips.append('open question')
+        meta = 'Approved ' + _e(x.get('last_approved') or '?') + ' &middot; review ' + _e(x.get('next_review') or '?')
+        h += ('<details class="rpivp"><summary><b>' + _e(x['title']) + '</b><span class="rpivm">' + meta +
+              ''.join('<span class="rpchip">' + c + '</span>' for c in chips) + '</span></summary><ul>' +
+              ''.join('<li>' + _e(k) + '</li>' for k in x['key_points']) + '</ul>' +
+              ('<p class="rpivo"><strong>Open question:</strong> ' + _e(x['open_item']) + '</p>' if x.get('open_item') else '') +
+              '<p><a class="rpres" href="#/policies" data-go="policies" data-q="' + _e(x['title']) + '">Open in Reston policies</a></p></details>')
+    return h + '</div>'
+placed = 0
+for sec, ids in RMAP.items():
+    m = re.search(r'<h3[^>]*\bid="' + re.escape(sec) + '"', s)
+    assert m, sec
+    ends = [j for j in (s.find('<h3', m.end()), s.find('<h2', m.end())) if j > 0]
+    end = min(ends) if ends else len(s)
+    k = s.find('<div class="iva">', m.end(), end)
+    at = s.find('</div>', k) + 6 if k > 0 else end
+    s = s[:at] + rpbox(ids) + s[at:]
+    placed += 1
+s = s.replace('</style>\n<meta name="robots"', '.rpiv{border:1px solid #7da292;border-left:5px solid #163c75;border-radius:8px;padding:6px 12px;margin:10px 0;background:rgba(125,162,146,.12)}'
+    '.rpivh{margin:4px 0;font-weight:800;font-size:.8em;letter-spacing:.06em;text-transform:uppercase}'
+    'details.rpivp{margin:4px 0;border-top:1px solid rgba(125,162,146,.5)}details.rpivp summary{cursor:pointer;padding:6px 0}'
+    '.rpivm{display:block;font-size:.78em;opacity:.85}.rpivm .rpchip{margin-left:6px}.rpivo{font-size:.9em}</style>\n<meta name="robots"', 1)
+print('book boxes', placed)
 open(out, 'w', encoding='utf-8').write(s)
 man = os.path.join(os.path.dirname(os.path.abspath(out)), 'manifest.webmanifest')
 if os.path.exists(man):
     M = json.load(open(man, encoding='utf-8'))
-    M['name'] = 'Reston Bedside Ref: Orientation to CCRN'; M['short_name'] = 'Reston Bedside Ref'; M['theme_color'] = M['background_color'] = '#163c75'
+    M['name'] = 'Reston Bedside Ref'; M['short_name'] = 'Reston Bedside Ref'; M['theme_color'] = M['background_color'] = '#163c75'
     json.dump(M, open(man, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 print('ok', len(s), D.get('count'))
