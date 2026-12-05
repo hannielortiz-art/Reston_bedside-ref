@@ -35168,7 +35168,8 @@ Zeroing a transducer, <strong><a class="xr" href="#x16-3">16.3</a></strong></p>
       '<button class="btn alt toolsbtn tile rvhome" data-go="review" type="button">' + ico('<path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="18.36 2.2 18.36 5.64 14.92 5.64"/><polyline points="8.5 12.2 11 14.7 15.2 10.5"/>') + '<b>Review</b><small>' + (REV.length ? (due ? due + ' due today' : 'Nothing due today') : 'Missed questions come back here') + '</small></button>' +
       '<button class="btn alt toolsbtn tile" data-go="quiz" type="button">' + ico('<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 1.7-2.5 2-2.5 3.7"/><path d="M12 16.8h.01"/>') + '<b>Quiz</b><small>Weak areas, a section, timed practice</small></button>' +
       '<button class="btn alt toolsbtn tile" data-go="scenarios" type="button">' + ico('<path d="M20.5 14.5A2.5 2.5 0 0 1 18 17H8l-4.5 3.5V6.5A2.5 2.5 0 0 1 6 4h12a2.5 2.5 0 0 1 2.5 2.5Z"/><line x1="8" y1="8.5" x2="16" y2="8.5"/><line x1="8" y1="12.5" x2="13.5" y2="12.5"/>') + '<b>Scenarios</b><small>Bedside cases with hidden answers</small></button>' +
-      '<button class="btn alt toolsbtn tile" data-go="unit" type="button">' + ico('<path d="M5 21.2V4.5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16.7"/><line x1="3" y1="21.2" x2="21" y2="21.2"/><path d="M9.5 21.2V16a1.2 1.2 0 0 1 1.2-1.2h2.6a1.2 1.2 0 0 1 1.2 1.2v5.2"/>') + '<b>My unit' + (unitLabel() ? ': ' + esc(unitLabel()) : '') + '</b><small>Your phone numbers, places, policies</small></button>';
+      '<button class="btn alt toolsbtn tile" data-go="unit" type="button">' + ico('<path d="M5 21.2V4.5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16.7"/><line x1="3" y1="21.2" x2="21" y2="21.2"/><path d="M9.5 21.2V16a1.2 1.2 0 0 1 1.2-1.2h2.6a1.2 1.2 0 0 1 1.2 1.2v5.2"/>') + '<b>My unit' + (unitLabel() ? ': ' + esc(unitLabel()) : '') + '</b><small>Your phone numbers, places, policies</small></button>' +
+      '<button class="btn alt toolsbtn tile" data-go="policies" type="button">' + ico('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><line x1="8.5" y1="13" x2="15.5" y2="13"/><line x1="8.5" y1="17" x2="13" y2="17"/>') + '<b>Reston policies</b><small>All 103, searchable</small></button>';
   }
   // ---------- quick lookup (#/lookup): an index of text already in the book (build_app.py); tap a row to open it there ----------
   const LK = META.lookup || { drugs: [], labs: [], tubes: [], timing: [], gloss: [] };
@@ -36476,9 +36477,11 @@ Zeroing a transducer, <strong><a class="xr" href="#x16-3">16.3</a></strong></p>
       '<p class="exfine" id="rpcount" role="status" aria-live="polite"></p><div id="rplist"></div>';
     page.innerHTML = '<div id="content" class="terms about review rpolpage">' + h + '</div><div class="chnav ui"><button data-act="home"><small>&larr; Back to</small><b>Home</b></button></div>';
     markToc(-1); $('#prog i').style.width = '0'; window.scrollTo(0, 0);
+    if (window.__rpq) { $('#rpq').value = window.__rpq; window.__rpq = ''; }
     rpolList();
   }
   document.addEventListener('input', (e) => { if (e.target && /^rp[qcon]$/.test(e.target.id)) rpolList(); });
+  document.addEventListener('click', (e) => { const r = e.target.closest && e.target.closest('.rpres'); if (r) window.__rpq = r.dataset.q || ''; }, true);
   document.addEventListener('change', (e) => { if (e.target && /^rp[con]$/.test(e.target.id)) rpolList(); });
   let unitT = 0;
   document.addEventListener('input', (e) => {
@@ -37321,6 +37324,16 @@ Zeroing a transducer, <strong><a class="xr" href="#x16-3">16.3</a></strong></p>
     let html = '', total = 0;
     if (filt === 'all' && !P.ops && !P.ex.length) html += ansCards(raw);
     if (syn && filt === 'all') html += bestCard(one.raw, syn);
+    // personal build: Reston policy summaries, right after the answer cards
+    if (filt === 'all') {
+      const rp = rpolData().policies.filter((x) => hasT(x.title + ' ' + x.key_points.join(' ')));
+      if (rp.length) {
+        html += '<div class="rgrp">Reston policies <small>(' + rp.length + ')</small></div>';
+        rp.slice(0, 8).forEach((x) => { html += '<button class="res rpres" data-go="policies" data-q="' + esc(raw) + '"><b>' + esc(x.title) + '</b><span class="loc">Reston policy ' + esc(x.id) + ' &middot; ' + esc(x.category) + (x.review_status === 'past' ? ' &middot; past review date' : '') + '</span></button>'; });
+        if (rp.length > 8) html += '<button class="res rpres" data-go="policies" data-q="' + esc(raw) + '"><b>See all ' + rp.length + ' matching policies</b></button>';
+        total += rp.length;
+      }
+    }
     // drug monographs first: searching a drug name should land on its full entry
     if (wantMono) {
       const mono = DRUGS.filter((d) => (filt !== 'here' || d.ci === cur) && hasT(d.t));

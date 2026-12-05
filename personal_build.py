@@ -86,6 +86,28 @@ s = s[:i] + data_tag + '\n' + s[i:]
 # 7. app name: "Reston Bedside Ref" everywhere the app names itself (not "Bedside Reference" in the book title)
 import re, os
 s = re.sub(r'(?<!Reston )Bedside Ref(?!erence)', 'Reston Bedside Ref', s)
+# 10. Reston policies on Home (tile) and in the main search (Hanniel, 12/05)
+rep("""'<b>My unit' + (unitLabel() ? ': ' + esc(unitLabel()) : '') + '</b><small>Your phone numbers, places, policies</small></button>';""",
+    """'<b>My unit' + (unitLabel() ? ': ' + esc(unitLabel()) : '') + '</b><small>Your phone numbers, places, policies</small></button>' +
+      '<button class="btn alt toolsbtn tile" data-go="policies" type="button">' + ico('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><line x1="8.5" y1="13" x2="15.5" y2="13"/><line x1="8.5" y1="17" x2="13" y2="17"/>') + '<b>Reston policies</b><small>All 103, searchable</small></button>';""")
+rep("""    // drug monographs first: searching a drug name should land on its full entry
+    if (wantMono) {""",
+    """    // personal build: Reston policy summaries, right after the answer cards
+    if (filt === 'all') {
+      const rp = rpolData().policies.filter((x) => hasT(x.title + ' ' + x.key_points.join(' ')));
+      if (rp.length) {
+        html += '<div class="rgrp">Reston policies <small>(' + rp.length + ')</small></div>';
+        rp.slice(0, 8).forEach((x) => { html += '<button class="res rpres" data-go="policies" data-q="' + esc(raw) + '"><b>' + esc(x.title) + '</b><span class="loc">Reston policy ' + esc(x.id) + ' &middot; ' + esc(x.category) + (x.review_status === 'past' ? ' &middot; past review date' : '') + '</span></button>'; });
+        if (rp.length > 8) html += '<button class="res rpres" data-go="policies" data-q="' + esc(raw) + '"><b>See all ' + rp.length + ' matching policies</b></button>';
+        total += rp.length;
+      }
+    }
+    // drug monographs first: searching a drug name should land on its full entry
+    if (wantMono) {""")
+rep("    markToc(-1); $('#prog i').style.width = '0'; window.scrollTo(0, 0);\n    rpolList();",
+    "    markToc(-1); $('#prog i').style.width = '0'; window.scrollTo(0, 0);\n    if (window.__rpq) { $('#rpq').value = window.__rpq; window.__rpq = ''; }\n    rpolList();")
+rep("  document.addEventListener('input', (e) => { if (e.target && /^rp[qcon]$/.test(e.target.id)) rpolList(); });",
+    "  document.addEventListener('input', (e) => { if (e.target && /^rp[qcon]$/.test(e.target.id)) rpolList(); });\n  document.addEventListener('click', (e) => { const r = e.target.closest && e.target.closest('.rpres'); if (r) window.__rpq = r.dataset.q || ''; }, true);")
 # 9. Learning focus, not CCRN prep (Hanniel, 12/05): no exam countdown, mock exam or CCRN prep level; Part VII hidden
 #    from Contents (still reachable by search and links); book subtitle without "Orientation to CCRN".
 import re as _re
