@@ -1,0 +1,87 @@
+"""Personal Bedside Ref build: adds a 'Reston policies' page to a copy of the shipped app.
+Usage: python3 personal_build.py <shipped index.html> <reston_policies.json> <out index.html>
+Never push the output to GitHub. It holds hospital policy text."""
+import json, sys
+src, data, out = sys.argv[1:4]
+s = open(src, encoding='utf-8').read()
+D = json.load(open(data, encoding='utf-8'))
+
+def rep(old, new, count=1):
+    global s
+    n = s.count(old)
+    assert n == count, (old[:80], n)
+    s = s.replace(old, new)
+
+ICON = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" '
+        'stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>'
+        '<path d="M14 3v5h5"/><line x1="8.5" y1="13" x2="15.5" y2="13"/><line x1="8.5" y1="17" x2="13" y2="17"/></svg>')
+# 1. drawer button after My unit
+old = '<span>My unit</span><small>Your own unit notes, on this device</small></button>'
+rep(old, old + '\n    <button data-go="policies">' + ICON + '<span>Reston policies</span><small>Personal copy: 103 policy summaries</small></button>')
+# 2. hash route
+rep("if (h === 'unit') return { ch: -12 };", "if (h === 'unit') return { ch: -12 };\n    if (h === 'policies') return { ch: -14 };")
+# 3. router
+rep("if (r.ch === -12) { renderUnit(); updateBack(); return; }",
+    "if (r.ch === -12) { renderUnit(); updateBack(); return; }\n    if (r.ch === -14) { renderPolicies(); updateBack(); return; }")
+# 4. back-button list
+rep("g.dataset.go === 'unit' || g.dataset.go === 'mock'", "g.dataset.go === 'unit' || g.dataset.go === 'policies' || g.dataset.go === 'mock'")
+# 5. renderer, placed in the app's own scope right after renderUnit
+JS = r"""
+  // ---------- Reston policies (personal build only; added by personal_build.py) ----------
+  let RPOL = null;
+  function rpolData() { if (!RPOL) { const el = document.getElementById('rpol'); RPOL = el ? JSON.parse(el.textContent) : { policies: [] }; } return RPOL; }
+  function rpolList() {
+    const D = rpolData(), P = D.policies;
+    const qv = ($('#rpq') || {}).value || '', terms = qv.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const cv = ($('#rpc') || {}).value || '', fo = ($('#rpo') || {}).checked, fc = ($('#rpn') || {}).checked;
+    const mk = (t) => { let x = esc(t); terms.forEach((w) => { const re = new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'); x = x.replace(re, '<mark class="hit">$1</mark>'); }); return x; };
+    let h = '', n = 0, last = '';
+    P.forEach((p) => {
+      if (cv && p.category !== cv) return; if (fo && !p.open_item) return; if (fc && p.review_status !== 'current') return;
+      const hay = (p.title + ' ' + p.id + ' ' + p.category + ' ' + p.key_points.join(' ') + ' ' + (p.open_item || '')).toLowerCase();
+      for (const w of terms) if (hay.indexOf(w) < 0) return;
+      n++;
+      if (p.category !== last) { h += '<h3 class="rpcat">' + esc(p.category) + '</h3>'; last = p.category; }
+      const ch = [p.review_status === 'past' ? 'Past review date' : 'Current'];
+      if (p.outdated_emr_steps) ch.push('Expanse note'); if (p.on_hold) ch.push('On hold'); else if (p.open_item) ch.push('Open item');
+      h += '<details class="rpol"' + (terms.length && n <= 5 ? ' open' : '') + '><summary><b>' + mk(p.title) + '</b> ' + ch.map((c) => '<span class="rpchip">' + c + '</span>').join(' ') + '</summary>' +
+        '<p class="rvnote">Reston policy ' + esc(p.id) + ', approved ' + esc(p.last_approved) + ', next review ' + esc(p.next_review) + '</p>' +
+        (p.open_item ? '<p class="exwarn"><b>' + (p.on_hold ? 'On hold' : 'Open item') + ':</b> ' + esc(p.open_item) + '</p>' : '') +
+        '<ul>' + p.key_points.map((k) => '<li>' + mk(k) + '</li>').join('') + '</ul></details>';
+    });
+    const box = $('#rplist'); if (box) box.innerHTML = h || '<p>No policies match.</p>';
+    const c = $('#rpcount'); if (c) c.textContent = n + ' of ' + P.length + ' policies';
+  }
+  function renderPolicies() {
+    cur = -1;
+    $('#bartitle').textContent = 'Reston policies'; document.title = 'Reston policies | Bedside Ref';
+    const D = rpolData(), cats = [...new Set(D.policies.map((p) => p.category))].sort();
+    const h = '<h2><span class="h2ttl">Reston policies</span></h2>' +
+      '<p class="rvnote">Personal copy. Summaries of Reston Hospital Center policies, read from scanned PolicyStat printouts on ' + esc(D.as_of || '') + '. Check numbers against the current policy. ' +
+      'Steps that name Meditech, the e-MAR or BCMA are outdated because the unit charts in Expanse.</p>' +
+      '<p class="exwarn"><b>On the unit, the current policy and the provider order win.</b> The charge nurse or educator settles anything unclear. Do not share this copy.</p>' +
+      '<div class="rpctl ui"><input id="rpq" type="search" autocomplete="off" placeholder="Search, e.g. vanco, SLED, K" aria-label="Search policies">' +
+      '<select id="rpc" aria-label="Category"><option value="">All categories</option>' + cats.map((c) => '<option>' + esc(c) + '</option>').join('') + '</select>' +
+      '<label><input id="rpo" type="checkbox"> Open items only</label><label><input id="rpn" type="checkbox"> Current only</label></div>' +
+      '<p class="exfine" id="rpcount" role="status" aria-live="polite"></p><div id="rplist"></div>';
+    page.innerHTML = '<div id="content" class="terms about review rpolpage">' + h + '</div><div class="chnav ui"><button data-act="home"><small>&larr; Back to</small><b>Home</b></button></div>';
+    markToc(-1); $('#prog i').style.width = '0'; window.scrollTo(0, 0);
+    rpolList();
+  }
+  document.addEventListener('input', (e) => { if (e.target && /^rp[qcon]$/.test(e.target.id)) rpolList(); });
+  document.addEventListener('change', (e) => { if (e.target && /^rp[con]$/.test(e.target.id)) rpolList(); });
+"""
+rep("  let unitT = 0;", JS + "  let unitT = 0;")
+# 6. data and styles
+CSS = ('<style id="rpolcss">.rpctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}'
+       '.rpctl input[type=search]{flex:1 1 220px;min-width:0;font:inherit;padding:8px 10px;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit}'
+       '.rpctl select{font:inherit;padding:8px;border-radius:8px}.rpctl label{display:flex;gap:4px;align-items:center}'
+       'details.rpol{border:1px solid currentColor;border-radius:10px;margin:8px 0;padding:0 12px}details.rpol summary{cursor:pointer;padding:10px 0}'
+       '.rpchip{display:inline-block;font-size:.72em;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 7px;margin:2px 2px 0 0}'
+       'h3.rpcat{margin-top:1.4em}</style>')
+data_tag = '<script id="rpol" type="application/json">' + json.dumps(D, ensure_ascii=False).replace('</', '<\\/') + '</script>'
+rep('</head>', CSS + '\n<meta name="robots" content="noindex, nofollow">\n</head>')
+i = s.rfind('<script>')
+s = s[:i] + data_tag + '\n' + s[i:]
+open(out, 'w', encoding='utf-8').write(s)
+print('ok', len(s), D.get('count'))
