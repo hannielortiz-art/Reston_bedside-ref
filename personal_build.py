@@ -17,7 +17,7 @@ ICON = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width
         '<path d="M14 3v5h5"/><line x1="8.5" y1="13" x2="15.5" y2="13"/><line x1="8.5" y1="17" x2="13" y2="17"/></svg>')
 # 1. drawer button after My unit
 old = '<span>My unit</span><small>Your own unit notes, on this device</small></button>'
-rep(old, old + '\n    <button data-go="policies">' + ICON + '<span>Reston policies</span><small>Personal copy: 103 policy summaries</small></button>')
+rep(old, old + '\n    <button data-go="policies">' + ICON + '<span>Reston policies</span><small>All 103: summaries and full text</small></button>')
 # 2. hash route
 rep("if (h === 'unit') return { ch: -12 };", "if (h === 'unit') return { ch: -12 };\n    if (h === 'policies') return { ch: -14 };")
 # 3. router
@@ -212,6 +212,86 @@ if FT:
     s = s.replace('</style>\n<meta name="robots"', 'details.rpft{margin:6px 0 8px;border:1px dashed rgba(125,162,146,.9);border-radius:8px;padding:0 10px}details.rpft summary{cursor:pointer;padding:6px 0;font-weight:700}'
         '.rpftb{font-size:.92em;line-height:1.5;overflow-wrap:anywhere}.rpftn{font-size:.85em;opacity:.85;font-style:italic}</style>\n<meta name="robots"', 1)
     print('full text', len(FT))
+# 13. Personal front matter (Hanniel, 12/05): Foreword, Preface and Introduction rewritten for this edition;
+#     Questions and answers, Recommend this app and Contact the author removed from the menu and About page.
+def body_swap(tid, new_body):
+    global s
+    a = s.index('<template id="' + tid + '">'); h = s.index('</h2>', a) + 5; e = s.index('</template>', h)
+    s = s[:h] + new_body + s[e:]
+FWD = """
+<p>This is your own edition of Bedside Ref, set up for one purpose: learning critical care well on the ICU at
+Reston Hospital Center, through orientation, the move to nights, and the years after.</p>
+
+<p>The book underneath is the same learning guide and bedside reference, built from national guidelines and
+published evidence. What is different here is that the hospital&rsquo;s own rules sit beside it. Wherever the book
+says a practice varies between hospitals, a <strong>Reston policy</strong> box now shows the policy that answers the
+question: its dates, its key points, and the full text read from the paper copy. The Reston policies page holds all
+103 of them in one searchable place.</p>
+
+<p>Use it the way you would use a good preceptor&rsquo;s advice: to know what to look for before a shift, to make
+sense of what happened after one, and to look something up in the quiet hour when a question has been bothering
+you. Read Part I early. Skim the rest so you know what is in it. Come back to each chapter in the week you need it,
+and read the Reston policy box as the last word on how the unit does it.</p>
+
+<p>The most important material here is not the pharmacology. It is Section <a class="xr" href="#s10">10</a>, on
+recognizing deterioration, and Sections <a class="xr" href="#s3">3</a> to <a class="xr" href="#s5">5</a>, on how to
+get through the first year. Knowledge builds on its own if you stay curious. The habit of escalating early, and the
+habit of taking care of the person doing the work, have to be practiced on purpose.</p>
+
+<p>The patient in front of you, the current Reston policy and the provider&rsquo;s order always come first. This book
+is here to help you understand them.</p>"""
+body_swap('c0', FWD)
+rep("""<p>This is a learning guide and bedside reference for registered nurses starting in an adult intensive care
+unit: the precepted orientation (usually 12&ndash;16 weeks in a nurse residency), the first year of
+independent practice on days and nights, and the second and third years, including preparation for the CCRN
+exam.</p>""", """<p>This is a personal edition of Bedside Ref, a learning guide and bedside reference for registered nurses in an
+adult intensive care unit. It is set up for learning on the ICU at Reston Hospital Center: the precepted
+orientation, the move to nights, and the first years of independent practice. Because it is for learning on the
+unit rather than exam prep, the CCRN preparation part is hidden from the Contents (search still finds it).</p>""")
+rep("""oxygenation, transplantation) are covered for recognition, stabilization, and transfer, and to the depth the
+CCRN exam expects.</p>""", """oxygenation, transplantation) are covered for recognition, stabilization, and transfer.</p>
+
+<p><strong>Reston policies are built in.</strong> After each Institutional Variation Alert that has a matching
+policy, a <strong>Reston policy</strong> box shows the policy&rsquo;s approval and review dates, its key points, and
+its full text read from the paper scans. All 103 policies are also on the <a href="#/policies" data-go="policies">Reston
+policies</a> page, searchable by title, key point or full text. Flags mark policies past their review date,
+policies that still describe Meditech steps, and policies with an open question. The summaries are personal study
+notes, and the scanned text can contain reading errors, so check numbers against the current policy.</p>
+
+<p><strong>Unit facts the general book does not know.</strong> The unit charts in Expanse, not Meditech. Its renal
+replacement therapy is SLED, so read the CRRT material as background. Curos caps are not used.</p>""")
+rep("""It has not been reviewed or approved by any hospital, health system, or credentialing body.""",
+    """It has not been reviewed or approved by any hospital, health system, or credentialing body, including Reston
+Hospital Center. The Reston policy summaries in this edition are personal study notes, not official copies.""")
+rep("""<p><strong>Where this guide and your unit disagree, your unit is right.</strong> Where this guide and a
+physician order disagree, ask &mdash; and escalate if the answer does not resolve your concern.</p></div>""",
+    """<p><strong>Where this guide and a current Reston policy disagree, the policy is right.</strong> Where a policy is
+past its review date or seems out of step with current practice, ask the charge nurse or educator. Where this guide
+and a provider order disagree, ask, and escalate if the answer does not resolve your concern.</p></div>""")
+rep("""the crosswalk in Section <a class="xr" href="#s40">32</a> to plan which skills to get signed off on
+your next shift.</p>""", """the crosswalk in Section <a class="xr" href="#s40">32</a> to plan which skills to get signed off on
+your next shift.</p>
+<p>In this edition, read the <strong>Reston policy</strong> box at the end of a topic as part of the topic. The book
+explains the why; the box tells you how the unit actually does it. When something on a shift sends you to a policy,
+search the <a href="#/policies" data-go="policies">Reston policies</a> page and then read the chapter it belongs
+to.</p>""")
+rep("""<p>The guide is in <strong>eight parts</strong>. Each part opens""",
+    """<p>The guide is in <strong>eight parts</strong>, seven of them shown in this edition. Each part opens""")
+rep("""<td>The exam and the Synergy Model, test-plan topics not covered elsewhere, an item-by-item coverage map,
+and thinking across systems.</td></tr>""", """<td>Hidden from the Contents in this edition, which is for learning on the unit rather than exam prep. Search and
+cross-references still reach it.</td></tr>""")
+rep("""<tr><td><strong>Back matter</strong></td>""", """<tr><td><strong>Reston policies</strong></td><td>&mdash;</td>
+<td>All 103 Reston Hospital Center policies with dates, key points and full scanned text, on their own
+<a href="#/policies" data-go="policies">page</a> and in a box at each matching Institutional Variation Alert.</td></tr>
+<tr><td><strong>Back matter</strong></td>""")
+# menu and About page: no Questions and answers, Recommend this app or Contact the author
+s, n = re.subn(r'\s*<button class="dplain" data-go="faq"><span>Questions and answers</span></button>', '', s); assert n == 1
+s, n = re.subn(r'\s*<button class="dplain" data-act="recommend"><span>Recommend this app</span></button>', '', s); assert n == 1
+s, n = re.subn(r'\s*<button class="dplain" data-act="feedback"><span>Contact the author</span></button>', '', s); assert n == 1
+s, n = re.subn(r'<h3>Recommend this app</h3>.*?(?=<h3>)', '', s, count=1, flags=re.S); assert n == 1
+s, n = re.subn(r'<h3>Contact the author</h3>.*?(?=<h3>)', '', s, count=1, flags=re.S); assert n == 1
+s, n = re.subn(r' &middot; <a href="#" data-act="feedback"[^>]*>Contact the author</a>', '', s); assert n >= 1
+print('front matter and menu done')
 open(out, 'w', encoding='utf-8').write(s)
 man = os.path.join(os.path.dirname(os.path.abspath(out)), 'manifest.webmanifest')
 if os.path.exists(man):
