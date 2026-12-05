@@ -86,6 +86,27 @@ s = s[:i] + data_tag + '\n' + s[i:]
 # 7. app name: "Reston Bedside Ref" everywhere the app names itself (not "Bedside Reference" in the book title)
 import re, os
 s = re.sub(r'(?<!Reston )Bedside Ref(?!erence)', 'Reston Bedside Ref', s)
+# 9. Learning focus, not CCRN prep (Hanniel, 12/05): no exam countdown, mock exam or CCRN prep level; Part VII hidden
+#    from Contents (still reachable by search and links); book subtitle without "Orientation to CCRN".
+import re as _re
+_btn = _re.search(r'\s*<button data-go="exam">.*?</button>', s, _re.S); assert _btn
+s = s[:_btn.start()] + s[_btn.end():]
+rep("order: ['tools', 'exam', 'pearl', 'shelf'] }", "order: ['tools', 'pearl', 'shelf'] }")
+rep("order: ['list', 'pearl', 'tools', 'exam', 'shelf'] }", "order: ['list', 'pearl', 'tools', 'shelf'] }")
+rep("order: ['tools', 'exam', 'shelf', 'list', 'pearl'] },", "order: ['tools', 'shelf', 'list', 'pearl'] },")
+_c = _re.search(r",\s*ccrn: \{ name: 'CCRN prep'.*?order: \['exam', 'list', 'pearl', 'tools', 'shelf'\] \}", s, _re.S); assert _c
+s = s[:_c.start()] + s[_c.end():]
+rep("const LV_KEYS = ['all', 'newgrad', 'experienced', 'ccrn'];", "const LV_KEYS = ['all', 'newgrad', 'experienced'];")
+rep('<button data-v="ccrn">CCRN prep</button>', '')
+rep("list.innerHTML = html + (open ? '</div></div>' : '');",
+    "list.innerHTML = html + (open ? '</div></div>' : '');\n    $$('#toclist .tgrp').forEach((gr) => { const h = $('.tgt', gr); if (h && /CCRN/i.test(h.textContent)) gr.hidden = true; });   // personal build: Part VII hidden")
+rep('<b>Orientation to CCRN<small>An ICU Nurse&rsquo;s Bedside Reference</small></b>', '<b>Reston Bedside Ref<small>An ICU Nurse&rsquo;s Bedside Reference</small></b>')
+rep("<small>Orientation to CCRN: An ICU Nurse&rsquo;s Bedside Reference</small>", "<small>An ICU nurse&rsquo;s bedside reference for learning on the unit</small>")
+rep('<p class="cvscript">Orientation to</p>\n<h1 class="cvtitle">CCRN</h1>', '<p class="cvscript">Reston</p>\n<h1 class="cvtitle">Bedside Ref</h1>', 2)
+rep(' &bull; CCRN Prep</p>', '</p>')
+rep(', and CCRN prep puts the exam sections first;', ';')
+rep('opens them for Experienced and CCRN prep. Quick', 'opens them for Experienced. Quick')
+rep('content="Orientation to CCRN: An ICU Nurse\'s Bedside Reference as an offline reader', 'content="An ICU nurse\'s bedside reference as an offline reader')
 # 8. HCA Virginia colors, sampled from the HCAVa logo Hanniel sent (12/05): navy #163c75, rust #b14e2d, sage #7da292.
 # Rust passes 4.5:1 on white for text; sage is only used for light fills and borders (too light for text).
 NAVY, NAVY_D, RUST, RUST_D = '#163c75', '#0e284f', '#b14e2d', '#8a3a20'

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Reston Bedside Ref</title>
-<meta name="description" content="Orientation to CCRN: An ICU Nurse's Bedside Reference as an offline reader with search, highlights and notes.">
+<meta name="description" content="An ICU nurse's bedside reference as an offline reader with search, highlights and notes.">
 <meta name="theme-color" content="#163c75">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e284f">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1594,7 +1594,7 @@ html { background: var(--bg); }
 <div id="scrim" class="scrim" hidden></div>
 
 <nav id="drawer" class="panel" aria-label="Contents">
-  <div class="dhead"><img src="icon-192.png" alt=""><b>Orientation to CCRN<small>An ICU Nurse&rsquo;s Bedside Reference</small></b></div>
+  <div class="dhead"><img src="icon-192.png" alt=""><b>Reston Bedside Ref<small>An ICU Nurse&rsquo;s Bedside Reference</small></b></div>
   <div class="tocgrp" data-act="home" role="button" tabindex="0" style="background:var(--gold)">Home</div>
   <div id="tocquick" class="ui"></div>
   <div id="toclist"></div>
@@ -1609,7 +1609,6 @@ html { background: var(--bg); }
     <button data-go="review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="18.36 2.2 18.36 5.64 14.92 5.64"/><polyline points="8.5 12.2 11 14.7 15.2 10.5"/></svg><span>Review</span><small>Missed questions and your flashcards</small></button>
     <button data-go="quiz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="4.5" width="15" height="17.3" rx="2"/><path d="M9.5 4.5V3.2a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.3"/><path d="M8.5 8.5h7M8.5 12.4h3.8"/><polyline points="10 16.8 11.6 18.2 14.8 15"/></svg><span>Quiz</span><small>Weak areas, one section or mixed</small></button>
     <button data-go="scenarios"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-12L14.5 2.5Z"/><polyline points="14.5 2.5 14.5 7.5 19.5 7.5"/><line x1="8.5" y1="8.5" x2="10.8" y2="8.5"/><path d="M8.5 12.8h7M8.5 17h7"/></svg><span>Scenario self-checks</span><small>Bedside cases with hidden answers</small></button>
-    <button data-go="exam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="16.8" rx="2.2"/><path d="M8 2.3v2.2M16 2.3v2.2"/><line x1="3.5" y1="8.8" x2="20.5" y2="8.8"/><polyline points="12 12.6 12 15.5 14.5 17"/></svg><span>Exam countdown</span><small>CCRN date and readiness estimate</small></button>
     <h3 class="dgrp">About and help</h3>
     <div class="dhelp">
       <button class="dplain" data-go="news"><span>What&rsquo;s new</span></button>
@@ -1684,7 +1683,7 @@ html { background: var(--bg); }
   <div class="setrow"><span>Line spacing</span><span class="seg" data-key="lh"><button data-v="compact">Compact</button><button data-v="normal">Normal</button><button data-v="roomy">Roomy</button></span></div>
   <div class="setrow"><span>Paragraph spacing</span><span class="seg" data-key="ps"><button data-v="compact">Compact</button><button data-v="normal">Normal</button><button data-v="roomy">Roomy</button></span></div>
   <div class="setrow"><span>Margins</span><span class="seg" data-key="mg"><button data-v="narrow">Narrow</button><button data-v="normal">Normal</button><button data-v="wide">Wide</button></span></div>
-  <div class="setrow"><span>My level</span><span class="seg" data-key="level"><button data-v="all">All</button><button data-v="newgrad">New grad</button><button data-v="experienced">Experienced</button><button data-v="ccrn">CCRN prep</button></span></div>
+  <div class="setrow"><span>My level</span><span class="seg" data-key="level"><button data-v="all">All</button><button data-v="newgrad">New grad</button><button data-v="experienced">Experienced</button></span></div>
   <div class="setrow"><span>Reading depth</span><span class="seg" data-key="depth"><button data-v="deep">Deep</button><button data-v="quick">Quick</button></span></div>
   <div class="setrow"><span>Show Advanced sections open</span><span class="seg" data-key="advopen"><button data-v="auto">Follow my level</button><button data-v="on">On</button><button data-v="off">Off</button></span></div>
   <p class="fine" id="advNote" role="status" aria-live="polite"></p>
@@ -1700,7 +1699,7 @@ html { background: var(--bg); }
   <div class="setrow offrow"><span>Back up and restore</span></div>
   <div class="btnrow"><button class="btn alt" id="setBackup" type="button">Back up</button><button class="btn alt" id="setRestore" type="button">Restore from backup</button></div>
   <div class="btnrow"><button class="btn alt" id="setReset">Reset to defaults</button></div>
-  <p class="fine">Auto follows your device&rsquo;s light or dark setting. Night is a dim, warm theme for night shifts: near-black with soft amber text and no blue. Low vision uses white and yellow on black at high contrast. Night schedule switches to Night from 19:00 to 07:00 by your device&rsquo;s clock, then back to your theme; it never replaces Low vision. Keep screen on stops the screen from dimming while the app is open (it uses more battery, and it turns off when you leave the app). Continuous adds the next chapter as you scroll. Quick shows each section&rsquo;s headings, tables, boxes, lists and self-checks, with a Show text button wherever prose is folded away; Deep shows everything. Wide tables: Scroll keeps the first column in place while you scroll a wide table sideways; Cards shows each row of a simple table as a card on phones and narrow windows. Bottom toolbar puts Home, Contents, Search, Notes and Aa at the bottom of the screen on phones, within reach of your thumb. My level changes what Home shows first: New grad puts the orientation sections first, Experienced puts Quick lookup, the calculators and the reference sections first, and CCRN prep puts the exam sections first; All is the usual Home. Show Advanced sections open decides whether the Advanced blocks under some topics (the technical layer: full terminology, trial details, hemodynamic and drug detail, CCRN-level nuance) start expanded or collapsed; Follow my level opens them for Experienced and CCRN prep. Quick hides them. Settings are saved on this device.<br>Edition of November 7, 2026 (revised November 10, 2026), adapted from the second edition (October 31, 2026). App build 2026-12-05.1252.<br><a href="#/news" data-go="news" style="color:var(--link)">What&rsquo;s new</a> &middot; <a href="#/about" data-go="about" style="color:var(--link)">About this app</a> &middot; <a href="#" data-act="feedback" style="color:var(--link)">Contact the author</a> &middot; <a href="#/terms" data-go="terms" style="color:var(--link)">Disclaimer and terms of use</a><br>&copy; 2026 Hanniel G. Ortiz &middot; <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener" target="_blank" style="color:var(--link)">CC BY-NC-ND 4.0</a></p>
+  <p class="fine">Auto follows your device&rsquo;s light or dark setting. Night is a dim, warm theme for night shifts: near-black with soft amber text and no blue. Low vision uses white and yellow on black at high contrast. Night schedule switches to Night from 19:00 to 07:00 by your device&rsquo;s clock, then back to your theme; it never replaces Low vision. Keep screen on stops the screen from dimming while the app is open (it uses more battery, and it turns off when you leave the app). Continuous adds the next chapter as you scroll. Quick shows each section&rsquo;s headings, tables, boxes, lists and self-checks, with a Show text button wherever prose is folded away; Deep shows everything. Wide tables: Scroll keeps the first column in place while you scroll a wide table sideways; Cards shows each row of a simple table as a card on phones and narrow windows. Bottom toolbar puts Home, Contents, Search, Notes and Aa at the bottom of the screen on phones, within reach of your thumb. My level changes what Home shows first: New grad puts the orientation sections first, Experienced puts Quick lookup, the calculators and the reference sections first; All is the usual Home. Show Advanced sections open decides whether the Advanced blocks under some topics (the technical layer: full terminology, trial details, hemodynamic and drug detail, CCRN-level nuance) start expanded or collapsed; Follow my level opens them for Experienced. Quick hides them. Settings are saved on this device.<br>Edition of November 7, 2026 (revised November 10, 2026), adapted from the second edition (October 31, 2026). App build 2026-12-05.1252.<br><a href="#/news" data-go="news" style="color:var(--link)">What&rsquo;s new</a> &middot; <a href="#/about" data-go="about" style="color:var(--link)">About this app</a> &middot; <a href="#" data-act="feedback" style="color:var(--link)">Contact the author</a> &middot; <a href="#/terms" data-go="terms" style="color:var(--link)">Disclaimer and terms of use</a><br>&copy; 2026 Hanniel G. Ortiz &middot; <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener" target="_blank" style="color:var(--link)">CC BY-NC-ND 4.0</a></p>
 </section>
 
 <section id="tourSheet" class="panel sheet" role="dialog" aria-modal="true" aria-labelledby="tourH" hidden>
@@ -1822,18 +1821,18 @@ html { background: var(--bg); }
 </g>
 </svg>
 <div class="cvtext">
-<p class="cvscript">Orientation to</p>
-<h1 class="cvtitle">CCRN</h1>
+<p class="cvscript">Reston</p>
+<h1 class="cvtitle">Bedside Ref</h1>
 <p class="cvkick">An ICU nurse&rsquo;s bedside reference</p>
 <p class="cvfor2">For adult ICU nurses, orientation through year three</p>
 <p class="cvby">Hanniel G. Ortiz, BSN, RN</p>
 </div>
 </div></template>
 <template id="cover"><div class="cover">
-<div class="cvband"><p class="cvscript">Orientation to</p>
-<h1 class="cvtitle">CCRN</h1>
+<div class="cvband"><p class="cvscript">Reston</p>
+<h1 class="cvtitle">Bedside Ref</h1>
 <p class="cvkick cvkick2">An ICU nurse&rsquo;s bedside reference</p>
-<p class="cvsub">Assessment &bull; Hemodynamics &bull; Ventilation &bull; Infusions &bull; Emergencies &bull; CCRN Prep</p></div>
+<p class="cvsub">Assessment &bull; Hemodynamics &bull; Ventilation &bull; Infusions &bull; Emergencies</p></div>
 <div class="cvicons"><span class="cvico"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="46" height="46"><path d="M32 56 C14 43 6 33 6 22 C6 13 13 7 21 7 C26 7 30 10 32 14 C34 10 38 7 43 7 C51 7 58 13 58 22 C58 33 50 43 32 56Z" fill="#ef6a5a"/><path d="M10 30 H22 L26 22 L31 38 L36 18 L40 30 H54" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="cvico"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="46" height="46"><path d="M32 6 V30" stroke="#163c75" stroke-width="4" stroke-linecap="round"/><path d="M32 28 L24 34 M32 28 L40 34" stroke="#163c75" stroke-width="3.5" stroke-linecap="round"/><path d="M26 18 C14 16 6 32 6 46 C6 55 12 58 19 56 C25 54 27 48 27 40 L27 24 C27 20 27 18 26 18Z" fill="#f9c9c1" stroke="#ef6a5a" stroke-width="2"/><path d="M38 18 C50 16 58 32 58 46 C58 55 52 58 45 56 C39 54 37 48 37 40 L37 24 C37 20 37 18 38 18Z" fill="#f9c9c1" stroke="#ef6a5a" stroke-width="2"/><path d="M17 34 C15 40 15 45 17 49 M47 34 C49 40 49 45 47 49" stroke="#ef6a5a" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span><span class="cvico"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="46" height="46"><path d="M32 10 C26 6 17 8 15 15 C8 16 5 23 8 29 C4 34 6 42 12 44 C12 51 19 56 26 53 C28 56 30 57 32 57 Z" fill="#8e7cc3"/><path d="M32 10 C38 6 47 8 49 15 C56 16 59 23 56 29 C60 34 58 42 52 44 C52 51 45 56 38 53 C36 56 34 57 32 57 Z" fill="#d9d1f0"/><path d="M32 10 V57" stroke="#ffffff" stroke-width="2.5"/><path d="M15 24 C19 24 21 27 21 30 M12 37 C16 36 20 38 21 42 M24 16 C24 20 27 22 30 22" stroke="#ffffff" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M49 24 C45 24 43 27 43 30 M52 37 C48 36 44 38 43 42 M40 16 C40 20 37 22 34 22" stroke="#8e7cc3" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span><span class="cvico"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="46" height="46"><path d="M26 8 C12 8 6 20 6 32 C6 46 14 56 26 56 C34 56 36 50 33 44 C30 39 30 26 33 20 C36 14 34 8 26 8Z" fill="#ef6a5a"/><path d="M30 30 C38 30 40 34 46 40 C50 44 52 50 52 58" stroke="#f6c453" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M14 22 C12 28 12 36 14 42" stroke="#f9c9c1" stroke-width="3" fill="none" stroke-linecap="round"/></svg></span><span class="cvico"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="46" height="46"><path d="M32 4 C24 18 12 30 12 42 C12 53 21 60 32 60 C43 60 52 53 52 42 C52 30 40 18 32 4Z" fill="#d64545"/><path d="M22 42 C22 48 26 52 31 53" stroke="#f9c9c1" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg></span><span class="cvico"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="46" height="46"><g transform="rotate(-35 30 30)"><rect x="6" y="20" width="46" height="20" rx="10" fill="#ffffff" stroke="#163c75" stroke-width="2.5"/><path d="M29 20 H42 A10 10 0 0 1 42 40 H29 Z" fill="#b14e2d"/><path d="M29 20 V40" stroke="#163c75" stroke-width="2.5"/></g><circle cx="47" cy="48" r="10" fill="#f6c453" stroke="#163c75" stroke-width="2.5"/><path d="M40 48 H54" stroke="#163c75" stroke-width="2.5"/></svg></span><span class="cvico"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="46" height="46"><path d="M32 2 V8" stroke="#163c75" stroke-width="3"/><rect x="16" y="8" width="32" height="34" rx="7" fill="#baccc4" stroke="#b14e2d" stroke-width="2.5"/><path d="M17.25 24 H46.75 V35 A5.75 5.75 0 0 1 41 40.75 H23 A5.75 5.75 0 0 1 17.25 35 Z" fill="#b14e2d" opacity=".55"/><path d="M22 15 H34 M22 20 H30" stroke="#8a3a20" stroke-width="2" stroke-linecap="round"/><path d="M32 42 V48" stroke="#163c75" stroke-width="3"/><rect x="28" y="48" width="8" height="6" rx="1.5" fill="#163c75"/><path d="M32 54 C32 60 40 60 44 62" stroke="#163c75" stroke-width="2.5" fill="none"/></svg></span><span class="cvico"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="46" height="46"><rect x="4" y="8" width="56" height="40" rx="5" fill="#163c75"/><rect x="9" y="13" width="46" height="30" rx="2" fill="#10303f"/><path d="M11 30 H20 L23 22 L27 38 L31 18 L34 30 H40 C42 30 43 26 46 26 C49 26 50 30 53 30" stroke="#6fe0c8" stroke-width="2.4" fill="none" stroke-linejoin="round"/><rect x="26" y="48" width="12" height="7" fill="#163c75"/><rect x="18" y="55" width="28" height="4" rx="2" fill="#b14e2d"/></svg></span></div>
 <p class="cvfor">For adult ICU nurses, orientation through year three &nbsp;&bull;&nbsp; General edition</p>
 <p class="cved">November 2026 &nbsp;&bull;&nbsp; For any adult ICU</p>
@@ -35077,7 +35076,7 @@ Zeroing a transducer, <strong><a class="xr" href="#x16-3">16.3</a></strong></p>
     const first = BYID['sFWD'] != null ? BYID['sFWD'] : 0;
     // UI1b: a tile Home. Search first, then one way forward (Start or Continue, with how far you are), then the tools as tiles.
     // The cover is on the About page (Hanniel 23:24 did not want it at the end of Home).
-    page.innerHTML = '<div class="home tiles"><div class="hhead ui"><img src="icon-192.png" alt=""><p><b>Reston Bedside Ref</b><small>Orientation to CCRN: An ICU Nurse&rsquo;s Bedside Reference</small></p></div>' +
+    page.innerHTML = '<div class="home tiles"><div class="hhead ui"><img src="icon-192.png" alt=""><p><b>Reston Bedside Ref</b><small>An ICU nurse&rsquo;s bedside reference for learning on the unit</small></p></div>' +
       '<button type="button" class="hsearch ui" data-act="opensearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" stroke-linejoin="round"><circle cx="11" cy="11" r="7.5"/><line x1="16.3" y1="16.3" x2="20.8" y2="20.8"/></svg><span>Search the book, labs, drips and calculators</span></button></div>';
     // one way forward, like turning the page: Start for new readers, Continue for returning ones
     const b = document.createElement('button'); b.className = 'btn gostart hero';
@@ -35099,15 +35098,13 @@ Zeroing a transducer, <strong><a class="xr" href="#x16-3">16.3</a></strong></p>
   // ---------- My level (build F6): what Home puts first. Each list only points to sections already in the book;
   // titles come from the book at run time, and an id the edition lacks is skipped ----------
   const LEVELS = {
-    all: { name: 'All', order: ['tools', 'exam', 'pearl', 'shelf'] },   // UI1b: tools first, for a fast bedside lookup; the exam countdown (when a date is set) right after
+    all: { name: 'All', order: ['tools', 'pearl', 'shelf'] },   // UI1b: tools first, for a fast bedside lookup; the exam countdown (when a date is set) right after
     newgrad: { name: 'New grad', h: 'Start here', sub: 'Orientation and your first year, in reading order',
-      ids: ['s1', 's3', 's6', 's7', 's8', 's9', 's10', 's11', 'x21-0'], order: ['list', 'pearl', 'tools', 'exam', 'shelf'] },
+      ids: ['s1', 's3', 's6', 's7', 's8', 's9', 's10', 's11', 'x21-0'], order: ['list', 'pearl', 'tools', 'shelf'] },
     experienced: { name: 'Experienced', h: 'Bedside reference', sub: 'Reference sections, arrival pathways and target tables',
-      ids: ['s32', 's33', 's34', 's35', 'x25-33', 'x22-59', 'x22-60', 'x26-33', 'x26-35'], order: ['tools', 'exam', 'shelf', 'list', 'pearl'] },
-    ccrn: { name: 'CCRN prep', h: 'CCRN prep', sub: 'The exam, the test plan and thinking across systems',
-      ids: ['x36-1', 'x36-3', 's38', 's37', 's39'], order: ['exam', 'list', 'pearl', 'tools', 'shelf'] }
+      ids: ['s32', 's33', 's34', 's35', 'x25-33', 'x22-59', 'x22-60', 'x26-33', 'x26-35'], order: ['tools', 'shelf', 'list', 'pearl'] }
   };
-  const LV_KEYS = ['all', 'newgrad', 'experienced', 'ccrn'];
+  const LV_KEYS = ['all', 'newgrad', 'experienced'];
   const level = () => (LEVELS[settings.level] ? settings.level : 'all');
   function lvlItem(id) {
     const w = place(id); if (!w) return '';
@@ -36918,6 +36915,7 @@ Zeroing a transducer, <strong><a class="xr" href="#x16-3">16.3</a></strong></p>
       html += row(i, esc(c.num || ''), esc(c.title));
     });
     list.innerHTML = html + (open ? '</div></div>' : '');
+    $$('#toclist .tgrp').forEach((gr) => { const h = $('.tgt', gr); if (h && /CCRN/i.test(h.textContent)) gr.hidden = true; });   // personal build: Part VII hidden
     list.addEventListener('click', (e) => {
       const t = e.target.closest('.tg');
       if (t) { e.preventDefault(); e.stopPropagation(); toggleGroup(t.parentNode); return; }
