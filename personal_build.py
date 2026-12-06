@@ -33,16 +33,16 @@ JS = r"""
   function rpolList() {
     const D = rpolData(), P = D.policies;
     const qv = ($('#rpq') || {}).value || '', terms = qv.trim().toLowerCase().split(/\s+/).filter(Boolean);
-    const cv = ($('#rpc') || {}).value || '', fo = ($('#rpo') || {}).checked, fc = ($('#rpn') || {}).checked;
+    const cv = ($('#rpc') || {}).value || '', fo = ($('#rpo') || {}).checked;
     const mk = (t) => { let x = esc(t); terms.forEach((w) => { const re = new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'); x = x.replace(re, '<mark class="hit">$1</mark>'); }); return x; };
     let h = '', n = 0, last = '';
     P.forEach((p) => {
-      if (cv && p.category !== cv) return; if (fo && !p.open_item) return; if (fc && p.review_status !== 'current') return;
+      if (cv && p.category !== cv) return; if (fo && !p.open_item) return;
       const hay = (p.title + ' ' + p.id + ' ' + p.category + ' ' + p.key_points.join(' ') + ' ' + (p.open_item || '')).toLowerCase();
       for (const w of terms) if (hay.indexOf(w) < 0) return;
       n++;
       if (p.category !== last) { h += '<h3 class="rpcat">' + esc(p.category) + '</h3>'; last = p.category; }
-      const ch = [p.review_status === 'past' ? 'Past review date' : 'Current'];
+      const ch = [];
       if (p.outdated_emr_steps) ch.push('Expanse note'); if (p.on_hold) ch.push('On hold'); else if (p.open_item) ch.push('Open item');
       h += '<details class="rpol"' + (terms.length && n <= 5 ? ' open' : '') + '><summary><b>' + mk(p.title) + '</b> ' + ch.map((c) => '<span class="rpchip">' + c + '</span>').join(' ') + '</summary>' +
         '<p class="rvnote">Reston policy ' + esc(p.id) + ', approved ' + esc(p.last_approved) + ', next review ' + esc(p.next_review) + '</p>' +
@@ -62,7 +62,7 @@ JS = r"""
       '<p class="exwarn"><b>On the unit, the current policy and the provider order win.</b> The charge nurse or educator settles anything unclear. Do not share this copy.</p>' +
       '<div class="rpctl ui"><input id="rpq" type="search" autocomplete="off" placeholder="Search, e.g. vanco, SLED, K" aria-label="Search policies">' +
       '<select id="rpc" aria-label="Category"><option value="">All categories</option>' + cats.map((c) => '<option>' + esc(c) + '</option>').join('') + '</select>' +
-      '<label><input id="rpo" type="checkbox"> Open items only</label><label><input id="rpn" type="checkbox"> Current only</label></div>' +
+      '<label><input id="rpo" type="checkbox"> Open items only</label></div>' +
       '<p class="exfine" id="rpcount" role="status" aria-live="polite"></p><div id="rplist"></div>';
     page.innerHTML = '<div id="content" class="terms about review rpolpage">' + h + '</div><div class="chnav ui"><button data-act="home"><small>&larr; Back to</small><b>Home</b></button></div>';
     markToc(-1); $('#prog i').style.width = '0'; window.scrollTo(0, 0);
@@ -97,7 +97,7 @@ rep("""    // drug monographs first: searching a drug name should land on its fu
       const rp = rpolData().policies.filter((x) => hasT(x.title + ' ' + x.key_points.join(' ')));
       if (rp.length) {
         html += '<div class="rgrp">Reston policies <small>(' + rp.length + ')</small></div>';
-        rp.slice(0, 8).forEach((x) => { html += '<button class="res rpres" data-go="policies" data-q="' + esc(raw) + '"><b>' + esc(x.title) + '</b><span class="loc">Reston policy ' + esc(x.id) + ' &middot; ' + esc(x.category) + (x.review_status === 'past' ? ' &middot; past review date' : '') + '</span></button>'; });
+        rp.slice(0, 8).forEach((x) => { html += '<button class="res rpres" data-go="policies" data-q="' + esc(raw) + '"><b>' + esc(x.title) + '</b><span class="loc">Reston policy ' + esc(x.id) + ' &middot; ' + esc(x.category) + '</span></button>'; });
         if (rp.length > 8) html += '<button class="res rpres" data-go="policies" data-q="' + esc(raw) + '"><b>See all ' + rp.length + ' matching policies</b></button>';
         total += rp.length;
       }
@@ -156,7 +156,6 @@ def rpbox(ids):
     for i in ids:
         x = PBY[i]
         chips = []
-        if x.get('review_status') == 'past': chips.append('past review date')
         if x.get('outdated_emr_steps'): chips.append('Meditech steps, now Expanse')
         if x.get('on_hold'): chips.append('on hold')
         if x.get('open_item'): chips.append('open question')
@@ -192,8 +191,8 @@ if FT:
         "      const hay = (p.title + ' ' + p.id + ' ' + p.category + ' ' + p.key_points.join(' ') + ' ' + (p.open_item || '')).toLowerCase();\n      let ftHit = false;\n      for (const w of terms) if (hay.indexOf(w) < 0) { if (fts && ftText(p.id).toLowerCase().indexOf(w) >= 0) ftHit = true; else return; }")
     rep("    const cv = ($('#rpc') || {}).value || '', fo",
         "    const fts = ($('#rpf') || {}).checked !== false;\n    const cv = ($('#rpc') || {}).value || '', fo")
-    rep("<label><input id=\"rpn\" type=\"checkbox\"> Current only</label></div>' +",
-        "<label><input id=\"rpn\" type=\"checkbox\"> Current only</label><label><input id=\"rpf\" type=\"checkbox\" checked> Search full text</label></div>' +")
+    rep("<label><input id=\"rpo\" type=\"checkbox\"> Open items only</label></div>' +",
+        "<label><input id=\"rpo\" type=\"checkbox\"> Open items only</label><label><input id=\"rpf\" type=\"checkbox\" checked> Search full text</label></div>' +")
     rep("  function rpolList() {", r"""  let RPFT = null;
   function rpolFT() { if (!RPFT) { const el = document.getElementById('rpolft'); RPFT = el ? JSON.parse(el.textContent) : {}; } return RPFT; }
   function ftText(id) { const v = rpolFT()[id]; if (!v) return ''; if (typeof v === 'string') return v; return v.map((b) => b.tb ? b.tb.map((r) => r.join(' ')).join(' ') : (b.m ? b.m + ' ' : '') + (b.h || b.p || b.li || '')).join('\n'); }
@@ -269,8 +268,7 @@ CCRN exam expects.</p>""", """oxygenation, transplantation) are covered for reco
 <p><strong>Reston policies are built in.</strong> After each Institutional Variation Alert that has a matching
 policy, a <strong>Reston policy</strong> box shows the policy&rsquo;s approval and review dates, its key points, and
 its full text read from the paper scans. All 103 policies are also on the <a href="#/policies" data-go="policies">Reston
-policies</a> page, searchable by title, key point or full text. Flags mark policies past their review date,
-policies that still describe Meditech steps, and policies with an open question. The summaries are personal study
+policies</a> page, searchable by title, key point or full text. Flags mark policies that still describe Meditech steps and policies with an open question. The summaries are personal study
 notes, and the scanned text can contain reading errors, so check numbers against the current policy.</p>
 
 <p><strong>Unit facts the general book does not know.</strong> The unit charts in Expanse, not Meditech. Its renal
@@ -280,8 +278,8 @@ rep("""It has not been reviewed or approved by any hospital, health system, or c
 Hospital Center. The Reston policy summaries in this edition are personal study notes, not official copies.""")
 rep("""<p><strong>Where this guide and your unit disagree, your unit is right.</strong> Where this guide and a
 physician order disagree, ask &mdash; and escalate if the answer does not resolve your concern.</p></div>""",
-    """<p><strong>Where this guide and a current Reston policy disagree, the policy is right.</strong> Where a policy is
-past its review date or seems out of step with current practice, ask the charge nurse or educator. Where this guide
+    """<p><strong>Where this guide and a current Reston policy disagree, the policy is right.</strong> Where a policy seems out of
+step with current practice, ask the charge nurse or educator. Where this guide
 and a provider order disagree, ask, and escalate if the answer does not resolve your concern.</p></div>""")
 rep("""the crosswalk in Section <a class="xr" href="#s40">32</a> to plan which skills to get signed off on
 your next shift.</p>""", """the crosswalk in Section <a class="xr" href="#s40">32</a> to plan which skills to get signed off on
