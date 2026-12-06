@@ -1561,11 +1561,32 @@ html { background: var(--bg); }
 :root[data-theme="light"] .oitem.cur, :root:not([data-theme]) .oitem.cur { border-color: var(--burg); }
 
 
+/* Red flag cards (Section 10): solid true-red header bar, red frame, light red body (Dec 5, 2026; Hanniel asked for true red, not the burgundy) */
+#content .rfcard { --rf: #c8102e; --rf-d: #a00d24; }
+:root[data-theme="dark"] #content .rfcard { --rf-d: #ff8f9c; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) #content .rfcard { --rf-d: #ff8f9c; } }
+#content .rfcard { border: 2px solid var(--rf); border-radius: 12px; margin: 1.5em 0; overflow: hidden; background: var(--rfbg, #fdf0f1); box-shadow: 0 2px 6px rgba(0,0,0,.12); }
+#content .rfcard > h4.rfhead { display: flex; align-items: center; gap: 9px; margin: 0; padding: 9px 12px 7px; background: var(--rf); color: #fff; font-size: 1.08em; letter-spacing: .01em; }
+#content .rfcard > h4.rfhead::before { content: "!"; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: #fff; color: var(--rf); font-weight: 800; font-size: .95em; line-height: 1; }
+#content .rfcard > :not(h4) { margin-left: 12px; margin-right: 12px; }
+#content .rfcard > :last-child { margin-bottom: 12px; }
+#content .rfcard > p > strong:first-child { color: var(--rf-d); text-transform: uppercase; font-size: .86em; letter-spacing: .05em; }
+#content .rfcard .box { background-color: #fff; border-color: var(--rf); }
+:root[data-theme="dark"] #content .rfcard { --rfbg: #2a1a1e; }
+:root[data-theme="dark"] #content .rfcard .box { background-color: var(--box); }
+:root[data-theme="dark"] #content .rfcard > h4.rfhead { color: #fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) #content .rfcard { --rfbg: #2a1a1e; } :root:not([data-theme]) #content .rfcard .box { background-color: var(--box); } :root:not([data-theme]) #content .rfcard > h4.rfhead { color: #fff; } }
+:root[data-theme="lowvision"] #content .rfcard { border-color: #ffd400; --rfbg: #000; }
+:root[data-theme="lowvision"] #content .rfcard > h4.rfhead { background: #000; color: #ffd400; border-bottom: 2px solid #ffd400; }
+:root[data-theme="lowvision"] #content .rfcard > h4.rfhead::before { background: #ffd400; color: #000; }
+:root[data-theme="lowvision"] #content .rfcard > p > strong:first-child { color: #ffd400; }
+:root[data-theme="lowvision"] #content .rfcard .box { background-color: #000; border-color: #ffd400; }
+
 </style>
 <style id="rpolcss">.rpctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}.rpctl input[type=search]{flex:1 1 220px;min-width:0;font:inherit;padding:8px 10px;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit}.rpctl select{font:inherit;padding:8px;border-radius:8px}.rpctl label{display:flex;gap:4px;align-items:center}details.rpol{border:1px solid currentColor;border-radius:10px;margin:8px 0;padding:0 12px}details.rpol summary{cursor:pointer;padding:10px 0}.rpchip{display:inline-block;font-size:.72em;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 7px;margin:2px 2px 0 0}h3.rpcat{margin-top:1.4em}.rpiv{border:1px solid #7da292;border-left:5px solid #163c75;border-radius:8px;padding:6px 12px;margin:10px 0;background:rgba(125,162,146,.12)}.rpivh{margin:4px 0;font-weight:800;font-size:.8em;letter-spacing:.06em;text-transform:uppercase}details.rpivp{margin:4px 0;border-top:1px solid rgba(125,162,146,.5)}details.rpivp summary{cursor:pointer;padding:6px 0}.rpivm{display:block;font-size:.78em;opacity:.85}.rpivm .rpchip{margin-left:6px}.rpivo{font-size:.9em}details.rpft{margin:6px 0 8px;border:1px dashed rgba(125,162,146,.9);border-radius:8px;padding:0 10px}details.rpft summary{cursor:pointer;padding:6px 0;font-weight:700}.rpftb{font-size:.92em;line-height:1.5;overflow-wrap:anywhere}.rpftb p{margin:.35em 0}.rpfh{font-weight:800;margin-top:.9em!important;letter-spacing:.02em}.rpfli{display:flex;gap:.5em;margin:.25em 0}.rpfm{flex:0 0 1.9em;text-align:right;font-weight:600}.rpftw{overflow-x:auto;margin:.5em 0}.rpftt{border-collapse:collapse;width:100%;table-layout:fixed;font-size:.95em}.rpftt td:first-child,.rpftt th:first-child{width:56%}.rpftt.rpftg{table-layout:auto}.rpftt.rpftg td:first-child{width:auto}.rpftt td,.rpftt th{border:1px solid rgba(125,162,146,.7);padding:4px 6px;vertical-align:top;text-align:left}.rpftt th{background:rgba(125,162,146,.18)}.rpftn{font-size:.85em;opacity:.85;font-style:italic}</style>
 <meta name="robots" content="noindex, nofollow">
 </head>
-<body data-build="2026-12-05.1827">
+<body data-build="2026-12-05.1923">
 <button type="button" id="skipBtn" class="skip">Skip to content</button>
 <header id="bar">
   <h1 id="appH1" class="srt">Reston Bedside Ref</h1>
@@ -1696,7 +1717,7 @@ html { background: var(--bg); }
   <div class="setrow offrow"><span>Back up and restore</span></div>
   <div class="btnrow"><button class="btn alt" id="setBackup" type="button">Back up</button><button class="btn alt" id="setRestore" type="button">Restore from backup</button></div>
   <div class="btnrow"><button class="btn alt" id="setReset">Reset to defaults</button></div>
-  <p class="fine">Auto follows your device&rsquo;s light or dark setting. Night is a dim, warm theme for night shifts: near-black with soft amber text and no blue. Low vision uses white and yellow on black at high contrast. Night schedule switches to Night from 19:00 to 07:00 by your device&rsquo;s clock, then back to your theme; it never replaces Low vision. Keep screen on stops the screen from dimming while the app is open (it uses more battery, and it turns off when you leave the app). Continuous adds the next chapter as you scroll. Quick shows each section&rsquo;s headings, tables, boxes, lists and self-checks, with a Show text button wherever prose is folded away; Deep shows everything. Wide tables: Scroll keeps the first column in place while you scroll a wide table sideways; Cards shows each row of a simple table as a card on phones and narrow windows. Bottom toolbar puts Home, Contents, Search, Notes and Aa at the bottom of the screen on phones, within reach of your thumb. My level changes what Home shows first: New grad puts the orientation sections first, Experienced puts Quick lookup, the calculators and the reference sections first; All is the usual Home. Show Advanced sections open decides whether the Advanced blocks under some topics (the technical layer: full terminology, trial details, hemodynamic and drug detail, CCRN-level nuance) start expanded or collapsed; Follow my level opens them for Experienced. Quick hides them. Settings are saved on this device.<br>Edition of November 7, 2026 (revised November 10, 2026), adapted from the second edition (October 31, 2026). App build 2026-12-05.1827.<br><a href="#/news" data-go="news" style="color:var(--link)">What&rsquo;s new</a> &middot; <a href="#/about" data-go="about" style="color:var(--link)">About this app</a> &middot; <a href="#/terms" data-go="terms" style="color:var(--link)">Disclaimer and terms of use</a><br>&copy; 2026 Hanniel G. Ortiz &middot; <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener" target="_blank" style="color:var(--link)">CC BY-NC-ND 4.0</a></p>
+  <p class="fine">Auto follows your device&rsquo;s light or dark setting. Night is a dim, warm theme for night shifts: near-black with soft amber text and no blue. Low vision uses white and yellow on black at high contrast. Night schedule switches to Night from 19:00 to 07:00 by your device&rsquo;s clock, then back to your theme; it never replaces Low vision. Keep screen on stops the screen from dimming while the app is open (it uses more battery, and it turns off when you leave the app). Continuous adds the next chapter as you scroll. Quick shows each section&rsquo;s headings, tables, boxes, lists and self-checks, with a Show text button wherever prose is folded away; Deep shows everything. Wide tables: Scroll keeps the first column in place while you scroll a wide table sideways; Cards shows each row of a simple table as a card on phones and narrow windows. Bottom toolbar puts Home, Contents, Search, Notes and Aa at the bottom of the screen on phones, within reach of your thumb. My level changes what Home shows first: New grad puts the orientation sections first, Experienced puts Quick lookup, the calculators and the reference sections first; All is the usual Home. Show Advanced sections open decides whether the Advanced blocks under some topics (the technical layer: full terminology, trial details, hemodynamic and drug detail, CCRN-level nuance) start expanded or collapsed; Follow my level opens them for Experienced. Quick hides them. Settings are saved on this device.<br>Edition of November 7, 2026 (revised November 10, 2026), adapted from the second edition (October 31, 2026). App build 2026-12-05.1923.<br><a href="#/news" data-go="news" style="color:var(--link)">What&rsquo;s new</a> &middot; <a href="#/about" data-go="about" style="color:var(--link)">About this app</a> &middot; <a href="#/terms" data-go="terms" style="color:var(--link)">Disclaimer and terms of use</a><br>&copy; 2026 Hanniel G. Ortiz &middot; <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener" target="_blank" style="color:var(--link)">CC BY-NC-ND 4.0</a></p>
 </section>
 
 <section id="tourSheet" class="panel sheet" role="dialog" aria-modal="true" aria-labelledby="tourH" hidden>
@@ -2153,7 +2174,7 @@ the order, the pharmacy, and your preceptor or charge nurse.
 </template>
 <template id="about"><h2 id="about-top"><span class="h2ttl">About this app</span></h2>
 <p><strong>Reston Bedside Ref</strong> is an offline reading app for <em>Orientation to CCRN: An ICU Nurse&rsquo;s Bedside Reference</em>: a reference and a course for adult ICU nurses, from orientation through the first years and CCRN preparation. It covers adult patients only; pediatric and neonatal ICU practice is not included. It has 52 sections in eight parts, with drug monographs, lab values, skills, practice cases and self-checks.</p>
-<p class="tiny">Edition of November 7, 2026 (revised November 10, 2026), adapted from the second edition (October 31, 2026). App build 2026-12-05.1827.</p>
+<p class="tiny">Edition of November 7, 2026 (revised November 10, 2026), adapted from the second edition (October 31, 2026). App build 2026-12-05.1923.</p>
 <h3>What you can do</h3>
 <ul>
 <li><strong>Move around a section:</strong> an On this page outline of its subsections, with a You are here marker, and a Back to top button that appears as you scroll.</li>
@@ -3274,7 +3295,7 @@ patient's baseline on arrival.</p>
 <li><strong>A better number is not a better patient.</strong> A pressor can lift the BP while the cause is still there. Ask what moved it.</li>
 <li><strong>Their baseline, not the textbook.</strong> A pupil that was 3 mm and brisk and is now 5 mm and sluggish is a change, even with the same GCS. Chart a clear baseline at the start of the shift.</li>
 </ul>
-<h4 class="pill c3">Red flag: Hypotension</h4>
+<div class="rfcard"><h4 class="rfhead">Red flag: Hypotension</h4>
 <p><strong>Why it matters.</strong> Low pressure means organs may not be getting enough flow. Treat it as a perfusion problem and look for the reason.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3301,8 +3322,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> Bleeding you cannot see (retroperitoneum, thigh, chest). Early sepsis can look warm and well. An obstruction (tension pneumothorax, tamponade, PE) will not answer to pressors alone.</div>
 <p><strong>Escalate when.</strong> MAP stays under goal after your first steps; pressor doses keep climbing; lactate rises or fails to clear; mental status or urine output falls.</p>
-<p><strong>Common mistake.</strong> Giving bolus after bolus without asking why the pressure is low. Fluid replaces volume; it does not fix the cause.</p>
-<h4 class="pill c4">Red flag: Tachycardia</h4>
+<p><strong>Common mistake.</strong> Giving bolus after bolus without asking why the pressure is low. Fluid replaces volume; it does not fix the cause.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Tachycardia</h4>
 <p><strong>Why it matters.</strong> A fast rate is usually the body making up for something. Find the driver before you treat the number.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3327,8 +3348,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> A fast rate is often the first sign of shock, before the pressure falls. A wide regular rhythm is VT until shown otherwise.</div>
 <p><strong>Escalate when.</strong> The rate does not settle as the cause is treated; BP, mentation or perfusion worsen; the rhythm changes; you cannot find the cause.</p>
-<p><strong>Common mistake.</strong> Asking for a rate-slowing drug for sinus tachycardia. Slowing a heart that is compensating can drop the pressure.</p>
-<h4 class="pill c0">Red flag: Bradycardia</h4>
+<p><strong>Common mistake.</strong> Asking for a rate-slowing drug for sinus tachycardia. Slowing a heart that is compensating can drop the pressure.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Bradycardia</h4>
 <p><strong>Why it matters.</strong> A slow rate is an emergency only if the patient is not tolerating it. A heart rate typically below 50 suggests a true bradyarrhythmia<sup class="cite"><a href="#r-s10-3">3</a></sup>.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3352,8 +3373,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> The guideline supports atropine for block believed to be at the AV node level<sup class="cite"><a href="#r-s10-4">4</a></sup>; in Mobitz II or complete block, have pacing ready rather than waiting on atropine. Atropine should not be given after a heart transplant<sup class="cite"><a href="#r-s10-4">4</a></sup>. A slow rate with a low pressure can be late shock.</div>
 <p><strong>Escalate when.</strong> Any sign of compromise; the block gets worse; no response to atropine; potassium is high.</p>
-<p><strong>Common mistake.</strong> Treating the number. Athletic training is a listed reversible cause of a slow sinus rate<sup class="cite"><a href="#r-s10-4">4</a></sup>; look at the patient first.</p>
-<h4 class="pill c1">Red flag: New arrhythmia</h4>
+<p><strong>Common mistake.</strong> Treating the number. Athletic training is a listed reversible cause of a slow sinus rate<sup class="cite"><a href="#r-s10-4">4</a></sup>; look at the patient first.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: New arrhythmia</h4>
 <p><strong>Why it matters.</strong> Stable or unstable decides everything that follows.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3377,8 +3398,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> PEA looks like a rhythm; only a pulse check tells you. Rarely, hyperkalemia or sodium channel blockade can present with a wide-complex tachycardia<sup class="cite"><a href="#r-s10-1">1</a></sup>. In torsades, correcting electrolyte abnormalities, particularly hypokalemia, is also advisable<sup class="cite"><a href="#r-s10-1">1</a></sup>.</div>
 <p><strong>Escalate when.</strong> Any instability; no response to the first treatment; the rhythm keeps changing; no pulse means a code.</p>
-<p><strong>Common mistake.</strong> Reacting to the screen alone. Artifact can look like VT and a dangerous rhythm can look calm; check the patient every time.</p>
-<h4 class="pill c2">Red flag: Chest pain</h4>
+<p><strong>Common mistake.</strong> Reacting to the screen alone. Artifact can look like VT and a dangerous rhythm can look calm; check the patient every time.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Chest pain</h4>
 <p><strong>Why it matters.</strong> Rule out the killers first: acute coronary syndrome, aortic dissection and pulmonary embolism<sup class="cite"><a href="#r-s10-5">5</a></sup>. A sedated or intubated patient cannot tell you.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3402,8 +3423,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> Dissection can show inferior MI changes on the ECG<sup class="cite"><a href="#r-s10-6">6</a></sup>. Women, older adults and people with diabetes more often present with nausea, fatigue and shortness of breath<sup class="cite"><a href="#r-s10-5">5</a></sup>, and the guideline no longer uses the word atypical<sup class="cite"><a href="#r-s10-5">5</a></sup>. In dissection, IV beta-blockers are the initial management and the systolic goal is under 120 mm Hg<sup class="cite"><a href="#r-s10-7">7</a></sup>, as ordered.</div>
 <p><strong>Escalate when.</strong> Any ST change; pain with low BP or hypoxia; unequal arm pressures; pain that does not settle.</p>
-<p><strong>Common mistake.</strong> Waiting for the patient to say the words. In a sedated patient a new fast rate, sweating, a BP swing or an ST change may be the only sign.</p>
-<h4 class="pill c3">Red flag: Rising lactate</h4>
+<p><strong>Common mistake.</strong> Waiting for the patient to say the words. In a sedated patient a new fast rate, sweating, a BP swing or an ST change may be the only sign.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Rising lactate</h4>
 <p><strong>Why it matters.</strong> Lactate is a warning, not a diagnosis. The trend tells you whether resuscitation is working.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3425,8 +3446,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> Sepsis-3 defines septic shock as vasopressors needed to keep the MAP at 65 with a lactate above 2 mmol/L despite adequate volume resuscitation<sup class="cite"><a href="#r-s10-8">8</a></sup>, and that combination carries a hospital mortality above 40%<sup class="cite"><a href="#r-s10-8">8</a></sup>. A normal BP with a high lactate still needs a cause.</div>
 <p><strong>Escalate when.</strong> Lactate rises or does not fall on repeat; pressor needs climb; urine output or mentation falls.</p>
-<p><strong>Common mistake.</strong> Calling the patient stable because the BP is fine. Trend the lactate with the rest of the picture.</p>
-<h4 class="pill c4">Red flag: Hypoxia</h4>
+<p><strong>Common mistake.</strong> Calling the patient stable because the BP is fine. Trend the lactate with the rest of the picture.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Hypoxia</h4>
 <p><strong>Why it matters.</strong> SpO2 shows oxygenation only. Check the patient, the probe, and how much support it takes to hold the number.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3451,8 +3472,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> The same SpO2 on far more oxygen is a sicker patient. Agitation can be hypoxia: check the oxygen before you sedate.</div>
 <p><strong>Escalate when.</strong> SpO2 stays under target after your first steps; oxygen needs keep climbing; work of breathing or mentation worsens.</p>
-<p><strong>Common mistake.</strong> Turning the oxygen up and walking away. Name the likely cause and chart the support it took.</p>
-<h4 class="pill c0">Red flag: Respiratory distress</h4>
+<p><strong>Common mistake.</strong> Turning the oxygen up and walking away. Name the likely cause and chart the support it took.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Respiratory distress</h4>
 <p><strong>Why it matters.</strong> Breathing hard is failure on the way, even with a good SpO2, and fatigue comes fast.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3476,8 +3497,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> A rising CO2 can cause marked confusion, obtundation or coma<sup class="cite"><a href="#r-s10-11">11</a></sup>. Opioid or benzodiazepine overdose is a common cause of ventilatory failure<sup class="cite"><a href="#r-s10-11">11</a></sup>.</div>
 <p><strong>Escalate when.</strong> The rate keeps climbing despite treatment; the ABG shows a rising CO2; the patient tires or speech shrinks to single words.</p>
-<p><strong>Common mistake.</strong> Reading calmer as better. A tired patient slows down right before they stop.</p>
-<h4 class="pill c1">Red flag: Altered mental status</h4>
+<p><strong>Common mistake.</strong> Reading calmer as better. A tired patient slows down right before they stop.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Altered mental status</h4>
 <p><strong>Why it matters.</strong> A new change from baseline always has a cause, and some causes do harm fast.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3502,8 +3523,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> Quiet, withdrawn delirium is easy to miss, and delirium is often overlooked by clinicians<sup class="cite"><a href="#r-s10-12">12</a></sup>. Withdrawal syndromes, urinary retention and fecal impaction are listed causes too<sup class="cite"><a href="#r-s10-12">12</a></sup>.</div>
 <p><strong>Escalate when.</strong> GCS drops; pupils change; the airway is at risk; no clear reversible cause.</p>
-<p><strong>Common mistake.</strong> Sedating agitation before you check glucose, oxygen, pain and the bladder.</p>
-<h4 class="pill c2">Red flag: Raised ICP</h4>
+<p><strong>Common mistake.</strong> Sedating agitation before you check glucose, oxygen, pain and the bladder.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Raised ICP</h4>
 <p><strong>Why it matters.</strong> A new pupil or GCS change is a neuro emergency. Call before you finish the full exam.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3528,8 +3549,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> The Cushing reflex (systolic hypertension with a wider pulse pressure, irregular respirations and bradycardia)<sup class="cite"><a href="#r-s10-13">13</a></sup> is a late sign. Hyperventilation can decrease ICP only temporarily in emergencies<sup class="cite"><a href="#r-s10-13">13</a></sup>, and prolonged prophylactic hyperventilation to a PaCO2 of 25 or less is not recommended<sup class="cite"><a href="#r-s10-14">14</a></sup>.</div>
 <p><strong>Escalate when.</strong> Any new pupil change; GCS falls; ICP above 22 or CPP under 60; the breathing pattern changes.</p>
-<p><strong>Common mistake.</strong> Treating pupil checks as routine. Compare each one with the last and chart it.</p>
-<h4 class="pill c3">Red flag: Low or no urine output</h4>
+<p><strong>Common mistake.</strong> Treating pupil checks as routine. Compare each one with the last and chart it.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Low or no urine output</h4>
 <p><strong>Why it matters.</strong> Urine output is a live read on kidney perfusion. Under 0.5 mL/kg/hour for 6 to 12 hours is stage 1 acute kidney injury<sup class="cite"><a href="#r-s10-15">15</a></sup>.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3553,8 +3574,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> A kinked or clotted catheter is the most fixable cause. Rising potassium in a patient who is not making urine is a rhythm risk.</div>
 <p><strong>Escalate when.</strong> No urine after you rule out a catheter problem; potassium or creatinine rising; under 0.3 mL/kg/hour for 24 hours or anuria for 12 hours (stage 3)<sup class="cite"><a href="#r-s10-15">15</a></sup>.</p>
-<p><strong>Common mistake.</strong> Calling before you check the tubing and scan the bladder.</p>
-<h4 class="pill c4">Red flag: Fluid overload</h4>
+<p><strong>Common mistake.</strong> Calling before you check the tubing and scan the bladder.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Fluid overload</h4>
 <p><strong>Why it matters.</strong> Swollen legs can wait. Wet lungs cannot.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3577,8 +3598,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> Of acute pulmonary edema, 30 to 40% of cases result from acute coronary ischemia<sup class="cite"><a href="#r-s10-16">16</a></sup>, so get an ECG. Diuresis drops potassium and magnesium.</div>
 <p><strong>Escalate when.</strong> SpO2 or work of breathing worsens; no output after the diuretic; BP falls with diuresis.</p>
-<p><strong>Common mistake.</strong> Looking only at the last day of intake and output. A patient many liters positive over several days is overloaded even if the latest day looks even.</p>
-<h4 class="pill c0">Red flag: New fever</h4>
+<p><strong>Common mistake.</strong> Looking only at the last day of intake and output. A patient many liters positive over several days is overloaded even if the latest day looks even.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: New fever</h4>
 <p><strong>Why it matters.</strong> In the ICU a new fever is infection until shown otherwise, and infection may also be present in the absence of fever<sup class="cite"><a href="#r-s10-17">17</a></sup>.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3603,8 +3624,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> Without an obvious source outside the chest, all patients should undergo chest radiography<sup class="cite"><a href="#r-s10-17">17</a></sup>. Fever should not be a routine target for antipyretic administration<sup class="cite"><a href="#r-s10-17">17</a></sup>.</div>
 <p><strong>Escalate when.</strong> Fever with any instability; rising lactate; no source found; still febrile on antibiotics.</p>
-<p><strong>Common mistake.</strong> Giving acetaminophen and moving on, without cultures or a search for the source.</p>
-<h4 class="pill c1">Red flag: Hypothermia</h4>
+<p><strong>Common mistake.</strong> Giving acetaminophen and moving on, without cultures or a search for the source.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Hypothermia</h4>
 <p><strong>Why it matters.</strong> Hypothermia is a core body temperature of 35 degrees C or lower<sup class="cite"><a href="#r-s10-19">19</a></sup>. In an ICU patient, think sepsis before cold exposure.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3627,8 +3648,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> Afterdrop: the core temperature can keep falling during movement or early rewarming<sup class="cite"><a href="#r-s10-19">19</a></sup>. Successful <a href="#x41-3" class="proc">defibrillation</a> is difficult if body temperature is low<sup class="cite"><a href="#r-s10-19">19</a></sup>.</div>
 <p><strong>Escalate when.</strong> Any arrhythmia; BP falls during rewarming; no clear cause; the temperature is not rising.</p>
-<p><strong>Common mistake.</strong> Warming the patient without asking why they are cold.</p>
-<h4 class="pill c2">Red flag: Bleeding</h4>
+<p><strong>Common mistake.</strong> Warming the patient without asking why they are cold.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Bleeding</h4>
 <p><strong>Why it matters.</strong> A rising heart rate and a falling hemoglobin with nothing visible is internal bleeding until shown otherwise. Low BP comes late.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3652,9 +3673,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> The restrictive transfusion threshold of 7 g/dL is for adults who are hemodynamically stable<sup class="cite"><a href="#r-s10-20">20</a></sup>; active bleeding is treated by the whole picture, not one number. A cold patient bleeds more (Hypothermia card).</div>
 <p><strong>Escalate when.</strong> Any instability; hemoglobin falling between draws; bleeding from several sites; no response to resuscitation.</p>
-<p><strong>Common mistake.</strong> Waiting for the BP to fall. A rising heart rate and a falling hemoglobin are the early signs.</p>
-
-<h4 class="pill c3">Red flag: Electrolyte crisis</h4>
+<p><strong>Common mistake.</strong> Waiting for the BP to fall. A rising heart rate and a falling hemoglobin are the early signs.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Electrolyte crisis</h4>
 <p><strong>Why it matters.</strong> Potassium, magnesium, sodium and calcium run the heart, the brain and the muscles. How fast a value changed matters as much as the value itself.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3681,8 +3701,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> Raising sodium too fast can cause osmotic demyelination<sup class="cite"><a href="#r-s10-23">23</a></sup>. On digoxin, even mild hypokalemia brings a risk of conduction abnormalities<sup class="cite"><a href="#r-s10-22">22</a></sup>.</div>
 <p><strong>Escalate when.</strong> Any ECG change; a critical value; a level that does not correct after replacement; a seizure or new confusion.</p>
-<p><strong>Common mistake.</strong> Replacing potassium again and again without checking magnesium.</p>
-<h4 class="pill c4">Red flag: Drug-induced instability</h4>
+<p><strong>Common mistake.</strong> Replacing potassium again and again without checking magnesium.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: Drug-induced instability</h4>
 <p><strong>Why it matters.</strong> A sudden change is often a drug before it is the disease. Look at what was given, when, and how much.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3710,8 +3730,8 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> The half-life of naloxone is about 1 hour, shorter than some opioids<sup class="cite"><a href="#r-s10-24">24</a></sup>, so breathing can slow again, above all with long-acting opioids such as methadone. On dexmedetomidine, low BP and a slow heart rate are more pronounced with hypovolemia, diabetes, chronic hypertension and in older patients<sup class="cite"><a href="#r-s10-25">25</a></sup>.</div>
 <p><strong>Escalate when.</strong> Slow or shallow breathing, or pauses in breathing; the airway is not protected; no response to stimulation or reversal; BP or heart rate does not recover after the drug is stopped.</p>
-<p><strong>Common mistake.</strong> Looking only at the last dose. Add up everything given over the shift.</p>
-<h4 class="pill c0">Red flag: GI bleed or a tense belly</h4>
+<p><strong>Common mistake.</strong> Looking only at the last dose. Add up everything given over the shift.</p></div>
+<div class="rfcard"><h4 class="rfhead">Red flag: GI bleed or a tense belly</h4>
 <p><strong>Why it matters.</strong> A slow GI bleed can turn into shock, and a belly that turns firm can be a surgical emergency.</p>
 <p><strong>First moves</strong></p>
 <ul>
@@ -3739,8 +3759,7 @@ patient's baseline on arrival.</p>
 </table></div>
 <div class="box"><strong>Don&rsquo;t miss.</strong> Syncope, low BP, pallor, sweating, a fast heart rate and low urine output point to major blood loss<sup class="cite"><a href="#r-s10-26">26</a></sup>. The 7 g/dL transfusion threshold is for patients who are hemodynamically stable<sup class="cite"><a href="#r-s10-20">20</a></sup>.</div>
 <p><strong>Escalate when.</strong> Any instability; a falling hemoglobin; fresh blood; a belly that turns rigid or very tender.</p>
-<p><strong>Common mistake.</strong> Charting &ldquo;distended&rdquo; with no measured baseline. Mark the spot and measure the girth so the next check means something.</p>
-
+<p><strong>Common mistake.</strong> Charting &ldquo;distended&rdquo; with no measured baseline. Mark the spot and measure the girth so the next check means something.</p></div>
 <h3 class="secrefhead">Sources for Section 10</h3>
 <ol class="secreflist cites">
 <li id="r-s10-1">Wigginton JG, Agarwal S, Bartos JA, et al. Part 9: adult advanced life support: 2025 American Heart Association guidelines for cardiopulmonary resuscitation and emergency cardiovascular care. <em>Circulation</em>. 2025;152(16 suppl 2):S538-S577.</li>
