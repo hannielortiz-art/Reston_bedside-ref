@@ -1,5 +1,5 @@
 // Bedside Ref offline support. Changing VERSION is what tells installed copies to fetch the new book.
-const VERSION = '2026-12-06.1301';
+const VERSION = '2026-12-06.1430';
 const CACHE = 'bedside-ref-' + VERSION;
 const FILES = [
  "./",
@@ -76,6 +76,7 @@ const FILES = [
  "picc.jpg",
  "port.jpg",
  "pressure.jpg",
+ "pulsegrid.jpg",
  "stroke.jpg",
  "tamponade.jpg",
  "team.jpg",
