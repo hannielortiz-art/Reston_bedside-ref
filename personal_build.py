@@ -124,7 +124,6 @@ rep("list.innerHTML = html + (open ? '</div></div>' : '');",
     "list.innerHTML = html + (open ? '</div></div>' : '');\n    $$('#toclist .tgrp').forEach((gr) => { const h = $('.tgt', gr); if (h && /CCRN/i.test(h.textContent)) gr.hidden = true; });   // personal build: Part VII hidden")
 rep('<b>Orientation to CCRN<small>An ICU Nurse&rsquo;s Bedside Reference</small></b>', '<b>Reston Bedside Ref<small>An ICU Nurse&rsquo;s Bedside Reference</small></b>')
 rep("<small>Orientation to CCRN: An ICU Nurse&rsquo;s Bedside Reference</small>", "<small>An ICU nurse&rsquo;s bedside reference for learning on the unit</small>")
-rep('<p class="cvscript">Orientation to</p>\n<h1 class="cvtitle">CCRN</h1>', '<p class="cvscript">Reston</p>\n<h1 class="cvtitle">Bedside Ref</h1>', 2)
 rep(' &bull; CCRN Prep</p>', '</p>')
 rep(', and CCRN prep puts the exam sections first;', ';')
 rep('opens them for Experienced and CCRN prep. Quick', 'opens them for Experienced. Quick')
