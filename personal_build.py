@@ -307,6 +307,9 @@ print('front matter and menu done')
 # 14. Unit uses SLED (Hanniel's unit facts): red-flag cards name SLED where the public text says kidney replacement therapy.
 rep('<td>Diuretic or kidney replacement therapy question</td>', '<td>Diuretic or SLED question</td>')
 rep('<td>Kidney replacement therapy question</td>', '<td>SLED question (the unit&rsquo;s kidney replacement therapy)</td>')
+# 15. Personal app (Hanniel 12/06): no "Report" button on selected text (it emailed the author).
+rep('<button class="sbtn" id="selCopy">Copy</button><button class="sbtn" id="selReport">Report</button>', '<button class="sbtn" id="selCopy">Copy</button>')
+s, n = re.subn(r'<details class="qa"><summary>How do I report an error or ask a question\?</summary>.*?</details>\n?', '', s, count=1, flags=re.S); assert n == 1
 open(out, 'w', encoding='utf-8').write(s)
 man = os.path.join(os.path.dirname(os.path.abspath(out)), 'manifest.webmanifest')
 if os.path.exists(man):
