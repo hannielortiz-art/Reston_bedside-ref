@@ -130,8 +130,8 @@ rep('opens them for Experienced and CCRN prep. Quick', 'opens them for Experienc
 rep('content="Orientation to CCRN: An ICU Nurse\'s Bedside Reference as an offline reader', 'content="An ICU nurse\'s bedside reference as an offline reader')
 # 16. Status bar test (Hanniel 12/07): iOS draws a frosted haze over the black-translucent status bar
 #     (WebKit bug 301994). 'default' makes iOS draw its own solid bar (theme-color) instead.
-rep('<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">',
-    '<meta name="apple-mobile-web-app-status-bar-style" content="default">')
+s = s.replace('<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">',
+    '<meta name="apple-mobile-web-app-status-bar-style" content="default">')  # public app has it from 2026-12-07.0255; kept as a no-op guard
 # 8. HCA Virginia colors, sampled from the HCAVa logo Hanniel sent (12/05): navy #163c75, rust #b14e2d, sage #7da292.
 # Rust passes 4.5:1 on white for text; sage is only used for light fills and borders (too light for text).
 NAVY, NAVY_D, RUST, RUST_D = '#163c75', '#0e284f', '#b14e2d', '#8a3a20'
