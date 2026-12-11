@@ -314,6 +314,8 @@ rep('<td>Kidney replacement therapy question</td>', '<td>SLED question (the unit
 # 15. Personal app (Hanniel 12/06): no "Report" button on selected text (it emailed the author).
 rep('<button class="sbtn" id="selCopy">Copy</button><button class="sbtn" id="selReport">Report</button>', '<button class="sbtn" id="selCopy">Copy</button>')
 s, n = re.subn(r'<details class="qa"><summary>How do I report an error or ask a question\?</summary>.*?</details>\n?', '', s, count=1, flags=re.S); assert n == 1
+# 17. Reston unit fact (Hanniel's unit): 16.7 keeps "your unit doesn't do open hearts or transplants"; the General app made it neutral 12/11.
+s = s.replace("failure evaluation. If PA catheters are rare where you work, treat this section as", "failure evaluation. Since your unit doesn't do open hearts or transplants, treat this section as")
 open(out, 'w', encoding='utf-8').write(s)
 man = os.path.join(os.path.dirname(os.path.abspath(out)), 'manifest.webmanifest')
 if os.path.exists(man):
