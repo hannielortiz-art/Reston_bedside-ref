@@ -5,6 +5,17 @@ import json, sys
 src, data, out = sys.argv[1:4]
 s = open(src, encoding='utf-8').read()
 D = json.load(open(data, encoding='utf-8'))
+# 18. Hanniel's handoff (12/12): Reston keeps the three-part P-A-S handoff (I-PASS without illness severity and receiver
+#     synthesis). The General app moved to five-part I-PASS on 12/11, so swap in the saved P-A-S chapter (s11_pas.html,
+#     the c15 template from public build 2026-12-11.2130) before any other step, and put the index entry back.
+import os as _os
+_pas = open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 's11_pas.html'), encoding='utf-8').read()
+_a = s.find('<template id="c15">'); _b = s.find('</template>', _a) + len('</template>')
+assert _a >= 0 and '<h2 id="s11"' in s[_a:_a + 200]
+if 'P&ndash;A&ndash;S' not in s[_a:_b]:
+    s = s[:_a] + _pas + s[_b:]
+    s = s.replace('Handoff, I-PASS, <strong><a class="xr" href="#s11">11</a></strong>', 'Handoff, P&ndash;A&ndash;S (I-PASS), <strong><a class="xr" href="#s11">11</a></strong>')
+    s = s.replace('<tr><td>11</td><td><strong>Changed</strong></td><td>Handoff now teaches standard five-part I-PASS, with illness severity and receiver synthesis.</td></tr>', '')
 
 def rep(old, new, count=1):
     global s
