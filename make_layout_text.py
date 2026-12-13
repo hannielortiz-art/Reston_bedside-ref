@@ -1,5 +1,5 @@
 """Full policy text with the printed layout (headings, nested lists, indents, two-column tables).
-Usage: python3 make_layout_text.py policies_raw.json reston_policies.json <tsv dir> eng_words.txt <old policies_fulltext.json> out.json
+Usage: python3 make_layout_text.py policies_raw.json reston_policies.json <tsv dir> eng_words.txt <old policies_fulltext.json> out.json [extra_rescans.json]
 <tsv dir>: tesseract TSV per page, <scan file>/pNNN.tsv (originals and rescans, 300 dpi, psm 3).
 Pages with no TSV fall back to the plain text. Drops page headers and footers, the approval signature
 table (names) and attached journal articles."""
@@ -25,6 +25,10 @@ RESCAN = {'13785044': ('Accessing and Deaccessing the Dialysis CVC, Permacath-Qu
           '21438582': ('Hip Fracture Protocol', None),   # this scan holds the TBI policy
           '15522161': ('Vancomycin Dosing Protocol for Adults', None),
           '19315461': ('Vesicant Therapy and Extravasation, Non-Cytotoxic Medications', None)}
+
+# optional 7th argument: JSON {id: [scan file, pages or null]} with more rescans and new scans
+if len(sys.argv) > 7:
+    RESCAN.update({k: tuple(v) for k, v in json.load(open(sys.argv[7], encoding='utf-8')).items()})
 
 def page_names(q):
     mk = re.findall(r'^\x0c?=== PAGE (p\d+)', q['text'], flags=re.M)
@@ -157,6 +161,22 @@ for x in P:
     b = build(x)
     if b: D[x['id']] = b
     else: D[x['id']] = OLD.get(x['id'], ''); miss.append(x['id'])
+# scans whose header box was not caught: drop blocks before this text
+START = {'12697661': 'TITLE:'}
+for pid, st in START.items():
+    b = D.get(pid)
+    if isinstance(b, list):
+        k = next((i for i, x in enumerate(b) if str(x.get('p', x.get('h', ''))).startswith(st)), 0)
+        D[pid] = b[k:]
+# approver name lines printed in the body of the 12/13 scans
+NAMES = re.compile(r'^(Salina Roby, CCRN, CVICU CNC Monica White.*|Joshua Smith, Director Cardiac.*)$|\s*Joni Arp \d\d/\d{4}$')
+for pid in ('19458475', '1531608', '18778941'):
+    b = D.get(pid)
+    if isinstance(b, list):
+        for x in b:
+            for key in ('p', 'li'):
+                if isinstance(x.get(key), str): x[key] = NAMES.sub('', x[key]).strip()
+        D[pid] = [x for x in b if any(x.get(k) for k in ('p', 'li', 'h', 'tb'))]
 # only page 1 of the current US-guided PIV policy was scanned; add the older full version as plain text
 if isinstance(D.get('10020358'), list) and isinstance(OLD.get('10020358'), str) and 'older 02/2021 version' in OLD['10020358']:
     i = OLD['10020358'].index('[Only the first page')

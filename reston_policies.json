@@ -1,9 +1,9 @@
 {
- "source": "Reston Hospital Center policies (PolicyStat printouts), summarized from scans 2026-12-05",
+ "source": "Reston Hospital Center policies (PolicyStat printouts), summarized from scans 2026-12-05 and 2026-12-13",
  "label": "Reston policy",
- "as_of": "2026-12-05",
+ "as_of": "2026-12-13",
  "note": "Read from scans by text recognition. Check numbers against the paper policy. On the unit, the current policy and the provider order win. Steps naming Meditech, e-MAR or BCMA are outdated; the unit charts in Expanse.",
- "count": 103,
+ "count": 124,
  "policies": [
   {
    "id": "14611820",
@@ -1163,11 +1163,11 @@
    "next_review": "03/2027",
    "review_status": "current",
    "outdated_emr_steps": false,
-   "open_item": "Volume-Based Tube Feeding attachment is missing from the scans.",
+   "open_item": null,
    "on_hold": false,
    "key_points": [
     "Same content as the 07/2026 GI insertion and feeding policy, except small bore tubes get one x-ray instead of two. Use the 07/2026 policy.",
-    "The volume-based tube feeding protocol is only an attachment ('Volume-Based Tube Feeding.pdf') that was not in the scan or the 12/05 rescan. The policy only lists it as an attachment. Ask the educator for it."
+    "The volume-based tube feeding protocol arrived 12/13 as its own policy (Volume-Based Tube Feeding, ICU/CVICU only). See that entry."
    ]
   },
   {
@@ -2126,6 +2126,460 @@
     "Consider ICU under trauma for: polytrauma, intubated, severe TBI, spinal cord injury, hemodynamically unstable or still needing resuscitation, penetrating injury.",
     "Goal: intubated patients, GCS under 12, and Alpha activations get to the ICU within 2 hours of ED arrival.",
     "Downgrade is the rounding trauma surgeon's call, reviewed daily at trauma multidisciplinary rounds."
+   ]
+  },
+  {
+   "id": "18295600",
+   "title": "ICU Staffing Policy for Trauma Patients",
+   "category": "Trauma & Neuro",
+   "last_approved": "06/2025",
+   "next_review": "06/2027",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "1:1 or 2:1 (patients to nurse) for trauma patients who are hemodynamically unstable and need continuous assessment, mechanically ventilated, in active resuscitation, on titrated meds or multiple IV infusions, or on continuous dialysis (SLED).",
+    "3:1 is acceptable for ICU trauma patients with orders to downgrade to a lower level of care."
+   ]
+  },
+  {
+   "id": "21358764",
+   "title": "Swallow Impairment",
+   "category": "Trauma & Neuro",
+   "last_approved": "08/2026",
+   "next_review": "08/2028",
+   "review_status": "current",
+   "outdated_emr_steps": true,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Applies to every inpatient and ED patient with stroke or stroke-like symptoms, including an inpatient Stroke Alert.",
+    "The nurse does and documents a passing Dysphagia Screening before any oral meds, food or drink.",
+    "Failed screen: tell the provider and ask for strict NPO, including meds, until SLP evaluates and clears the patient.",
+    "The provider can order an SLP consult whatever the screen shows.",
+    "Screening steps: DynamicHealth 'Performing a swallow screening in adults'.",
+    "Says to document in Meditech; the unit now charts in Expanse."
+   ]
+  },
+  {
+   "id": "20040966",
+   "title": "IV Medication Administration Guide for Adults (MM-3502)",
+   "category": "Meds",
+   "last_approved": "03/2026",
+   "next_review": "03/2029",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": "The scan holds only the index of drugs. The per-drug pages (which units may give IV push or infusion, dilution, doses, titration) and Addenda A (IV restriction list) and B (neostigmine for post-op ileus) are separate attachments that were not scanned.",
+   "on_hold": false,
+   "key_points": [
+    "Pharmacy's guide to common adult IV meds: which units may give each IV push or infusion, administration criteria, dilution and standard concentration, common doses and titration.",
+    "Not an all-inclusive list and does not replace drug references. Adults only.",
+    "Covers about 80 drugs, from acetazolamide to verapamil, including the pressors, sedatives, paralytics, antiarrhythmics, insulin, heparin, hypertonic saline and electrolytes.",
+    "Addendum A: IV Medication Restriction List. Addendum B: neostigmine restrictions and dosing for post-op ileus."
+   ]
+  },
+  {
+   "id": "17422292",
+   "title": "Concentrated Electrolytes: Use of in the Hospital",
+   "category": "Meds",
+   "last_approved": "03/2025",
+   "next_review": "03/2028",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Concentrated KCl, potassium phosphate, NaCl over 0.9%, magnesium sulfate, calcium chloride and calcium gluconate are stocked and mixed by Pharmacy only. Nurses never mix them. Crash cart prefilled Mg and CaCl syringes are the exception.",
+    "Give electrolyte riders through the Baxter smart pump drug library. The limits below are the fallback maximums when the library can't be used; slower is fine.",
+    "KCl: peripheral max 10 mEq/100 mL over 1 hour (10 mEq/hr). Central line in a monitored bed (ICU, PCU, IMC, ED, PACU): max 20 mEq/50 mL over 1 hour (20 mEq/hr).",
+    "Potassium phosphate: peripheral max 15 mmol/250 mL (22 mEq K) over 4 hours. Central in a monitored bed: max 30 mmol/250 mL (44 mEq K) over 6 hours.",
+    "3% NaCl: monitored bed only. Central line preferred, max 100 mL/hr. Central line required if it runs over 12 hours.",
+    "Magnesium: peripheral or central, 1 g/100 mL or 2 g/50 mL (20 g/500 mL is L&D only). Programmed in mL/hr, no faster than 300 mL/hr.",
+    "Calcium chloride riders: central line only (vesicant), 1 g/100 mL over 1 hour. Calcium gluconate: peripheral or central, 1 g/100 mL over 1 hour."
+   ]
+  },
+  {
+   "id": "19458475",
+   "title": "Epicardial Wires (Wire Care and Wire Removal)",
+   "category": "Cardiac",
+   "last_approved": "09/2026",
+   "next_review": "08/2029",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "CVICU and cardiac stepdown RNs do wire care daily and document it. Only an MD, PA or NP removes the wires, when pacing is no longer needed.",
+    "Always wear gloves to handle the wires (microshock risk). Cover unused wire tips with insulating material (glove tip, syringe cap or gauze), but never seal the tips under an occlusive dressing: they must stay reachable for pacing.",
+    "Watch for infection and tamponade; both are more common with heart failure, redo surgery or anticoagulation.",
+    "Site care: check drainage, redness, skin and the anchoring sutures (tell the provider if a suture needs replacing). 2% CHG back-and-forth scrub for at least 30 seconds, 3-inch circle out from the exit site, air dry, no wiping or blotting.",
+    "Dressing: sterile bandaid plus 2x2 gauze, or a transparent dressing, or gauze, taped. Coil the wires on top, tips separated and insulated, visible and easy to reach. Date and time the tape.",
+    "Before removal: vital signs, rhythm strip, coags if applicable, a working IV, crash cart close by. If on heparin, make sure it was held per the provider order.",
+    "After removal: bed rest for 60 minutes. Vitals every 15 minutes x4, every 30 minutes x2, then hourly x2, and with any change. Watch for tamponade, bleeding, hematoma, arrhythmias and instability. If stable, resume prior activity after 1 hour.",
+    "No discharge within 24 hours of wire removal.",
+    "Document education, site assessment, who removed the wires and how the patient tolerated it, site care, vital signs with pain, and an ECG strip."
+   ]
+  },
+  {
+   "id": "15981201",
+   "title": "Transcutaneous Pacing",
+   "category": "Cardiac",
+   "last_approved": "07/2024",
+   "next_review": "07/2026",
+   "review_status": "past",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Any ACLS nurse competent in pacing may start it. Start as soon as possible for unstable or symptomatic bradycardia, failed drugs, or high-degree block with instability.",
+    "Pads: anterior/lateral works, but anterior/posterior with radiotransparent pads is preferred because it lets the cath lab place a transvenous or epicardial pacer.",
+    "The 3- or 5-lead ECG cables must stay on the patient the whole time, and the pacer's own pulse oximeter must be applied.",
+    "Rate: a nurse starting it emergently paces at 60. With a physician present, the physician sets the rate. Report any rate change to the attending at once.",
+    "Output: raise the mA until a QRS follows every spike, then add 10 mA.",
+    "Mechanical capture must be confirmed by a femoral or carotid pulse that matches the paced rate. No central pulse means no capture: start CPR and ACLS.",
+    "If the pulse doesn't match the set rate, check pad placement or raise the current by 10 mA. A pleth wave beat for every QRS helps track capture, but the first check is always a palpated or auscultated pulse.",
+    "Chart pad placement, set rate and changes, mA at capture and changes, how and where mechanical capture was confirmed, and any complications (escalate them)."
+   ]
+  },
+  {
+   "id": "16439198",
+   "title": "Volume-Based Tube Feeding (ICU/CVICU only)",
+   "category": "GI, Drains & Tubes",
+   "last_approved": "03/2025",
+   "next_review": "03/2027",
+   "review_status": "current",
+   "outdated_emr_steps": true,
+   "open_item": "Table 1.0, Table 2.0 and the Abbott volume-based feeding chart are images that the scan could not read; use the chart in the education binder or room.",
+   "on_hold": false,
+   "key_points": [
+    "Nurse-driven: sets a 24-hour enteral goal volume and raises the rate to make up for time the feeding was held, aiming for 100% of calories and protein in ventilated ICU patients.",
+    "Needs a 'Volume-Based' tube feeding order. Start and advance as ordered (typical: 10 to 20 mL/hr, then up 10 to 20 mL/hr every 4 hours) until the goal rate is reached and tolerated.",
+    "Use VBF once the feeding has been on hold 1 hour or more. New volume = daily goal minus volume already given, rounded to the nearest 50 mL. Hours left = 24 minus hours fed minus hours held. Read the new rate from the Abbott chart.",
+    "The 24-hour period runs midnight to midnight. Clear the Kangaroo pump at midnight, chart the total tube feeding intake, and reset the original goal rate and total volume.",
+    "Do not use VBF if the patient isn't at goal yet, is on trophic or trickle feeds (under 500 kcal/day), or isn't tolerating feeds: distention, cramping, nausea, vomiting, diarrhea (5 liquid stools or 750 mL in 24 hours) or gastric residual over 500 mL.",
+    "Check blood sugar regularly on all tube-fed patients. Check residuals as ordered.",
+    "Record every rate change, daily weights and daily albumin on the VBF flowsheet.",
+    "Says to verify the order and chart in Meditech; the unit now charts in Expanse."
+   ]
+  },
+  {
+   "id": "10469776",
+   "title": "Slow Low Efficiency Dialysis (SLED) in Adult Critical Care Units",
+   "category": "Dialysis",
+   "last_approved": "09/2021",
+   "next_review": "09/2024",
+   "review_status": "past",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "SLED is the unit's kidney replacement for patients too unstable for standard hemodialysis: blood flow under 250 mL/min, dialysate 100 to 300 mL/min (or per the machine's instructions), up to 12 hours (24 with the extended therapy setting). May be run intermittently per order.",
+    "Indications include pH under 7.1, oliguria (under 200 mL/12 hr) or anuria (under 50 mL/12 hr), Na under 115 or over 160, creatinine rising over 2 mg/dL a day, uremic complications, severe fluid overload, pulmonary edema not responding to treatment, hyperthermia, and dialyzable overdoses (lithium, ethylene glycol, salicylate, theophylline).",
+    "Only staff trained and checked off on the dialysis and portable water equipment run it unsupervised; follow the manufacturer manual for priming and testing.",
+    "SLED runs only through a dialysis catheter (CVC). Never through an AV fistula or graft.",
+    "Chlorine/chloramine and pH checks at least every 4 hours during continuous SLED, logged on the dialysis flow sheet.",
+    "Track BP, pulse, blood flow, dialysate flow, arterial, venous and transmembrane pressures, UF rate, total UF and filter clotting. Hourly: intake and output and temperature.",
+    "Call the nephrologist at once for: fever over 38.5 C, chills, rigors or hypotension (endotoxin or dialysate reaction, hemolysis); headache, nausea, vomiting, falling LOC, hypertension, seizures or confusion (disequilibrium); hypotension, cramping, abdominal or chest pain, dyspnea or mental status change (too much fluid off)."
+   ]
+  },
+  {
+   "id": "20161645",
+   "title": "Massive Transfusion Protocol (MTP)",
+   "category": "Blood",
+   "last_approved": "04/2026",
+   "next_review": "04/2028",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "The attending decides; consider MTP for penetrating injury, ABC score 2 or more, persistent instability, bleeding needing OR or angioembolization, or transfusion in the trauma bay. Massive transfusion means over 3 units PRBC in 1 hour or 10 in 24 hours. Aim for 1:1:1.",
+    "Trauma bay fridge blood and plasma are emergency release to bridge until MTP products arrive; they are not part of MTP.",
+    "On the verbal order, the nurse calls the blood bank (703-689-9065), says 'we want to activate Massive Transfusion Protocol', and gives the patient's name, DOB and gender, location, a contact person and extension, and the diagnosis.",
+    "Draw the Massive Transfusion Panel if not done: 2 pink tops for type and screen before the first PRBC, plus PT/aPTT, fibrinogen, H&H, platelets and TEG.",
+    "Cooler 1: 6 O PRBC, 6 A liquid plasma or thawed FFP, 1 platelet. Cooler 2: 6 PRBC, 6 FFP. Cooler 3: 6 PRBC, 6 FFP, 1 platelet, 1 pooled cryo. Cooler 4: 6 PRBC, 6 FFP. Then alternate coolers 1 and 2. Preferred order: plasma, platelets, then RBCs.",
+    "TXA if injury within 3 hours: 1 g IV over 15 minutes, then 1 g over 8 hours.",
+    "Give PRBC and plasma through the rapid infuser or warmer. Never warm platelets (keep at room temperature). A runner picks up coolers.",
+    "If the patient moves (OR, IR, ICU), unused product stays in the cooler and goes along; the receiving unit takes over talking to the blood bank.",
+    "Stop points: bleeding controlled or care futile. Guides: Hgb over 10, PT under 18 s, aPTT under 35 s, platelets over 150, fibrinogen over 180 (printed as g/L; likely mg/dL).",
+    "The attending ends it; call the blood bank ('We are stopping the Massive Transfusion Protocol for...') and return unused products right away.",
+    "Emergency release is O RBC and A plasma until type and screen is done; O positive may replace O negative for men over 18 and women over 50. FFP takes 25 to 30 minutes to thaw. The physician signs the Emergency Release form (yellow copy to the blood bank). RN documents on the MTP flow sheet."
+   ]
+  },
+  {
+   "id": "18138591",
+   "title": "Organ and Tissue Donation",
+   "category": "Assessment & Other",
+   "last_approved": "05/2025",
+   "next_review": "05/2028",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "The region's OPO is Infinite Legacy: 800-923-1133.",
+    "Ventilated patients: call Infinite Legacy within 2 hours if GCS is under 5, or before a planned family meeting about end-of-life options or de-escalation (palliative or hospice consult, DNR to not escalate care).",
+    "If Infinite Legacy is already following, call back when brain death testing is planned, end-of-life talks are planned, or the patient becomes unstable.",
+    "Call within 60 minutes of cardiac time of death for every patient (tissue donation screen), and any time a family mentions donation.",
+    "Always notify Infinite Legacy before stopping the ventilator or any de-escalation. Chart the date and time of the call and their case number.",
+    "Only Infinite Legacy coordinators bring up donation with the family. After brain death, they approach the family only after the physician has told the next of kin.",
+    "A patient's own decision to donate (Virginia Donor Registry, driver's license or ID, advance directive) can't be overridden by family. Otherwise consent order: legal decision-maker, spouse, adult child, parent, nearest adult relative.",
+    "Brain death pathway: after consent, Infinite Legacy directs care and its medical director writes orders; unit staff keep supporting organ function.",
+    "DCD pathway: the treatment team directs care until the OR. The recovery team leaves the room before withdrawal and can't advise on comfort meds. The RT extubates on the physician's order; the patient's nurse gives comfort meds by order.",
+    "DCD death: apnea, no pulse on the arterial line, and 5 minutes of VF, no electrical activity or PEA. If not met within the OPO's window (120 minutes max), the patient returns to a pre-assigned room for comfort care.",
+    "The body is not released to a funeral home until Infinite Legacy authorizes it. Donation costs are never billed to the family."
+   ]
+  },
+  {
+   "id": "21435148",
+   "title": "Neuro Alert (Code Neuro)",
+   "category": "Trauma & Neuro",
+   "last_approved": "09/2026",
+   "next_review": "09/2028",
+   "review_status": "current",
+   "outdated_emr_steps": true,
+   "open_item": "The ED and inpatient Code Neuro pathway flowcharts at the end were scanned sideways and could not be read.",
+   "on_hold": false,
+   "key_points": [
+    "Emergency codes: dial *99999 (also activates iMobile). Give the type of response and the exact location.",
+    "Inpatient: the nurse who suspects a stroke calls *99999 for the Rapid Response Team. If RRT finds a stroke, PBX announces Neuro Alert and the location.",
+    "Right after the Neuro Alert, the nurse tells the attending. If the patient may qualify for TNKase or another acute treatment, the attending approves a neurology consult or states why not.",
+    "The neurologist or hospitalist makes the TNKase decision. The RRT physician enters the Code Neuro (and TNKase, if used) order sets.",
+    "ED: the charge nurse calls the Neuro Alert with the ETA. The team responds within 5 minutes; patient goes to CT. TNKase is mixed by nursing at the bedside, then a time-out before giving it.",
+    "Time goals: triage within 5 minutes, ED physician within 10, CT read within 20, fingerstick glucose and iSTAT within 10 if ordered, labs, EKG and chest X-ray within 45, TNKase within 60 minutes of arrival and within 4.5 hours of symptom onset.",
+    "Says order sets are completed in Meditech; the unit now uses Expanse."
+   ]
+  },
+  {
+   "id": "14659189",
+   "title": "DNR and Limited DNR Resuscitation Policy (RI-1025)",
+   "category": "Safety",
+   "last_approved": "11/2023",
+   "next_review": "11/2025",
+   "review_status": "past",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Everyone is full code unless the attending or a consulting physician enters a DNR or Limited Resuscitation order in CPOE. PAs and NPs can't enter either order. A telephone order needs 2 witnesses and a physician co-sign within 24 hours.",
+    "The order needs consent from the patient (ideally) or the legal representative. The physician documents the talk, rationale, who decided and the consent in P-Doc.",
+    "Ask every patient on admission about an advance directive, living will or Virginia Durable DNR. A Durable DNR (original or legible copy) is honored everywhere in the hospital, including the ED, without a new order.",
+    "DNR means comfort care only at arrest: no CPR, intubation, artificial ventilation, cardioversion, defibrillation, pacing, CVC or pressors and other resuscitation drugs. Comfort care still includes antibiotics, oxygen, suctioning, pain and sedative meds, hydration and nutrition.",
+    "DNR: purple bracelet (worn even with a state bracelet), purple order sheet and purple sticker on the chart. The Reston DNR stays valid for transfer to another facility.",
+    "Limited Resuscitation lists exactly what is withheld (for example no intubation, no compressions, no shocks, no pacing, no resuscitation drugs). Green bracelet with the status written in indelible marker and a green chart sticker. Valid only for this stay, inside Reston; rewrite it on any change in level of care, and it lapses if the patient leaves the hospital for a procedure.",
+    "Before anesthesia, an invasive procedure in Specials or IV contrast, the proceduralist reviews code status with the patient and completes Form 600.521. If status changes for the procedure, swap bracelets and stickers; reinstating afterward needs a new order.",
+    "When an order changes, remove and destroy the old bracelet and sticker and apply the new ones (no band or sticker for full code).",
+    "A Durable DNR can be revoked only by the person who signed it, by destroying it or saying so. If its validity is in doubt, resuscitate until it is confirmed or a DNR order is obtained.",
+    "A clinician who can't honor a DNR or limited order may not block or delay transfer to one who will."
+   ]
+  },
+  {
+   "id": "20614320",
+   "title": "Pulmonary Artery Catheter: Insertion, Care, Monitoring and Removal",
+   "category": "Cardiac",
+   "last_approved": "08/2026",
+   "next_review": "08/2029",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Needs an order. Only RNs with PA catheter competency care for it. Continuous PA and arterial waveforms; record readings at least every 4 hours.",
+    "Flush bag: NS 500 or 1000 mL at 300 mmHg. Change bags, tubing and stopcocks every 96 hours. Use non-vented caps.",
+    "Level at the phlebostatic axis. Zero every shift; level every 12 hours and with position changes, then wait 5 minutes before reading. Read supine or HOB up to 45 degrees, never side-lying. Square wave test and print the waveform each shift.",
+    "Wedge: inflate with no more than 1.5 mL, for no longer than 10 to 15 seconds (2 to 3 breaths). Never leave it wedged more than 5 to 10 seconds. The RN may pull back a spontaneous wedge. Set the PA systolic alarm above the wedge value to catch it. Lock the balloon port when not in use.",
+    "Ports: proximal (blue) for CVP and CO injectate, no heparin or pressors; distal (yellow) for PA pressure and mixed venous draws, never infuse; balloon (red); infusion (white). Blood and albumin through the PAC only in an emergency.",
+    "Cardiac output: 10 mL NS injected in 4 to 5 seconds, at least 3 runs.",
+    "Hourly: site, rhythm, waveform, VS, dyspnea or hemoptysis, chest pain, mentation. Every 2 hours: line patency. Every 4 hours: heart and lung sounds, skin, pulses, site, cm marking (35 to 50 cm subclavian, 40 to 55 cm IJ), pain.",
+    "Dressing: bio-occlusive every Wednesday (also written as every 7 days); gauze every 48 hours. CXR after insertion. No walking (chair with help if ordered).",
+    "Removal: a competent RN may remove it with the balloon fully deflated. Never pull the introducer and catheter together. No transfer to stepdown with the sheath in.",
+    "Normal values (attachment): RA 2 to 6, PA 15 to 25 over 8 to 12 (mean 10 to 20), PAWP 8 to 12, CI 2.5 to 4.3, SVR 900 to 1200, PVR 150 to 250."
+   ]
+  },
+  {
+   "id": "18778941",
+   "title": "TNKase (Tenecteplase) Administration for STEMI",
+   "category": "Drips & Anticoagulation",
+   "last_approved": "08/2025",
+   "next_review": "08/2028",
+   "review_status": "current",
+   "outdated_emr_steps": true,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "For STEMI. ED, CCU and CVRU nurses mix and give it at the bedside. Get baseline coags and an EKG, and 2 large-bore IVs before starting.",
+    "Absolute contraindications: active bleeding, ischemic stroke within 2 months, AVM or aneurysm, bleeding disorder, aortic dissection, head trauma within 3 months, intracranial tumor, severe uncontrolled HTN, recent trauma.",
+    "Relative: surgery within 2 months, BP over 180/110, pregnancy, seizure at onset, recent CPR, pericarditis or endocarditis, GI or GU bleed within 21 days, anticoagulants.",
+    "Mix: 10 mL sterile water with the TwinPak; swirl, don't shake. May refrigerate up to 8 hours. Give alone: incompatible with all meds and dextrose or heparin lines; flush with 20 mL NS before and after.",
+    "Dose by weight, IV push over 5 seconds, max 50 mg, double-checked by a second nurse: under 60 kg 30 mg (6 mL); 60 to 69 kg 35 mg (7 mL); 70 to 79 kg 40 mg (8 mL); 80 to 89 kg 45 mg (9 mL); 90 kg or more 50 mg (10 mL).",
+    "Reperfusion signs: pain goes away, ST segments normalize, reperfusion arrhythmias. Continuous monitoring in CCU; strips at start, end and with changes; 12-lead for rhythm changes; keep K and Mg replaced.",
+    "Bleeding is the main risk (intracranial bleed worst). Hold pressure: venous at least 5 min, arterial at least 10 min. For 24 hours avoid arterial sticks, IM shots and invasive procedures; bed rest; limit NIBP cuff use; check old IV sites every 4 hours; GI prophylaxis; be ready to type and cross.",
+    "Report bleeding, neuro changes or hemodynamic changes. Retroperitoneal bleed signs: back pain, leg weakness, weaker pulses, flank bruising. Fever over 104 F may mean internal bleeding.",
+    "Reocclusion risk is highest in the first 24 hours: report any return of chest pain, get a stat 12-lead; treat with PCI.",
+    "Mentions e-MAR, BCMA and Meditech steps; Expanse is used now."
+   ]
+  },
+  {
+   "id": "16318218",
+   "title": "Acute Management of the Stroke Patient",
+   "category": "Trauma & Neuro",
+   "last_approved": "07/2024",
+   "next_review": "07/2026",
+   "review_status": "past",
+   "outdated_emr_steps": true,
+   "open_item": "Attachments (Code Neuro Intervention Pathway, ED and Inpatient Stroke Protocols) were not in the scan.",
+   "on_hold": false,
+   "key_points": [
+    "Acute stroke here means symptoms began within 8 hours. Inpatient: the nurse or tech who sees symptoms calls RRT; the RRT or hospitalist does a neuro exam, calls Code Neuro and consults Neurology about TNKase or intervention.",
+    "ICU nurse on the RRT: IV, labs, cardiac and SpO2 monitoring, NIHSS, takes the patient to CT, carries out orders. Radiology reads CT within 20 minutes.",
+    "ED: Code Neuro within 5 minutes of arrival and glucose within 10 minutes for new symptoms within 6 hours (weakness, numbness, facial droop, speech or walking trouble, vision loss or field cut, vertigo, sudden severe headache).",
+    "NIHSS within 15 minutes of arrival, with any neuro change, before transfer out, and before and after TNKase.",
+    "No TNKase (TIA or rule-out stroke): neuro checks and VS every 1 hour for 4 hours, then every 4 hours until stroke is ruled out.",
+    "After TNKase: neuro checks and VS every 15 min for 2 hours, every 30 min for 6 hours, then every hour for 16 hours (each within 15 minutes of due). CCU finishes this schedule.",
+    "Ischemic: bleeding precautions and watch for angioedema; tell the physician right away. HOB 0 to 60 degrees as ordered; most important is head neutral and midline.",
+    "Both types: SpO2 above 94% or as ordered; NPO until the nursing dysphagia screen is passed (repeat if LOC improves) and a diet order is written, including for pills; ICP precautions; VTE prophylaxis (SCDs); fall risk; eye care; calm, low-stimulus room.",
+    "Teach BE FAST (Balance, Eyes, Face, Arm, Speech, Time), risk factors, meds and when to call 911.",
+    "Mentions a modified NIH scale in Meditech; Expanse is used now."
+   ]
+  },
+  {
+   "id": "16317459",
+   "title": "Stroke: Care of the Patient",
+   "category": "Trauma & Neuro",
+   "last_approved": "07/2024",
+   "next_review": "07/2026",
+   "review_status": "past",
+   "outdated_emr_steps": true,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Goal: spot stroke early and call RRT. The responding physician calls Code Neuro; if Neurology says the patient is a thrombectomy candidate, Code Neuro Intervention calls the IR team.",
+    "Tenecteplase for ischemic stroke must be given within 3 to 4.5 hours of symptom onset, so document onset time. Stat head CT within 25 minutes of arrival or symptom onset, read within 20 minutes.",
+    "NIHSS within 12 hours of arrival for every rule-out stroke patient. Ask about meds and supplements with last dose times.",
+    "No thrombolytic, arrived within 3.5 hours: VS and neuro checks every hour for 4 hours, then every 4 hours until stroke is ruled out. Repeat abnormal VS every 15 to 30 minutes until at goal.",
+    "Assess LOC, weakness or neglect, seizures, speech, pupils and vision, motor and sensory, headache or stiff neck, gag reflex, swallowing, airway and secretions, rhythm, I and O.",
+    "Order sets: Code Neuro (inpatient), Tenecteplase admin and inclusion/exclusion form (physician completes), ischemic, TIA and hemorrhagic admission sets, anticoagulation reversal.",
+    "Foley if needed: for ischemic stroke place it before tenecteplase or at least 30 minutes after.",
+    "SpO2 above 94%; HOB 0 to 60 degrees with head midline; NPO until the nursing dysphagia screen is passed (CCU or PCU nurse may repeat it if LOC improves); speech consult if the screen fails; ICP precautions; VTE prophylaxis; fall risk.",
+    "Teach BE FAST and to call the nurse (or 911 after discharge) for new symptoms; stroke education and handbook documented.",
+    "Scan includes the NIH Stroke Scale form (too blurry to read). Mentions Meditech; Expanse is used now."
+   ]
+  },
+  {
+   "id": "21193451",
+   "title": "Adult Cardiac ICU Electrolyte Repletion Policy",
+   "category": "Meds",
+   "last_approved": "08/2026",
+   "next_review": "08/2029",
+   "review_status": "current",
+   "outdated_emr_steps": true,
+   "open_item": "The potassium recheck row in the dosing table did not scan clearly.",
+   "on_hold": false,
+   "key_points": [
+    "CVICU only. A provider orders the Cardiac ICU Adult Electrolyte Protocol; stop it on transfer out of CVICU or if ordered on another unit. The non-cardiac ICU has its own repletion policy.",
+    "Check exclusions daily: under 40 kg, SCr 2 or higher, any dialysis (PD, IHD, SLED, CRRT), anuria, dofetilide order, DKA, crush injury, rhabdo, hypothermia, myasthenia gravis. If any apply, stop the protocol and call the provider. On TPN, leave repletion to the provider.",
+    "Goals: total Ca above 8.5 (or ionized above 1.12), K 4, Mg 2, Phos 3.5. If no labs are ordered, order BMP, Mg, Phos and ionized Ca now (protocol order source).",
+    "Potassium, peripheral (10 mEq/100 mL each hour): K 3.7 to 4 x4 doses; 3.4 to 3.6 x6; 3 to 3.3 x8; under 3 x10 and call MD.",
+    "Potassium, central (20 mEq/50 mL each hour): K 3.7 to 4 x2 doses; 3.4 to 3.6 x3; 3 to 3.3 x4; under 3 x5 and call MD.",
+    "Magnesium (2 g): Mg 1.8 to 1.9 2 g over 1 hour x1; 1.5 to 1.7 2 g every hour x2; under 1.5 2 g every hour x4 and call MD. Recheck 2 hours after the last dose if under 1.8, else next AM.",
+    "Phosphorus (sodium phosphate; pharmacy may switch to potassium phosphate): 2.5 to 3.5 15 mmol over 2 hours; 1.5 to 2.4 30 mmol over 4 hours; under 1.5 45 mmol over 6 hours and call MD. Recheck 2 hours after if under 2.5.",
+    "Calcium (corrected under 8.5 or ionized under 1.12): peripheral calcium gluconate 1 g every hour x2; central calcium chloride 1 g over 1 hour x1. Recheck 2 hours after. Corrected Ca = Ca + 0.8 x (4 minus albumin).",
+    "Repleting more than one: time all follow-up labs after the last dose. Chart in the eMAR right after giving.",
+    "Mentions Meditech order sets; Expanse is used now."
+   ]
+  },
+  {
+   "id": "1531608",
+   "title": "Pacemaker: Transcutaneous, Transvenous, Epicardial, Temporary Permanent, Post-Device Care",
+   "category": "Cardiac",
+   "last_approved": "06/2025",
+   "next_review": "06/2028",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": "PolicyStat ID read from a cut-off scan (7 digits); may be incomplete.",
+   "on_hold": false,
+   "key_points": [
+    "Continuous rhythm monitoring for any temporary pacing; emergency equipment, a spare battery and pulse generator at hand. Pads at least 15 cm (6 inches) from a generator or leads; disconnect the pacer from the leads before defibrillating when possible.",
+    "Transcutaneous: an RN may start it for symptomatic bradycardia or heart block per ACLS and must tell the physician right away. Pads anterior-posterior (left of sternum at the PMI and between the shoulder blades left of the spine) or anterior-lateral; both work equally. Monitor leads away from the pads.",
+    "TCP settings: rate usually 60 to 90; demand mode; raise mA until electrical capture (spike then wide QRS and T wave) and mechanical capture (a pulse), usually 50 to 100 mA; set about 10% above threshold. Safe to touch the patient. Treat pain and anxiety. VF or pulseless VT: shock hands-free through the device.",
+    "Transvenous: physician inserts; trained ICU RNs may remove with an order. Subclavian: don't pull the patient up by the arms or raise arms above the shoulder. Bed rest unless ordered. On removal, deflate the balloon (balloon wire), pull in one smooth motion while watching for VT; stop and call if there is resistance.",
+    "Epicardial: wear gloves to touch exposed tips. Capture threshold: set rate 10 above intrinsic, lower mA until capture is lost, raise until consistent capture; set output 2 to 3 times threshold. Don't test if the patient becomes unstable as the rate drops.",
+    "Sensitivity threshold (if ordered): rate 10 below intrinsic, output 0.1 mA, find where sensing stops; set sensitivity at half the threshold or lower (5 mV threshold means 2.5 mV or less).",
+    "Every shift: check the site, settings and all connections; post a rhythm strip with intervals; assess response to pacing. When pacing stops, cap and tape epicardial wires; the provider removes them.",
+    "After permanent pacer or temp-perm insertion: new ventricular arrhythmias suggest lead dislodgment, call the physician. Hiccups mean phrenic stimulation: reposition, then call; the device rep may adjust without an order. Watch for hematoma (pressure, binder if ordered), infection and tamponade (JVD, hypotension).",
+    "Post-device: bed rest and ice to the site for 4 hours unless ordered; neurovascular checks and arm edema on that side; incision dressing per order (usually 5 days)."
+   ]
+  },
+  {
+   "id": "17993992",
+   "title": "Management of Trauma Patients on Anticoagulants Guideline",
+   "category": "Blood",
+   "last_approved": "04/2025",
+   "next_review": "04/2027",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": "Warfarin 4F-PCC dose differs inside the policy: Appendix A says fixed 2,000 units; the reversal section says 1,000 units (1,500 for intracranial bleed), then 2,000 if the 30-minute INR misses target. Ask pharmacy which is current.",
+   "on_hold": false,
+   "key_points": [
+    "For trauma patients on anticoagulants or antiplatelets with severe bleeding or needing emergency surgery. Send coags right away. Head CT with bleed: ICU and neurosurgery consult. No bleed but anticoagulated (or INR above 1.5 on warfarin): consider admission to observe.",
+    "Warfarin: vitamin K 10 mg IV over 30 minutes for moderate to severe bleeding or any intracranial, chest or abdominal injury (may repeat every 12 hours). For ICH or life-threatening bleed with INR above 2, add 4F-PCC (Kcentra or Balfaxar). INR at 30 minutes, 6 hours and 24 hours. FFP is another option.",
+    "Dabigatran (half-life 12 to 17 hours): charcoal within 2 hours if the airway is protected; aPTT and thrombin time (normal means likely no drug effect). Idarucizumab 5 g IV (two 2.5 g doses no more than 15 minutes apart) is nonformulary; 4F-PCC 2,000 units or FFP; dialysis removes about 60% in 2 hours.",
+    "Xa inhibitors (apixaban, rivaroxaban, edoxaban, betrixaban): charcoal within 2 hours (6 hours for apixaban); aPTT, PT/INR, anti-Xa. 4F-PCC 2,000 units fixed (or 50 units/kg, max 5,000) for ICH or life-threatening bleed. Andexanet not on formulary; protamine does not work.",
+    "Antiplatelets: platelets for major trauma or ICH without waiting for labs (2 units single donor for clopidogrel, prasugrel, ticagrelor; 1 unit for aspirin). DDAVP 0.4 mcg/kg IV for ICH or refractory bleeding; watch sodium.",
+    "Heparin within 3 hours: protamine 1 mg per 100 units, no faster than 5 mg/min, max 50 mg per dose. Fish allergy or prior protamine raises anaphylaxis risk.",
+    "LMWH: protamine 1 mg per 1 mg enoxaparin (or per 100 units dalteparin or tinzaparin) within 8 hours; half that at 8 to 12 hours. Only 60 to 80% reversal. rFVIIa 90 mcg/kg for intractable bleeding.",
+    "Fondaparinux: no antidote; FFP, rFVIIa 90 mcg/kg for life-threatening bleed. Argatroban: 4F-PCC 50 units/kg.",
+    "After tPA: no reversal needed more than 2 hours after unless symptomatic bleed. Stat CBC, PT/PTT, fibrinogen, D-dimer; cryo if fibrinogen under 100, recheck in 1 hour; consider aminocaproic acid 5 g over 1 hour then 1 g/hr.",
+    "4F-PCC: contraindicated in DIC; contains heparin (known heparin allergy: rFVIIa plus FFP instead); from pooled plasma (Jehovah's Witness needs consent); clot risk."
+   ]
+  },
+  {
+   "id": "12697661",
+   "title": "Therapeutic Hypothermia (Post-Cardiac Arrest) Policy (TTM, Code Ice)",
+   "category": "Cardiac",
+   "last_approved": "11/2022",
+   "next_review": "11/2023",
+   "review_status": "past",
+   "outdated_emr_steps": true,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "For comatose adults after ROSC. Inclusion (all 5): age 18 or older, non-traumatic arrest with ROSC, core temp above 34 C at arrival, cooling can start within 6 hours of ROSC, GCS under 8 with no purposeful response to pain. Get a stat head CT first.",
+    "Exclusion (any 1): DNR/DNI or terminal illness, uncontrolled bleeding or coagulopathy, uncontrolled arrhythmias or MAP under 65 despite treatment, sepsis as the cause, another reason for coma (bleed, stroke, sedation), major brain, chest or belly surgery within 14 days, pregnancy.",
+    "Mild hypothermia: 32 to 34 C reached within 0 to 4 hours (aim within 2), held 24 hours. RASS -3 to -4 while cold. Rewarm 0.2 C per hour (never faster than 0.5), at least 12 hours; then hold 36 to 37 C for 48 hours with RASS 0 to -1.",
+    "Normothermia (for patients too unstable for cold): 36 to 37 C for 48 to 72 hours, RASS 0 to -1.",
+    "Goals: MAP above 79 for brain perfusion (at least 65), SpO2 94% or more (avoid hyperoxia), PaCO2 40 to 45 or EtCO2 30 to 40, CVP 8 to 12, UO 0.5 mL/kg/hr or more, glucose 140 to 180 on an insulin drip (SQ insulin won't work cold), Hct at least 30. Norepinephrine preferred.",
+    "Arctic Sun is first line (no iced saline with it); ice packs to neck, axillae and groin; keep the room cool. Check device settings, water level, flow and probe every hour.",
+    "Temperature: esophageal, bladder (Foley probe, accurate at any urine flow) or rectal; confirm by a second method each shift. Never axillary, temporal or tympanic.",
+    "Expect bradycardia in the 40s (even high 30s) below 35.5 C, longer PR, QRS and QT; atropine doesn't work. Cold diuresis causes low volume. K, Mg, Ca and Phos shift into cells when cold and back out on rewarming: expect to hold potassium the last 8 hours before rewarming.",
+    "Shivering: BSAS hourly; Bair Hugger to face, neck and limbs; meperidine 25 mg IV every 15 min PRN (max 600 mg/24 h) or buspirone 30 mg every 8 hours as ordered; Mg to 3 to 4 mg/dL. Paralytics only during induction or for shivering; TOF goal 2 of 4; stop at 36 C.",
+    "Labs: CMP, Mg, Phos, ABG, lactate, PT/INR every 6 hours; troponin every 8 to 12 hours; daily CBC and ionized Ca. Scheduled acetaminophen every 6 hours for 72 hours once rewarmed to 35 C. Keep pads on 24 hours after rewarming and the device at the bedside 72 hours.",
+    "Older policy (2018 content, target 32 to 34 C); mentions e-MAR/BCMA and Vigileo. Compare with the current guidance in the book."
+   ]
+  },
+  {
+   "id": "4994731",
+   "title": "Severe Sepsis / Septic Shock Management",
+   "category": "Cultures & Infection",
+   "last_approved": "05/2018",
+   "next_review": "05/2020",
+   "review_status": "past",
+   "outdated_emr_steps": true,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Old policy (2018, built on SIRS and the 2012 Surviving Sepsis guideline and the SEP-1 measure). Compare with current guidance in the book.",
+    "Screen at ED triage, on admission, every shift and with each SPOT alert. SIRS (2 or more): temp above 38.3 C or below 36 C, HR above 90, RR above 20, WBC above 12,000, below 4,000 or more than 10% bands.",
+    "Positive SIRS plus suspected infection (or on antibiotics, not post-op prophylaxis): screen for new organ dysfunction within 48 hours: new NIV or worse SpO2; SBP under 90, MAP under 65 or pressors; Cr above 2 or UO under 0.5 mL/kg/hr after fluids; lactate above 2 or pH under 7.3; plt under 100,000, INR above 1.5 or aPTT above 60 (unless on anticoagulants); bilirubin above 2; GCS under 12 or acute confusion.",
+    "SIRS plus infection plus 1 organ dysfunction: call *99999 for CODE SEPSIS. Stat lactate, blood cultures (before antibiotics, but don't delay them), chem, CBC, PT/INR, hepatic panel; 2 large-bore IVs.",
+    "Antibiotics within 60 minutes (ED triage or inpatient code sepsis time). Attachment A lists acceptable monotherapy and combinations.",
+    "Septic shock: 30 mL/kg NS or LR over 3 to 4 hours (ideal body weight if BMI over 30). Goals: SBP above 90 or MAP above 65, UO 0.5 mL/kg/hr or more, lactate under 2, ScvO2 above 70%. Watch for pulmonary edema. No Trendelenburg.",
+    "Fluid responsiveness: stroke volume before and after the first 250 mL (EV1000 ClearSight in the ED, FloTrac/Vigileo with an art line in ICU); keep giving fluid while SV rises more than 10%; recheck CO, CI, SV, BP every 30 to 60 minutes.",
+    "Pressors for hypotension after fluids. Initial lactate above 2 is a critical value with an automatic repeat in 2 to 3 hours (ICU brings the iSTAT to inpatient code sepsis).",
+    "Assess every 4 hours on the floor; in ICU every 15 min for 6 hours, then hourly. Glucose around 180 (insulin drip if needed), DVT and stress ulcer prophylaxis, OG to suction if intubated, Foley for hourly I and O, daily weights, stress-dose steroids if ordered.",
+    "Admit to ICU if lactate 4 or more, SBP under 90 or MAP under 65, BP not fluid-responsive, pressors, or 2 or more organ dysfunctions. PCU if lactate 2 to 4, BP fluid-responsive, 1 organ dysfunction, immunocompromised or CHF or CKD.",
+    "Mentions eMAR/BCMA, Vigileo and CRRT (unit uses SLED)."
    ]
   }
  ]
