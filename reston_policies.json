@@ -8,7 +8,7 @@
   {
    "id": "14611820",
    "title": "ABCDEF Bundle: Policy",
-   "category": "Airway & Vent",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "11/2023",
    "next_review": "11/2026",
    "review_status": "past",
@@ -33,7 +33,7 @@
   {
    "id": "19307685",
    "title": "Adult Oxygen Therapy Guideline of Care",
-   "category": "Airway & Vent",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "11/2025",
    "next_review": "11/2027",
    "review_status": "current",
@@ -56,7 +56,7 @@
   {
    "id": "12650229",
    "title": "Care of the Patient with a Closed Tracheal Suction System",
-   "category": "Airway & Vent",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "05/2023",
    "next_review": "04/2025",
    "review_status": "past",
@@ -74,7 +74,7 @@
   {
    "id": "1311385",
    "title": "Continuous Mechanical Ventilation Patient Maintenance - Protocol",
-   "category": "Airway & Vent",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "05/2014",
    "next_review": "04/2017",
    "review_status": "past",
@@ -91,7 +91,7 @@
   {
    "id": "3378079",
    "title": "Endotracheal Tube Care",
-   "category": "Airway & Vent",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "03/2017",
    "next_review": "03/2020",
    "review_status": "past",
@@ -112,7 +112,7 @@
   {
    "id": "19307893",
    "title": "Mechanical Ventilation Guideline of Care (Respiratory)",
-   "category": "Airway & Vent",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "11/2025",
    "next_review": "11/2027",
    "review_status": "current",
@@ -139,7 +139,7 @@
   {
    "id": "4223542",
    "title": "Nerve Stimulator, Peripheral (PNS)",
-   "category": "Airway & Vent",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "11/2017",
    "next_review": "11/2019",
    "review_status": "past",
@@ -160,7 +160,7 @@
   {
    "id": "12648816",
    "title": "Nursing Care of the Adult Patient on Mechanical Ventilation",
-   "category": "Airway & Vent",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "11/2022",
    "next_review": "11/2025",
    "review_status": "past",
@@ -185,7 +185,7 @@
   {
    "id": "1355234",
    "title": "Paralytics or Neuromuscular Blocking Agents (NMBAs) Continuous IV Infusion - Protocol",
-   "category": "Airway & Vent",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "11/2014",
    "next_review": "10/2017",
    "review_status": "past",
@@ -208,7 +208,7 @@
   {
    "id": "18346375",
    "title": "Post Intubation Tube Placement Confirmation",
-   "category": "Airway & Vent",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "06/2025",
    "next_review": "06/2028",
    "review_status": "current",
@@ -223,7 +223,7 @@
   {
    "id": "18348782",
    "title": "Tracheostomy - Management of Patient With - Protocol",
-   "category": "Airway & Vent",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "06/2025",
    "next_review": "06/2028",
    "review_status": "current",
@@ -242,7 +242,7 @@
   {
    "id": "10469723",
    "title": "Adverse Reactions & Sentinel Events (Dialysis)",
-   "category": "Assessment & Other",
+   "category": "Kidney & Dialysis (SLED)",
    "last_approved": "09/2021",
    "next_review": "09/2024",
    "review_status": "past",
@@ -260,7 +260,7 @@
   {
    "id": "21413936",
    "title": "Assessment/Reassessment Policy",
-   "category": "Assessment & Other",
+   "category": "Safety, Assessment & Comfort",
    "last_approved": "09/2026",
    "next_review": "09/2029",
    "review_status": "current",
@@ -281,7 +281,7 @@
   {
    "id": "4899421",
    "title": "Bed, Specialty - Needs Assessment & Acquisition - Protocol",
-   "category": "Assessment & Other",
+   "category": "Safety, Assessment & Comfort",
    "last_approved": "05/2018",
    "next_review": "05/2021",
    "review_status": "past",
@@ -298,7 +298,7 @@
   {
    "id": "18397164",
    "title": "Body Release Authorization",
-   "category": "Assessment & Other",
+   "category": "End of Life & Donation",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -315,7 +315,7 @@
   {
    "id": "12523115",
    "title": "Casts - Protocol",
-   "category": "Assessment & Other",
+   "category": "Trauma & Ortho",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -335,7 +335,7 @@
   {
    "id": "19188382",
    "title": "Critical Tests & Values, NPSG 2C",
-   "category": "Assessment & Other",
+   "category": "Safety, Assessment & Comfort",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -360,7 +360,7 @@
   {
    "id": "18389269",
    "title": "Death and Pronouncement",
-   "category": "Assessment & Other",
+   "category": "End of Life & Donation",
    "last_approved": "06/2025",
    "next_review": "06/2028",
    "review_status": "current",
@@ -383,7 +383,7 @@
   {
    "id": "12523122",
    "title": "Deep Tendon Reflexes (DTR) and Clonus Assessment - Procedure",
-   "category": "Assessment & Other",
+   "category": "Neuro & Stroke",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -400,7 +400,7 @@
   {
    "id": "4799647",
    "title": "Dry Sterile Dressing Change",
-   "category": "Assessment & Other",
+   "category": "Safety, Assessment & Comfort",
    "last_approved": "04/2018",
    "next_review": "04/2021",
    "review_status": "past",
@@ -419,7 +419,7 @@
   {
    "id": "18397171",
    "title": "K-Pad - Heat Therapy",
-   "category": "Assessment & Other",
+   "category": "Safety, Assessment & Comfort",
    "last_approved": "07/2025",
    "next_review": "07/2028",
    "review_status": "current",
@@ -437,7 +437,7 @@
   {
    "id": "12523114",
    "title": "Lumbar Puncture (Adult & Pediatric) - Procedure",
-   "category": "Assessment & Other",
+   "category": "Neuro & Stroke",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -457,7 +457,7 @@
   {
    "id": "18397161",
    "title": "Seizure Precautions",
-   "category": "Assessment & Other",
+   "category": "Neuro & Stroke",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -476,7 +476,7 @@
   {
    "id": "16118780",
    "title": "Adult Blood / Blood Component Administration - Protocol",
-   "category": "Blood",
+   "category": "Blood, Clotting & Transfusion",
    "last_approved": "07/2024",
    "next_review": "07/2027",
    "review_status": "current",
@@ -507,7 +507,7 @@
   {
    "id": "1684147",
    "title": "Autotransfusion - CBC II ConstaVac System - Protocol",
-   "category": "Blood",
+   "category": "Blood, Clotting & Transfusion",
    "last_approved": "07/2015",
    "next_review": "07/2018",
    "review_status": "past",
@@ -525,7 +525,7 @@
   {
    "id": "4797181",
    "title": "Autotransfusion of Blood from Chest Drainage System - Guidelines",
-   "category": "Blood",
+   "category": "Blood, Clotting & Transfusion",
    "last_approved": "04/2018",
    "next_review": "04/2021",
    "review_status": "past",
@@ -547,7 +547,7 @@
   {
    "id": "19296045",
    "title": "Blood & Blood Products, Administration Of",
-   "category": "Blood",
+   "category": "Blood, Clotting & Transfusion",
    "last_approved": "01/2026",
    "next_review": "01/2029",
    "review_status": "current",
@@ -575,7 +575,7 @@
   {
    "id": "1772062",
    "title": "Blood Fluid Warmer System - Procedure",
-   "category": "Blood",
+   "category": "Blood, Clotting & Transfusion",
    "last_approved": "09/2015",
    "next_review": "08/2018",
    "review_status": "past",
@@ -596,7 +596,7 @@
   {
    "id": "19219631",
    "title": "Cardioversion",
-   "category": "Cardiac",
+   "category": "Cardiac & Hemodynamics",
    "last_approved": "12/2025",
    "next_review": "12/2027",
    "review_status": "current",
@@ -617,7 +617,7 @@
   {
    "id": "15335635",
    "title": "Crash Cart Check, EC EP0072",
-   "category": "Cardiac",
+   "category": "Cardiac & Hemodynamics",
    "last_approved": "08/2024",
    "next_review": "08/2026",
    "review_status": "past",
@@ -635,7 +635,7 @@
   {
    "id": "17451310",
    "title": "EKG, Obtaining a 12 Lead Electrocardiogram - Procedure",
-   "category": "Cardiac",
+   "category": "Cardiac & Hemodynamics",
    "last_approved": "01/2025",
    "next_review": "01/2028",
    "review_status": "current",
@@ -652,7 +652,7 @@
   {
    "id": "3791157",
    "title": "Labetalol IV Infusion",
-   "category": "Cardiac",
+   "category": "Cardiac & Hemodynamics",
    "last_approved": "07/2017",
    "next_review": "07/2020",
    "review_status": "past",
@@ -675,7 +675,7 @@
   {
    "id": "18397176",
    "title": "Myocardial Pain - Protocol",
-   "category": "Cardiac",
+   "category": "Cardiac & Hemodynamics",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -695,7 +695,7 @@
   {
    "id": "19649923",
    "title": "Pain Management Policy",
-   "category": "Comfort & Sedation",
+   "category": "Safety, Assessment & Comfort",
    "last_approved": "06/2026",
    "next_review": "06/2029",
    "review_status": "current",
@@ -716,7 +716,7 @@
   {
    "id": "21549211",
    "title": "Active Surveillance Culture (ASC) Protocol - MRSA and MSSA",
-   "category": "Cultures & Infection",
+   "category": "Infection & Sepsis",
    "last_approved": "09/2026",
    "next_review": "09/2029",
    "review_status": "current",
@@ -739,7 +739,7 @@
   {
    "id": "18364769",
    "title": "Blood Culture Collection Policy",
-   "category": "Cultures & Infection",
+   "category": "Infection & Sepsis",
    "last_approved": "07/2025",
    "next_review": "07/2028",
    "review_status": "current",
@@ -763,7 +763,7 @@
   {
    "id": "1921144",
    "title": "Culture Collection, Herpes - Procedure",
-   "category": "Cultures & Infection",
+   "category": "Infection & Sepsis",
    "last_approved": "09/2015",
    "next_review": "08/2018",
    "review_status": "past",
@@ -781,7 +781,7 @@
   {
    "id": "1515762",
    "title": "Culture Collection, Wet Prep - Procedure",
-   "category": "Cultures & Infection",
+   "category": "Infection & Sepsis",
    "last_approved": "04/2015",
    "next_review": "03/2018",
    "review_status": "past",
@@ -797,7 +797,7 @@
   {
    "id": "13920174",
    "title": "ED Code Sepsis Tracking Worksheet",
-   "category": "Cultures & Infection",
+   "category": "Infection & Sepsis",
    "last_approved": "07/2023",
    "next_review": "07/2025",
    "review_status": "past",
@@ -814,7 +814,7 @@
   {
    "id": "18389176",
    "title": "Genital Tract Cultures",
-   "category": "Cultures & Infection",
+   "category": "Infection & Sepsis",
    "last_approved": "07/2026",
    "next_review": "07/2029",
    "review_status": "current",
@@ -831,7 +831,7 @@
   {
    "id": "21714639",
    "title": "Patient Room Daily Cleaning",
-   "category": "Cultures & Infection",
+   "category": "Infection & Sepsis",
    "last_approved": "10/2026",
    "next_review": "10/2028",
    "review_status": "current",
@@ -848,7 +848,7 @@
   {
    "id": "13785044",
    "title": "Accessing and Deaccessing the Dialysis Central Venous Catheter, Permacath/Quinton",
-   "category": "Dialysis",
+   "category": "Kidney & Dialysis (SLED)",
    "last_approved": "06/2023",
    "next_review": "06/2026",
    "review_status": "past",
@@ -868,7 +868,7 @@
   {
    "id": "1472492",
    "title": "Dialysis Catheter (Both Temporary and Permanent) - Protocol",
-   "category": "Dialysis",
+   "category": "Kidney & Dialysis (SLED)",
    "last_approved": "11/2014",
    "next_review": "10/2017",
    "review_status": "past",
@@ -891,7 +891,7 @@
   {
    "id": "10469754",
    "title": "Dialysis Parameters for Physician Notification",
-   "category": "Dialysis",
+   "category": "Kidney & Dialysis (SLED)",
    "last_approved": "09/2021",
    "next_review": "09/2024",
    "review_status": "past",
@@ -908,7 +908,7 @@
   {
    "id": "9562642",
    "title": "Dialysis Scope of Service of Acute Dialysis Unit",
-   "category": "Dialysis",
+   "category": "Kidney & Dialysis (SLED)",
    "last_approved": "04/2021",
    "next_review": "04/2024",
    "review_status": "past",
@@ -924,7 +924,7 @@
   {
    "id": "9560712",
    "title": "General Infection Prevention for the Hemodialysis Patient",
-   "category": "Dialysis",
+   "category": "Kidney & Dialysis (SLED)",
    "last_approved": "04/2021",
    "next_review": "03/2024",
    "review_status": "past",
@@ -943,7 +943,7 @@
   {
    "id": "21397742",
    "title": "Argatroban IV Infusion Protocol (Pharmacy)",
-   "category": "Drips & Anticoagulation",
+   "category": "Blood, Clotting & Transfusion",
    "last_approved": "09/2026",
    "next_review": "09/2028",
    "review_status": "current",
@@ -966,7 +966,7 @@
   {
    "id": "21558863",
    "title": "Heparin Infusion (2026 Nursing Driven Update)",
-   "category": "Drips & Anticoagulation",
+   "category": "Blood, Clotting & Transfusion",
    "last_approved": "10/2026",
    "next_review": "10/2029",
    "review_status": "current",
@@ -995,7 +995,7 @@
   {
    "id": "21790800",
    "title": "ICU Electrolyte Repletion Policy (non-Cardiac ICU)",
-   "category": "Drips & Anticoagulation",
+   "category": "Medications, Drips & Electrolytes",
    "last_approved": "10/2026",
    "next_review": "10/2029",
    "review_status": "current",
@@ -1021,7 +1021,7 @@
   {
    "id": "18395023",
    "title": "Nursing Documentation of Titrated IV Medication Infusions (Block Charting)",
-   "category": "Drips & Anticoagulation",
+   "category": "Medications, Drips & Electrolytes",
    "last_approved": "08/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -1041,7 +1041,7 @@
   {
    "id": "1465319",
    "title": "Blakemore Tube - Esophagogastric Balloon Tamponade - Protocol",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "04/2015",
    "next_review": "04/2018",
    "review_status": "past",
@@ -1063,7 +1063,7 @@
   {
    "id": "18396929",
    "title": "Chest Tubes Insertion and Management",
-   "category": "GI, Drains & Tubes",
+   "category": "Airway, Breathing & Chest Tubes",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -1081,7 +1081,7 @@
   {
    "id": "5040928",
    "title": "CO2 Detector for Placement of Gastric Tubes",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "06/2018",
    "next_review": "06/2021",
    "review_status": "past",
@@ -1098,7 +1098,7 @@
   {
    "id": "18388796",
    "title": "External Urinary Collection System (PureWick)",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -1117,7 +1117,7 @@
   {
    "id": "18397182",
    "title": "Fecal Management System (FMS) - DigniShield",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "10/2025",
    "next_review": "10/2028",
    "review_status": "current",
@@ -1136,7 +1136,7 @@
   {
    "id": "19329828",
    "title": "Fecal Management System (FMS), Flexi-Seal Protect with ENFit Connector",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "09/2026",
    "next_review": "09/2029",
    "review_status": "current",
@@ -1158,7 +1158,7 @@
   {
    "id": "17446210",
    "title": "Gastric Tubes and Tube Feeding, and Volume-Based Feeding",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "03/2025",
    "next_review": "03/2027",
    "review_status": "current",
@@ -1173,7 +1173,7 @@
   {
    "id": "18397119",
    "title": "Gastrointestinal Insertion and Tube Feeding",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "07/2026",
    "next_review": "07/2029",
    "review_status": "current",
@@ -1206,7 +1206,7 @@
   {
    "id": "16438924",
    "title": "Gastrointestinal Tubes - Adult Patient - Protocol",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "03/2025",
    "next_review": "03/2027",
    "review_status": "current",
@@ -1224,7 +1224,7 @@
   {
    "id": "3477474",
    "title": "JP (Jackson-Pratt), Removal of Drain",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "04/2017",
    "next_review": "04/2020",
    "review_status": "past",
@@ -1243,7 +1243,7 @@
   {
    "id": "5136243",
    "title": "Ostomy Management",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "07/2018",
    "next_review": "07/2021",
    "review_status": "past",
@@ -1261,7 +1261,7 @@
   {
    "id": "21892517",
    "title": "Parenteral Nutrition (TPN)",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "12/2026",
    "next_review": "11/2029",
    "review_status": "current",
@@ -1281,7 +1281,7 @@
   {
    "id": "18397080",
    "title": "Bedside Glucose Testing by Nova StatStrip Glucose Meter",
-   "category": "Glucose & Diabetes",
+   "category": "Glucose & Insulin",
    "last_approved": "08/2025",
    "next_review": "08/2028",
    "review_status": "current",
@@ -1303,7 +1303,7 @@
   {
    "id": "21551740",
    "title": "Cardiac Surgery Insulin Infusion Drip Policy",
-   "category": "Glucose & Diabetes",
+   "category": "Glucose & Insulin",
    "last_approved": "09/2026",
    "next_review": "09/2029",
    "review_status": "current",
@@ -1326,7 +1326,7 @@
   {
    "id": "12523111",
    "title": "Diabetes, Patient with - Protocol",
-   "category": "Glucose & Diabetes",
+   "category": "Glucose & Insulin",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -1349,7 +1349,7 @@
   {
    "id": "12571717",
    "title": "Hypoglycemia Management - Protocol",
-   "category": "Glucose & Diabetes",
+   "category": "Glucose & Insulin",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -1368,7 +1368,7 @@
   {
    "id": "2996138",
    "title": "Insulin Pump Therapy - Personal External Insulin Pump - Hospital Use",
-   "category": "Glucose & Diabetes",
+   "category": "Glucose & Insulin",
    "last_approved": "11/2016",
    "next_review": "11/2019",
    "review_status": "past",
@@ -1717,7 +1717,7 @@
   {
    "id": "15334216",
    "title": "Alcohol Withdrawal: Adult Policy",
-   "category": "Meds",
+   "category": "Neuro & Stroke",
    "last_approved": "02/2024",
    "next_review": "02/2027",
    "review_status": "current",
@@ -1738,7 +1738,7 @@
   {
    "id": "19296027",
    "title": "I.V. Therapy - Admixtures, Guidelines for Preparation",
-   "category": "Meds",
+   "category": "Medications, Drips & Electrolytes",
    "last_approved": "06/2026",
    "next_review": "06/2029",
    "review_status": "current",
@@ -1758,7 +1758,7 @@
   {
    "id": "17476741",
    "title": "Standard Medication Administration Times",
-   "category": "Meds",
+   "category": "Medications, Drips & Electrolytes",
    "last_approved": "03/2025",
    "next_review": "03/2028",
    "review_status": "current",
@@ -1779,7 +1779,7 @@
   {
    "id": "13376030",
    "title": "Submitting Change Requests for the IV Pump Library",
-   "category": "Meds",
+   "category": "Medications, Drips & Electrolytes",
    "last_approved": "03/2023",
    "next_review": "03/2026",
    "review_status": "past",
@@ -1795,7 +1795,7 @@
   {
    "id": "15522161",
    "title": "Vancomycin Dosing Protocol for Adults",
-   "category": "Meds",
+   "category": "Medications, Drips & Electrolytes",
    "last_approved": "08/2024",
    "next_review": "08/2026",
    "review_status": "past",
@@ -1820,7 +1820,7 @@
   {
    "id": "21112959",
    "title": "Patient Restraint Seclusion Policy",
-   "category": "Safety",
+   "category": "Safety, Assessment & Comfort",
    "last_approved": "08/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -1844,7 +1844,7 @@
   {
    "id": "21931480",
    "title": "Rapid Response Team Policy",
-   "category": "Safety",
+   "category": "Safety, Assessment & Comfort",
    "last_approved": "11/2026",
    "next_review": "11/2029",
    "review_status": "current",
@@ -1864,7 +1864,7 @@
   {
    "id": "20926888",
    "title": "Pressure Injury Prevention",
-   "category": "Skin & Wound",
+   "category": "Safety, Assessment & Comfort",
    "last_approved": "07/2026",
    "next_review": "07/2028",
    "review_status": "current",
@@ -1885,7 +1885,7 @@
   {
    "id": "6387564",
    "title": "Abdominal Compartment Syndrome (ACS), Potential for - Protocol",
-   "category": "Trauma & Neuro",
+   "category": "Trauma & Ortho",
    "last_approved": "05/2019",
    "next_review": "05/2022",
    "review_status": "past",
@@ -1905,7 +1905,7 @@
   {
    "id": "2952089",
    "title": "Compartment Syndrome - Policy",
-   "category": "Trauma & Neuro",
+   "category": "Trauma & Ortho",
    "last_approved": "11/2016",
    "next_review": "11/2019",
    "review_status": "past",
@@ -1925,7 +1925,7 @@
   {
    "id": "4119634",
    "title": "Hare Traction Splint Application Policy",
-   "category": "Trauma & Neuro",
+   "category": "Trauma & Ortho",
    "last_approved": "10/2017",
    "next_review": "10/2020",
    "review_status": "past",
@@ -1943,7 +1943,7 @@
   {
    "id": "12523109",
    "title": "Helicopter Transport, Arranging for - Procedure",
-   "category": "Trauma & Neuro",
+   "category": "Trauma & Ortho",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -1961,7 +1961,7 @@
   {
    "id": "18906264",
    "title": "Hemorrhagic Shock Resuscitation Management Guideline",
-   "category": "Trauma & Neuro",
+   "category": "Trauma & Ortho",
    "last_approved": "09/2025",
    "next_review": "09/2027",
    "review_status": "current",
@@ -1985,7 +1985,7 @@
   {
    "id": "17079261",
    "title": "Hip Fracture Protocol",
-   "category": "Trauma & Neuro",
+   "category": "Trauma & Ortho",
    "last_approved": "11/2024",
    "next_review": "11/2026",
    "review_status": "past",
@@ -2005,7 +2005,7 @@
   {
    "id": "8489659",
    "title": "Intercranial Pressure Monitoring and Drainage",
-   "category": "Trauma & Neuro",
+   "category": "Neuro & Stroke",
    "last_approved": "08/2020",
    "next_review": "08/2023",
    "review_status": "past",
@@ -2031,7 +2031,7 @@
   {
    "id": "21438582",
    "title": "Management of Adult Traumatic Brain Injury",
-   "category": "Trauma & Neuro",
+   "category": "Neuro & Stroke",
    "last_approved": "09/2026",
    "next_review": "09/2028",
    "review_status": "current",
@@ -2060,7 +2060,7 @@
   {
    "id": "17899497",
    "title": "Neuro-Trauma: Contingency Plan Neurosurgery Services",
-   "category": "Trauma & Neuro",
+   "category": "Neuro & Stroke",
    "last_approved": "04/2025",
    "next_review": "04/2027",
    "review_status": "current",
@@ -2078,7 +2078,7 @@
   {
    "id": "17899506",
    "title": "Ortho-Trauma Guideline: Contingency Plan Orthopedic Services",
-   "category": "Trauma & Neuro",
+   "category": "Trauma & Ortho",
    "last_approved": "04/2025",
    "next_review": "04/2027",
    "review_status": "current",
@@ -2094,7 +2094,7 @@
   {
    "id": "19201267",
    "title": "Patient Management: Trauma Patient in the ICU",
-   "category": "Trauma & Neuro",
+   "category": "Trauma & Ortho",
    "last_approved": "10/2025",
    "next_review": "10/2028",
    "review_status": "current",
@@ -2112,7 +2112,7 @@
   {
    "id": "21765333",
    "title": "Trauma - ICU Admission and Downgrade Criteria",
-   "category": "Trauma & Neuro",
+   "category": "Trauma & Ortho",
    "last_approved": "10/2026",
    "next_review": "10/2028",
    "review_status": "current",
@@ -2131,7 +2131,7 @@
   {
    "id": "18295600",
    "title": "ICU Staffing Policy for Trauma Patients",
-   "category": "Trauma & Neuro",
+   "category": "Trauma & Ortho",
    "last_approved": "06/2025",
    "next_review": "06/2027",
    "review_status": "current",
@@ -2146,7 +2146,7 @@
   {
    "id": "21358764",
    "title": "Swallow Impairment",
-   "category": "Trauma & Neuro",
+   "category": "Neuro & Stroke",
    "last_approved": "08/2026",
    "next_review": "08/2028",
    "review_status": "current",
@@ -2165,7 +2165,7 @@
   {
    "id": "20040966",
    "title": "IV Medication Administration Guide for Adults (MM-3502)",
-   "category": "Meds",
+   "category": "Medications, Drips & Electrolytes",
    "last_approved": "03/2026",
    "next_review": "03/2029",
    "review_status": "current",
@@ -2182,7 +2182,7 @@
   {
    "id": "17422292",
    "title": "Concentrated Electrolytes: Use of in the Hospital",
-   "category": "Meds",
+   "category": "Medications, Drips & Electrolytes",
    "last_approved": "03/2025",
    "next_review": "03/2028",
    "review_status": "current",
@@ -2202,7 +2202,7 @@
   {
    "id": "19458475",
    "title": "Epicardial Wires (Wire Care and Wire Removal)",
-   "category": "Cardiac",
+   "category": "Cardiac & Hemodynamics",
    "last_approved": "09/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -2224,7 +2224,7 @@
   {
    "id": "15981201",
    "title": "Transcutaneous Pacing",
-   "category": "Cardiac",
+   "category": "Cardiac & Hemodynamics",
    "last_approved": "07/2024",
    "next_review": "07/2026",
    "review_status": "past",
@@ -2245,7 +2245,7 @@
   {
    "id": "16439198",
    "title": "Volume-Based Tube Feeding (ICU/CVICU only)",
-   "category": "GI, Drains & Tubes",
+   "category": "GI, Nutrition & Drains",
    "last_approved": "03/2025",
    "next_review": "03/2027",
    "review_status": "current",
@@ -2266,7 +2266,7 @@
   {
    "id": "10469776",
    "title": "Slow Low Efficiency Dialysis (SLED) in Adult Critical Care Units",
-   "category": "Dialysis",
+   "category": "Kidney & Dialysis (SLED)",
    "last_approved": "09/2021",
    "next_review": "09/2024",
    "review_status": "past",
@@ -2286,7 +2286,7 @@
   {
    "id": "20161645",
    "title": "Massive Transfusion Protocol (MTP)",
-   "category": "Blood",
+   "category": "Blood, Clotting & Transfusion",
    "last_approved": "04/2026",
    "next_review": "04/2028",
    "review_status": "current",
@@ -2310,7 +2310,7 @@
   {
    "id": "18138591",
    "title": "Organ and Tissue Donation",
-   "category": "Assessment & Other",
+   "category": "End of Life & Donation",
    "last_approved": "05/2025",
    "next_review": "05/2028",
    "review_status": "current",
@@ -2334,7 +2334,7 @@
   {
    "id": "21435148",
    "title": "Neuro Alert (Code Neuro)",
-   "category": "Trauma & Neuro",
+   "category": "Neuro & Stroke",
    "last_approved": "09/2026",
    "next_review": "09/2028",
    "review_status": "current",
@@ -2354,7 +2354,7 @@
   {
    "id": "14659189",
    "title": "DNR and Limited DNR Resuscitation Policy (RI-1025)",
-   "category": "Safety",
+   "category": "End of Life & Donation",
    "last_approved": "11/2023",
    "next_review": "11/2025",
    "review_status": "past",
@@ -2377,7 +2377,7 @@
   {
    "id": "20614320",
    "title": "Pulmonary Artery Catheter: Insertion, Care, Monitoring and Removal",
-   "category": "Cardiac",
+   "category": "Cardiac & Hemodynamics",
    "last_approved": "08/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -2400,7 +2400,7 @@
   {
    "id": "18778941",
    "title": "TNKase (Tenecteplase) Administration for STEMI",
-   "category": "Drips & Anticoagulation",
+   "category": "Cardiac & Hemodynamics",
    "last_approved": "08/2025",
    "next_review": "08/2028",
    "review_status": "current",
@@ -2423,7 +2423,7 @@
   {
    "id": "16318218",
    "title": "Acute Management of the Stroke Patient",
-   "category": "Trauma & Neuro",
+   "category": "Neuro & Stroke",
    "last_approved": "07/2024",
    "next_review": "07/2026",
    "review_status": "past",
@@ -2446,7 +2446,7 @@
   {
    "id": "16317459",
    "title": "Stroke: Care of the Patient",
-   "category": "Trauma & Neuro",
+   "category": "Neuro & Stroke",
    "last_approved": "07/2024",
    "next_review": "07/2026",
    "review_status": "past",
@@ -2469,7 +2469,7 @@
   {
    "id": "21193451",
    "title": "Adult Cardiac ICU Electrolyte Repletion Policy",
-   "category": "Meds",
+   "category": "Medications, Drips & Electrolytes",
    "last_approved": "08/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -2492,7 +2492,7 @@
   {
    "id": "1531608",
    "title": "Pacemaker: Transcutaneous, Transvenous, Epicardial, Temporary Permanent, Post-Device Care",
-   "category": "Cardiac",
+   "category": "Cardiac & Hemodynamics",
    "last_approved": "06/2025",
    "next_review": "06/2028",
    "review_status": "current",
@@ -2514,7 +2514,7 @@
   {
    "id": "17993992",
    "title": "Management of Trauma Patients on Anticoagulants Guideline",
-   "category": "Blood",
+   "category": "Blood, Clotting & Transfusion",
    "last_approved": "04/2025",
    "next_review": "04/2027",
    "review_status": "current",
@@ -2537,7 +2537,7 @@
   {
    "id": "12697661",
    "title": "Therapeutic Hypothermia (Post-Cardiac Arrest) Policy (TTM, Code Ice)",
-   "category": "Cardiac",
+   "category": "Cardiac & Hemodynamics",
    "last_approved": "11/2022",
    "next_review": "11/2023",
    "review_status": "past",
@@ -2561,7 +2561,7 @@
   {
    "id": "4994731",
    "title": "Severe Sepsis / Septic Shock Management",
-   "category": "Cultures & Infection",
+   "category": "Infection & Sepsis",
    "last_approved": "05/2018",
    "next_review": "05/2020",
    "review_status": "past",
