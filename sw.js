@@ -254,6 +254,7 @@ self.addEventListener('message', (e) => { if (e.data === 'skip') self.skipWaitin
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  if (/\/scans\/[^/]+\.pdf$/.test(new URL(req.url).pathname)) return;   // Reston: scanned policies load from the network
   // The page itself: newest copy when online (so updates show on the next open), saved copy when offline.
   if (req.mode === 'navigate' || /\/index\.html$/.test(new URL(req.url).pathname)) {
     e.respondWith((async () => {

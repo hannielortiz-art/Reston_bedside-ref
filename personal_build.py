@@ -86,7 +86,7 @@ rep("  let unitT = 0;", JS + "  let unitT = 0;")
 # 6. data and styles
 CSS = ('<style id="rpolcss">.rpctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}'
        '.rpctl input[type=search]{flex:1 1 220px;min-width:0;font:inherit;padding:8px 10px;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit}'
-       '.rpctl select{-webkit-appearance:none;appearance:none;font:inherit;color:inherit;min-width:12em;padding:8px 32px 8px 10px;border:1px solid currentColor;border-radius:8px;background-color:transparent;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 17px) 55%,calc(100% - 12px) 55%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}.rpctl select option{color:#000;background:#fff}'
+       '.rpctl select{-webkit-appearance:none;appearance:none;font:inherit;color:inherit;max-width:56%;padding:8px 44px 8px 10px;border:1px solid currentColor;border-radius:8px;background-color:transparent;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 23px) 52%,calc(100% - 17px) 52%;background-size:6px 6px,6px 6px;background-repeat:no-repeat}.rpctl select option{color:#000;background:#fff}'
        '.rpctl label{display:flex;gap:4px;align-items:center}'
        'details.rpol{border:1px solid currentColor;border-radius:10px;margin:8px 0;padding:0 12px}details.rpol summary{cursor:pointer;padding:10px 0}'
        '.rpchip{display:inline-block;font-size:.72em;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 7px;margin:2px 2px 0 0}'
@@ -166,6 +166,18 @@ RMAP = {k: v for k, v in json.load(open(MAPF, encoding='utf-8')).items() if not 
 PBY = {x['id']: x for x in D['policies']}
 FTF = os.path.join(os.path.dirname(os.path.abspath(data)), 'policies_fulltext.json')
 FT = json.load(open(FTF, encoding='utf-8')) if os.path.exists(FTF) else {}
+# 21. Scanned policies (Hanniel 12/14: "view the scanned policies within the app"): scans/<id>.pdf beside the app,
+#     one small PDF per policy (110 dpi gray, approver names covered). Not precached; loaded only when opened.
+SCDIR = os.path.join(os.path.dirname(os.path.abspath(out)), 'scans')
+SC = {}
+if os.path.isdir(SCDIR):
+    for f in sorted(os.listdir(SCDIR)):
+        if f.endswith('.pdf'):
+            b = open(os.path.join(SCDIR, f), 'rb').read()
+            n = len(re.findall(rb'/Type\s*/Page\b', b))
+            SC[f[:-4]] = '%d page%s, %.1f MB' % (n, '' if n == 1 else 's', len(b) / 1e6)
+def sclink(i):
+    return ('<p class="rpscan"><a href="scans/' + i + '.pdf" target="_blank" rel="noopener">View the scan</a> <span>(' + SC[i] + ')</span></p>') if i in SC else ''
 def rpbox(ids):
     h = '<div class="rpiv"><p class="rpivh">Reston policy</p>'
     for i in ids:
@@ -180,6 +192,7 @@ def rpbox(ids):
               ''.join('<li>' + _e(k) + '</li>' for k in x['key_points']) + '</ul>' +
               ('<p class="rpivo"><strong>Open question:</strong> ' + _e(x['open_item']) + '</p>' if x.get('open_item') else '') +
               ('<details class="rpft" data-id="' + _e(i) + '"><summary>Full text (scanned)</summary><div class="rpftb"></div></details>' if i in FT else '') +
+              sclink(i) +
               '<p><a class="rpres" href="#/policies" data-go="policies" data-q="' + _e(x['title']) + '">Open in Reston policies</a></p></details>')
     return h + '</div>'
 placed = 0
@@ -331,6 +344,23 @@ s = s.replace("failure evaluation. If PA catheters are rare where you work, trea
 # 19. Reston unit uses SLED: 22.50 keeps "heparin in dialysis (SLED) circuits" (General says "HD, SLED or CRRT" since 12/13 build 2018).
 s = s.replace("heparin in dialysis circuits (HD, SLED or CRRT)", "heparin in dialysis (SLED) circuits")
 s = s.replace('<tr><td>22</td><td><strong>Changed</strong></td><td><a class="xr" href="#x22-50">22.50</a>: stopping heparin names dialysis circuits of any kind (HD, SLED or CRRT).</td></tr>\n', '')
+# 21b. Scan links on the Reston policies page, and the service worker must not treat a scan as the app page.
+if SC:
+    old = """<div class="rpftb"></div></details>' : '') + '</details>';"""
+    assert s.count(old) == 1, s.count(old)
+    s = s.replace(old, """<div class="rpftb"></div></details>' : '') + (RPSC[p.id] ? '<p class="rpscan"><a href="scans/' + esc(p.id) + '.pdf" target="_blank" rel="noopener">View the scan</a> <span>(' + RPSC[p.id] + ')</span></p>' : '') + '</details>';""")
+    assert s.count('  function rpolList() {') == 1
+    s = s.replace('  function rpolList() {', '  const RPSC = ' + json.dumps(SC) + ';\n  function rpolList() {')
+    s = s.replace('</style>\n<meta name="robots"', '.rpscan{margin:6px 0}.rpscan a{font-weight:700}.rpscan span{font-size:.85em;opacity:.8}</style>\n<meta name="robots"', 1)
+    swp = os.path.join(os.path.dirname(os.path.abspath(out)), 'sw.js')
+    if os.path.exists(swp):
+        w = open(swp, encoding='utf-8').read()
+        a = "  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;\n"
+        g = "  if (/\\/scans\\/[^/]+\\.pdf$/.test(new URL(req.url).pathname)) return;   // Reston: scanned policies load from the network\n"
+        if g not in w:
+            assert w.count(a) == 1
+            w = w.replace(a, a + g); open(swp, 'w', encoding='utf-8').write(w)
+    print('scans linked', len(SC))
 # 20. Policy counts come from the data (they read "103" before the 12/13 batch).
 NPOL = str(len(D['policies']))
 for a in ('All 103: summaries and full text', 'All 103, searchable', '103 of them in one searchable place', 'All 103 policies are also on', 'All 103 Reston Hospital Center policies'):
