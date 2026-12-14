@@ -477,6 +477,52 @@
    ]
   },
   {
+   "id": "21193451",
+   "title": "Adult Cardiac ICU Electrolyte Repletion Policy",
+   "category": "Cardiac & Hemodynamics",
+   "last_approved": "08/2026",
+   "next_review": "08/2029",
+   "review_status": "current",
+   "outdated_emr_steps": true,
+   "open_item": "The potassium recheck row in the dosing table did not scan clearly.",
+   "on_hold": false,
+   "key_points": [
+    "CVICU only. A provider orders the Cardiac ICU Adult Electrolyte Protocol; stop it on transfer out of CVICU or if ordered on another unit. The non-cardiac ICU has its own repletion policy.",
+    "Check exclusions daily: under 40 kg, SCr 2 or higher, any dialysis (PD, IHD, SLED, CRRT), anuria, dofetilide order, DKA, crush injury, rhabdo, hypothermia, myasthenia gravis. If any apply, stop the protocol and call the provider. On TPN, leave repletion to the provider.",
+    "Goals: total Ca above 8.5 (or ionized above 1.12), K 4, Mg 2, Phos 3.5. If no labs are ordered, order BMP, Mg, Phos and ionized Ca now (protocol order source).",
+    "Potassium, peripheral (10 mEq/100 mL each hour): K 3.7 to 4 x4 doses; 3.4 to 3.6 x6; 3 to 3.3 x8; under 3 x10 and call MD.",
+    "Potassium, central (20 mEq/50 mL each hour): K 3.7 to 4 x2 doses; 3.4 to 3.6 x3; 3 to 3.3 x4; under 3 x5 and call MD.",
+    "Magnesium (2 g): Mg 1.8 to 1.9 2 g over 1 hour x1; 1.5 to 1.7 2 g every hour x2; under 1.5 2 g every hour x4 and call MD. Recheck 2 hours after the last dose if under 1.8, else next AM.",
+    "Phosphorus (sodium phosphate; pharmacy may switch to potassium phosphate): 2.5 to 3.5 15 mmol over 2 hours; 1.5 to 2.4 30 mmol over 4 hours; under 1.5 45 mmol over 6 hours and call MD. Recheck 2 hours after if under 2.5.",
+    "Calcium (corrected under 8.5 or ionized under 1.12): peripheral calcium gluconate 1 g every hour x2; central calcium chloride 1 g over 1 hour x1. Recheck 2 hours after. Corrected Ca = Ca + 0.8 x (4 minus albumin).",
+    "Repleting more than one: time all follow-up labs after the last dose. Chart in the eMAR right after giving.",
+    "Mentions Meditech order sets; Expanse is used now."
+   ]
+  },
+  {
+   "id": "21551740",
+   "title": "Cardiac Surgery Insulin Infusion Drip Policy",
+   "category": "Cardiac & Hemodynamics",
+   "last_approved": "09/2026",
+   "next_review": "09/2029",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Restricted to CVICU and CVOR. Regular insulin 100 units/100 mL NS (1 unit/mL). Independent double check at start and each new bag; smart pump.",
+    "Target BG 120 to 140. Do not start unless K is 3.3 or higher; if K drops below 3.3 during the drip, confirm the plan with the provider.",
+    "BG every hour. Arrived from OR without a drip: bolus the Level 2 rate for that BG, then start Level 2. Arrived with a drip: no bolus, switch to the Level 2 rate.",
+    "Rising, or falling less than 50/hr: up one level. Falling 50 to 90/hr: same level. Falling more than 90/hr: down one level. At 120 to 140: stay.",
+    "Under 120: stop. When back over 120, restart one level lower. Under 70: hypoglycemia protocol.",
+    "Levels 5 and 6 need a provider OK and 3 straight hours at the current level first.",
+    "Call the provider if nutrition stops suddenly, K under 3.3, phos under 1, BG over 300 twice in a row, BG over 200 by midnight POD 0, or once BG has been in range 3 straight hours and it is post-op day 1.",
+    "To switch to subcut: glargine 1 to 2 hours before stopping the drip. Change the bag every 24 hours.",
+    "Dosing table, units/hr (1 unit/mL, so units/hr = mL/hr), Levels 0 to 6: under 120 OFF at every level; 120-140: 0.3, 0.5, 1, 2, 3, 5, 6.5; 141-160: 0.5, 1, 2, 3, 4.5, 7, 9; 161-180: 0.8, 1.5, 2.5, 4, 6, 9, 12; 181-210: 1, 2, 3, 5, 7.5, 11, 15; 211-240: 1.3, 2.5, 4, 6.5, 9.5, 14, 19; 241-270: 1.5, 3, 5, 8, 11, 17, 23; 271-300: 1.8, 3.5, 6, 9, 13, 20, 26; 301-330: 2, 4, 7, 10.5, 15, 23, 30; 331-360: 2.3, 4.5, 8, 12, 17, 26, 34; over 360: 2.5, 5, 9, 14, 19, 29, 37. Read from the 12/05 rescan.",
+    "Insulin can't be added to bags already mixed with other drugs, except TPN or PPN. Policy says chart titration in the MAR as mL/hr; use the Expanse equivalent."
+   ]
+  },
+  {
    "id": "19219631",
    "title": "Cardioversion",
    "category": "Cardiac & Hemodynamics",
@@ -552,6 +598,26 @@
     "After removal: bed rest for 60 minutes. Vitals every 15 minutes x4, every 30 minutes x2, then hourly x2, and with any change. Watch for tamponade, bleeding, hematoma, arrhythmias and instability. If stable, resume prior activity after 1 hour.",
     "No discharge within 24 hours of wire removal.",
     "Document education, site assessment, who removed the wires and how the patient tolerated it, site care, vital signs with pain, and an ECG strip."
+   ]
+  },
+  {
+   "id": "14216697",
+   "title": "FemoStop (Femoral Compression Device) Placement and Removal",
+   "category": "Cardiac & Hemodynamics",
+   "last_approved": "10/2023",
+   "next_review": "10/2026",
+   "review_status": "past",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "For RNs and CVTs trained on FemoStop.",
+    "Secondary hemostasis after femoral sheath removal. Dome X goes 2 finger-widths above and 1 medial to the skin puncture.",
+    "Inflate to 20 to 30 mmHg to pull a venous sheath, 60 to 80 to pull the arterial sheath, then 10 to 20 above systolic. Distal pulse should be absent then; stay with the patient.",
+    "After up to 3 minutes, drop to maintenance (about midway between systolic and diastolic) until pulses return, for up to 15 minutes. Then step down 10 to 20 mmHg every 2 minutes to 0. Never lower pressure by lifting the dome.",
+    "Leave at 0 for 60 to 180 minutes if needed. Never more than 3 hours total.",
+    "Pulses and site every 5 minutes until hemostasis, then every 15 minutes x4, every 30 x2, then hourly.",
+    "Remove the dome only with an order; watch 10 minutes for bleeding."
    ]
   },
   {
@@ -640,6 +706,26 @@
     "Dressing: bio-occlusive every Wednesday (also written as every 7 days); gauze every 48 hours. CXR after insertion. No walking (chair with help if ordered).",
     "Removal: a competent RN may remove it with the balloon fully deflated. Never pull the introducer and catheter together. No transfer to stepdown with the sheath in.",
     "Normal values (attachment): RA 2 to 6, PA 15 to 25 over 8 to 12 (mean 10 to 20), PAWP 8 to 12, CI 2.5 to 4.3, SVR 900 to 1200, PVR 150 to 250."
+   ]
+  },
+  {
+   "id": "19329853",
+   "title": "Radial Artery Compression Device (TR Band) Placement and Removal",
+   "category": "Cardiac & Hemodynamics",
+   "last_approved": "12/2025",
+   "next_review": "12/2028",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "For RNs and CV techs who passed the competency. Pulse ox on the thumb or index finger of that hand the whole time.",
+    "Usual fill 15 to 18 mL of air; never more than 18 mL unless the physician says so.",
+    "After placement, do a modified oximetric Allen test and hand off the air volume.",
+    "Deflation at the ordered time: remove 3 to 5 mL every 10 to 20 minutes. Disconnect the syringe each time. Bleeding usually shows after the first or second release.",
+    "If it bleeds, add back just enough air to stop it, wait 15 to 30 minutes, then try again.",
+    "Call the provider for weaker radial or ulnar pulse, cool, pale or blue hand, numbness, pain, poor movement, forearm swelling, or lost pleth waveform.",
+    "After removal: sterile dressing, not a compression dressing. Repeat the oximetric Allen test, and again before discharge."
    ]
   },
   {
@@ -1060,29 +1146,6 @@
     "Range 10 to 600. HI means 600 or more, LO means 10 or less.",
     "Repeat critical values with a new strip on the same meter (a high critical that matches the trend may skip the repeat). Confirm results that don't fit the patient with a lab draw.",
     "Clean between patients with bleach or disinfectant wipe for the full dwell time, then a damp cloth. Never spray or soak the meter. Reset by pulling the battery for a minute."
-   ]
-  },
-  {
-   "id": "21551740",
-   "title": "Cardiac Surgery Insulin Infusion Drip Policy",
-   "category": "Glucose & Insulin",
-   "last_approved": "09/2026",
-   "next_review": "09/2029",
-   "review_status": "current",
-   "outdated_emr_steps": false,
-   "open_item": null,
-   "on_hold": false,
-   "key_points": [
-    "Restricted to CVICU and CVOR. Regular insulin 100 units/100 mL NS (1 unit/mL). Independent double check at start and each new bag; smart pump.",
-    "Target BG 120 to 140. Do not start unless K is 3.3 or higher; if K drops below 3.3 during the drip, confirm the plan with the provider.",
-    "BG every hour. Arrived from OR without a drip: bolus the Level 2 rate for that BG, then start Level 2. Arrived with a drip: no bolus, switch to the Level 2 rate.",
-    "Rising, or falling less than 50/hr: up one level. Falling 50 to 90/hr: same level. Falling more than 90/hr: down one level. At 120 to 140: stay.",
-    "Under 120: stop. When back over 120, restart one level lower. Under 70: hypoglycemia protocol.",
-    "Levels 5 and 6 need a provider OK and 3 straight hours at the current level first.",
-    "Call the provider if nutrition stops suddenly, K under 3.3, phos under 1, BG over 300 twice in a row, BG over 200 by midnight POD 0, or once BG has been in range 3 straight hours and it is post-op day 1.",
-    "To switch to subcut: glargine 1 to 2 hours before stopping the drip. Change the bag every 24 hours.",
-    "Dosing table, units/hr (1 unit/mL, so units/hr = mL/hr), Levels 0 to 6: under 120 OFF at every level; 120-140: 0.3, 0.5, 1, 2, 3, 5, 6.5; 141-160: 0.5, 1, 2, 3, 4.5, 7, 9; 161-180: 0.8, 1.5, 2.5, 4, 6, 9, 12; 181-210: 1, 2, 3, 5, 7.5, 11, 15; 211-240: 1.3, 2.5, 4, 6.5, 9.5, 14, 19; 241-270: 1.5, 3, 5, 8, 11, 17, 23; 271-300: 1.8, 3.5, 6, 9, 13, 20, 26; 301-330: 2, 4, 7, 10.5, 15, 23, 30; 331-360: 2.3, 4.5, 8, 12, 17, 26, 34; over 360: 2.5, 5, 9, 14, 19, 29, 37. Read from the 12/05 rescan.",
-    "Insulin can't be added to bags already mixed with other drugs, except TPN or PPN. Policy says chart titration in the MAR as mL/hr; use the Expanse equivalent."
    ]
   },
   {
@@ -1601,26 +1664,6 @@
    ]
   },
   {
-   "id": "14216697",
-   "title": "FemoStop (Femoral Compression Device) Placement and Removal",
-   "category": "Lines & Access",
-   "last_approved": "10/2023",
-   "next_review": "10/2026",
-   "review_status": "past",
-   "outdated_emr_steps": false,
-   "open_item": null,
-   "on_hold": false,
-   "key_points": [
-    "For RNs and CVTs trained on FemoStop.",
-    "Secondary hemostasis after femoral sheath removal. Dome X goes 2 finger-widths above and 1 medial to the skin puncture.",
-    "Inflate to 20 to 30 mmHg to pull a venous sheath, 60 to 80 to pull the arterial sheath, then 10 to 20 above systolic. Distal pulse should be absent then; stay with the patient.",
-    "After up to 3 minutes, drop to maintenance (about midway between systolic and diastolic) until pulses return, for up to 15 minutes. Then step down 10 to 20 mmHg every 2 minutes to 0. Never lower pressure by lifting the dome.",
-    "Leave at 0 for 60 to 180 minutes if needed. Never more than 3 hours total.",
-    "Pulses and site every 5 minutes until hemostasis, then every 15 minutes x4, every 30 x2, then hourly.",
-    "Remove the dome only with an order; watch 10 minutes for bleeding."
-   ]
-  },
-  {
    "id": "5138725",
    "title": "Hickman/Broviac - Tunneled Long-Term Catheters",
    "category": "Lines & Access",
@@ -1723,26 +1766,6 @@
    ]
   },
   {
-   "id": "19329853",
-   "title": "Radial Artery Compression Device (TR Band) Placement and Removal",
-   "category": "Lines & Access",
-   "last_approved": "12/2025",
-   "next_review": "12/2028",
-   "review_status": "current",
-   "outdated_emr_steps": false,
-   "open_item": null,
-   "on_hold": false,
-   "key_points": [
-    "For RNs and CV techs who passed the competency. Pulse ox on the thumb or index finger of that hand the whole time.",
-    "Usual fill 15 to 18 mL of air; never more than 18 mL unless the physician says so.",
-    "After placement, do a modified oximetric Allen test and hand off the air volume.",
-    "Deflation at the ordered time: remove 3 to 5 mL every 10 to 20 minutes. Disconnect the syringe each time. Bleeding usually shows after the first or second release.",
-    "If it bleeds, add back just enough air to stop it, wait 15 to 30 minutes, then try again.",
-    "Call the provider for weaker radial or ulnar pulse, cool, pale or blue hand, numbness, pain, poor movement, forearm swelling, or lost pleth waveform.",
-    "After removal: sterile dressing, not a compression dressing. Repeat the oximetric Allen test, and again before discharge."
-   ]
-  },
-  {
    "id": "19315461",
    "title": "Vesicant Therapy and Extravasation: Non-Cytotoxic (Non-Chemotherapy) Medications, MM-3114",
    "category": "Lines & Access",
@@ -1763,29 +1786,6 @@
     "Hyper- or hypo-osmolar agents (TPN, calcium, dextrose 10% or more, potassium, hypertonic saline, bicarb, contrast) and others: hyaluronidase 15 units/mL, 0.2 mL injections around the site, up to 5. Expect less blanching by 10 minutes and less swelling by 30, or call.",
     "Compresses: cold for most; warm for vasopressors and acid or alkaline drugs (amiodarone, acyclovir, phenytoin). Up to 20 minutes at least 4 times a day for 24 hours. K-Pad no higher than 100 F.",
     "The terbutaline large-extravasation dose is printed this way in the policy itself (confirmed on the 12/05 rescan): 0.1 mg/mL solution, 'inject 3 mg (3 mL)'. 3 mL of that solution is 0.3 mg, so the mg and mL don't match. Ask pharmacy which is meant."
-   ]
-  },
-  {
-   "id": "21193451",
-   "title": "Adult Cardiac ICU Electrolyte Repletion Policy",
-   "category": "Medications, Drips & Electrolytes",
-   "last_approved": "08/2026",
-   "next_review": "08/2029",
-   "review_status": "current",
-   "outdated_emr_steps": true,
-   "open_item": "The potassium recheck row in the dosing table did not scan clearly.",
-   "on_hold": false,
-   "key_points": [
-    "CVICU only. A provider orders the Cardiac ICU Adult Electrolyte Protocol; stop it on transfer out of CVICU or if ordered on another unit. The non-cardiac ICU has its own repletion policy.",
-    "Check exclusions daily: under 40 kg, SCr 2 or higher, any dialysis (PD, IHD, SLED, CRRT), anuria, dofetilide order, DKA, crush injury, rhabdo, hypothermia, myasthenia gravis. If any apply, stop the protocol and call the provider. On TPN, leave repletion to the provider.",
-    "Goals: total Ca above 8.5 (or ionized above 1.12), K 4, Mg 2, Phos 3.5. If no labs are ordered, order BMP, Mg, Phos and ionized Ca now (protocol order source).",
-    "Potassium, peripheral (10 mEq/100 mL each hour): K 3.7 to 4 x4 doses; 3.4 to 3.6 x6; 3 to 3.3 x8; under 3 x10 and call MD.",
-    "Potassium, central (20 mEq/50 mL each hour): K 3.7 to 4 x2 doses; 3.4 to 3.6 x3; 3 to 3.3 x4; under 3 x5 and call MD.",
-    "Magnesium (2 g): Mg 1.8 to 1.9 2 g over 1 hour x1; 1.5 to 1.7 2 g every hour x2; under 1.5 2 g every hour x4 and call MD. Recheck 2 hours after the last dose if under 1.8, else next AM.",
-    "Phosphorus (sodium phosphate; pharmacy may switch to potassium phosphate): 2.5 to 3.5 15 mmol over 2 hours; 1.5 to 2.4 30 mmol over 4 hours; under 1.5 45 mmol over 6 hours and call MD. Recheck 2 hours after if under 2.5.",
-    "Calcium (corrected under 8.5 or ionized under 1.12): peripheral calcium gluconate 1 g every hour x2; central calcium chloride 1 g over 1 hour x1. Recheck 2 hours after. Corrected Ca = Ca + 0.8 x (4 minus albumin).",
-    "Repleting more than one: time all follow-up labs after the last dose. Chart in the eMAR right after giving.",
-    "Mentions Meditech order sets; Expanse is used now."
    ]
   },
   {
