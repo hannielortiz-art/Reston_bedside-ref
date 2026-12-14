@@ -305,7 +305,7 @@ rep("""It has not been reviewed or approved by any hospital, health system, or c
     """It has not been reviewed or approved by any hospital, health system, or credentialing body, including Reston
 Hospital Center. The Reston policy summaries in this edition are personal study notes, not official copies.""")
 rep("""<p><strong>Where this guide and your unit disagree, your unit is right.</strong> Where this guide and a
-physician order disagree, ask &mdash; and escalate if the answer does not resolve your concern.</p></div>""",
+physician order disagree, ask, and escalate if the answer does not resolve your concern.</p></div>""",
     """<p><strong>Where this guide and a current Reston policy disagree, the policy is right.</strong> Where a policy seems out of
 step with current practice, ask the charge nurse or educator. Where this guide
 and a provider order disagree, ask, and escalate if the answer does not resolve your concern.</p></div>""")
@@ -349,6 +349,22 @@ for _o, _n in [('learn in orientation is escalation.', 'learn in 13 weeks is esc
                ('The six things that matter most in your first weeks', 'The six things that matter most in your first 13 weeks')]:
     s = s.replace(_o, _n)
 s = re.sub(r'<tr><td>Throughout</td><td><strong>Changed</strong></td><td>Orientation length is no longer given as 13 weeks[^<]*</td></tr>', '', s)
+# 22b. Public ED2/ED3 (12/14) General-only orientation wording: Reston keeps 13 weeks.
+s = s.replace(',"Part I no longer assumes a 13-week orientation: the week-by-week plan is now an example you can fit to your own program."', '')
+s, _k = re.subn(r'<tr><td>1, 3, 6</td><td><strong>Changed</strong></td><td>Orientation length is no longer fixed at 13 weeks:.*?</td></tr>\n?', '', s, flags=re.S)
+for _o, _n in [('How Orientation Will Actually Unfold', 'How the 13 Weeks Will Actually Unfold'),
+               ('Top 10 Tips for Orientation', 'Top 10 Tips for Your First 13 Weeks'),
+               ('Your Orientation Study Plan', 'Your 13-Week Study Plan'),
+               ('your orientation study plan (6)', 'your 13-week study plan (6)'),
+               ('If you are still feeling behind at the end of orientation, you are on schedule.', 'If you are still feeling behind at week thirteen, you are on schedule.'),
+               ("you're still feeling behind at the end of orientation, you are on schedule, not failing.", "you're still feeling behind at week 13, you are on schedule, not failing."),
+               ('if you still feel behind at the end of orientation, you are on schedule.', 'if you still feel behind at week thirteen, you are on schedule.'),
+               ('What orientation will actually look like', 'What the thirteen weeks will actually look like'),
+               ('Build those deliberately during orientation, because', 'Build those deliberately in the first thirteen weeks, because'),
+               ('you will develop in\norientation is not titration', 'you will develop in\nthirteen weeks is not titration'),
+               ('</strong> Orientation does\nnot produce a comfortable nurse.', '</strong> Thirteen weeks of orientation does\nnot produce a comfortable nurse.'),
+               (' The table uses a 13-week program as the example; stretch or compress the weeks to fit yours.', '')]:
+    s = s.replace(_o, _n)
 # 19. Reston unit uses SLED: 22.50 keeps "heparin in dialysis (SLED) circuits" (General says "HD, SLED or CRRT" since 12/13 build 2018).
 s = s.replace("heparin in dialysis circuits (HD, SLED or CRRT)", "heparin in dialysis (SLED) circuits")
 s = s.replace('<tr><td>22</td><td><strong>Changed</strong></td><td><a class="xr" href="#x22-50">22.50</a>: stopping heparin names dialysis circuits of any kind (HD, SLED or CRRT).</td></tr>\n', '')
