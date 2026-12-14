@@ -284,7 +284,7 @@ habit of taking care of the person doing the work, have to be practiced on purpo
 is here to help you understand them.</p>"""
 body_swap('c0', FWD)
 rep("""<p>This is a learning guide and bedside reference for registered nurses starting in an adult intensive care
-unit: the precepted orientation (usually 12&ndash;16 weeks in a nurse residency), the first year of
+unit: the precepted orientation (usually 12 to 16 weeks in a nurse residency), the first year of
 independent practice on days and nights, and the second and third years, including preparation for the CCRN
 exam.</p>""", """<p>This is a personal edition of Bedside Ref, a learning guide and bedside reference for registered nurses in an
 adult intensive care unit. It is set up for learning on the ICU at Reston Hospital Center: the precepted
@@ -321,7 +321,7 @@ rep("""<p>The guide is in <strong>eight parts</strong>. Each part opens""",
 rep("""<td>The exam and the Synergy Model, test-plan topics not covered elsewhere, an item-by-item coverage map,
 and thinking across systems.</td></tr>""", """<td>Hidden from the Contents in this edition, which is for learning on the unit rather than exam prep. Search and
 cross-references still reach it.</td></tr>""")
-rep("""<tr><td><strong>Back matter</strong></td>""", """<tr><td><strong>Reston policies</strong></td><td>&mdash;</td>
+rep("""<tr><td><strong>Back matter</strong></td>""", """<tr><td><strong>Reston policies</strong></td><td>Own page</td>
 <td>All 103 Reston Hospital Center policies with dates, key points and full scanned text, on their own
 <a href="#/policies" data-go="policies">page</a> and in a box at each matching Institutional Variation Alert.</td></tr>
 <tr><td><strong>Back matter</strong></td>""")
