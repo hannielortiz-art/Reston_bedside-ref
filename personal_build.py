@@ -86,7 +86,8 @@ rep("  let unitT = 0;", JS + "  let unitT = 0;")
 # 6. data and styles
 CSS = ('<style id="rpolcss">.rpctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}'
        '.rpctl input[type=search]{flex:1 1 220px;min-width:0;font:inherit;padding:8px 10px;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit}'
-       '.rpctl select{font:inherit;padding:8px;border-radius:8px}.rpctl label{display:flex;gap:4px;align-items:center}'
+       '.rpctl select{-webkit-appearance:none;appearance:none;font:inherit;color:inherit;min-width:12em;padding:8px 32px 8px 10px;border:1px solid currentColor;border-radius:8px;background-color:transparent;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 17px) 55%,calc(100% - 12px) 55%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}.rpctl select option{color:#000;background:#fff}'
+       '.rpctl label{display:flex;gap:4px;align-items:center}'
        'details.rpol{border:1px solid currentColor;border-radius:10px;margin:8px 0;padding:0 12px}details.rpol summary{cursor:pointer;padding:10px 0}'
        '.rpchip{display:inline-block;font-size:.72em;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 7px;margin:2px 2px 0 0}'
        'h3.rpcat{margin-top:1.4em}</style>')
