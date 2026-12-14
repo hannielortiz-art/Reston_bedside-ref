@@ -341,6 +341,14 @@ rep('<button class="sbtn" id="selCopy">Copy</button><button class="sbtn" id="sel
 s, n = re.subn(r'<details class="qa"><summary>How do I report an error or ask a question\?</summary>.*?</details>\n?', '', s, count=1, flags=re.S); assert n == 1
 # 17. Reston unit fact (Hanniel's unit): 16.7 keeps "your unit doesn't do open hearts or transplants"; the General app made it neutral 12/11.
 s = s.replace("failure evaluation. If PA catheters are rare where you work, treat this section as", "failure evaluation. Since your unit doesn't do open hearts or transplants, treat this section as")
+# 22. Reston residency is 13 weeks: undo the General-only orientation wording from public ED1 (12/14).
+for _o, _n in [('learn in orientation is escalation.', 'learn in 13 weeks is escalation.'),
+               ('Your weeks with a preceptor will follow', 'Your 13 weeks with a preceptor will follow'),
+               ('you will develop in orientation is', 'you will develop in 13 weeks is'),
+               ('only one of them is achievable by the end of orientation.', 'only one of them is achievable in 13 weeks.'),
+               ('The six things that matter most in your first weeks', 'The six things that matter most in your first 13 weeks')]:
+    s = s.replace(_o, _n)
+s = re.sub(r'<tr><td>Throughout</td><td><strong>Changed</strong></td><td>Orientation length is no longer given as 13 weeks[^<]*</td></tr>', '', s)
 # 19. Reston unit uses SLED: 22.50 keeps "heparin in dialysis (SLED) circuits" (General says "HD, SLED or CRRT" since 12/13 build 2018).
 s = s.replace("heparin in dialysis circuits (HD, SLED or CRRT)", "heparin in dialysis (SLED) circuits")
 s = s.replace('<tr><td>22</td><td><strong>Changed</strong></td><td><a class="xr" href="#x22-50">22.50</a>: stopping heparin names dialysis circuits of any kind (HD, SLED or CRRT).</td></tr>\n', '')
