@@ -8,7 +8,7 @@
   {
    "id": "14611820",
    "title": "ABCDEF Bundle: Policy",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "11/2023",
    "next_review": "11/2026",
    "review_status": "past",
@@ -33,7 +33,7 @@
   {
    "id": "19307685",
    "title": "Adult Oxygen Therapy Guideline of Care",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "11/2025",
    "next_review": "11/2027",
    "review_status": "current",
@@ -56,7 +56,7 @@
   {
    "id": "12650229",
    "title": "Care of the Patient with a Closed Tracheal Suction System",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "05/2023",
    "next_review": "04/2025",
    "review_status": "past",
@@ -74,7 +74,7 @@
   {
    "id": "18396929",
    "title": "Chest Tubes Insertion and Management",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -92,7 +92,7 @@
   {
    "id": "1311385",
    "title": "Continuous Mechanical Ventilation Patient Maintenance - Protocol",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "05/2014",
    "next_review": "04/2017",
    "review_status": "past",
@@ -109,7 +109,7 @@
   {
    "id": "3378079",
    "title": "Endotracheal Tube Care",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "03/2017",
    "next_review": "03/2020",
    "review_status": "past",
@@ -130,7 +130,7 @@
   {
    "id": "19307893",
    "title": "Mechanical Ventilation Guideline of Care (Respiratory)",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "11/2025",
    "next_review": "11/2027",
    "review_status": "current",
@@ -157,7 +157,7 @@
   {
    "id": "4223542",
    "title": "Nerve Stimulator, Peripheral (PNS)",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "11/2017",
    "next_review": "11/2019",
    "review_status": "past",
@@ -178,7 +178,7 @@
   {
    "id": "12648816",
    "title": "Nursing Care of the Adult Patient on Mechanical Ventilation",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "11/2022",
    "next_review": "11/2025",
    "review_status": "past",
@@ -203,7 +203,7 @@
   {
    "id": "1355234",
    "title": "Paralytics or Neuromuscular Blocking Agents (NMBAs) Continuous IV Infusion - Protocol",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "11/2014",
    "next_review": "10/2017",
    "review_status": "past",
@@ -226,7 +226,7 @@
   {
    "id": "18346375",
    "title": "Post Intubation Tube Placement Confirmation",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "06/2025",
    "next_review": "06/2028",
    "review_status": "current",
@@ -241,7 +241,7 @@
   {
    "id": "18348782",
    "title": "Tracheostomy - Management of Patient With - Protocol",
-   "category": "Airway, Breathing & Chest Tubes",
+   "category": "Airway, Ventilation & Chest Tubes",
    "last_approved": "06/2025",
    "next_review": "06/2028",
    "review_status": "current",
@@ -260,7 +260,7 @@
   {
    "id": "16118780",
    "title": "Adult Blood / Blood Component Administration - Protocol",
-   "category": "Blood, Clotting & Transfusion",
+   "category": "Blood, Transfusion & Anticoagulation",
    "last_approved": "07/2024",
    "next_review": "07/2027",
    "review_status": "current",
@@ -291,7 +291,7 @@
   {
    "id": "21397742",
    "title": "Argatroban IV Infusion Protocol (Pharmacy)",
-   "category": "Blood, Clotting & Transfusion",
+   "category": "Blood, Transfusion & Anticoagulation",
    "last_approved": "09/2026",
    "next_review": "09/2028",
    "review_status": "current",
@@ -314,7 +314,7 @@
   {
    "id": "1684147",
    "title": "Autotransfusion - CBC II ConstaVac System - Protocol",
-   "category": "Blood, Clotting & Transfusion",
+   "category": "Blood, Transfusion & Anticoagulation",
    "last_approved": "07/2015",
    "next_review": "07/2018",
    "review_status": "past",
@@ -332,7 +332,7 @@
   {
    "id": "4797181",
    "title": "Autotransfusion of Blood from Chest Drainage System - Guidelines",
-   "category": "Blood, Clotting & Transfusion",
+   "category": "Blood, Transfusion & Anticoagulation",
    "last_approved": "04/2018",
    "next_review": "04/2021",
    "review_status": "past",
@@ -354,7 +354,7 @@
   {
    "id": "19296045",
    "title": "Blood & Blood Products, Administration Of",
-   "category": "Blood, Clotting & Transfusion",
+   "category": "Blood, Transfusion & Anticoagulation",
    "last_approved": "01/2026",
    "next_review": "01/2029",
    "review_status": "current",
@@ -382,7 +382,7 @@
   {
    "id": "1772062",
    "title": "Blood Fluid Warmer System - Procedure",
-   "category": "Blood, Clotting & Transfusion",
+   "category": "Blood, Transfusion & Anticoagulation",
    "last_approved": "09/2015",
    "next_review": "08/2018",
    "review_status": "past",
@@ -403,7 +403,7 @@
   {
    "id": "21558863",
    "title": "Heparin Infusion (2026 Nursing Driven Update)",
-   "category": "Blood, Clotting & Transfusion",
+   "category": "Blood, Transfusion & Anticoagulation",
    "last_approved": "10/2026",
    "next_review": "10/2029",
    "review_status": "current",
@@ -432,7 +432,7 @@
   {
    "id": "17993992",
    "title": "Management of Trauma Patients on Anticoagulants Guideline",
-   "category": "Blood, Clotting & Transfusion",
+   "category": "Blood, Transfusion & Anticoagulation",
    "last_approved": "04/2025",
    "next_review": "04/2027",
    "review_status": "current",
@@ -455,7 +455,7 @@
   {
    "id": "20161645",
    "title": "Massive Transfusion Protocol (MTP)",
-   "category": "Blood, Clotting & Transfusion",
+   "category": "Blood, Transfusion & Anticoagulation",
    "last_approved": "04/2026",
    "next_review": "04/2028",
    "review_status": "current",
@@ -541,24 +541,6 @@
     "Recheck SYNC before every shock; many devices drop out of sync after each shock.",
     "Announce all clear. After: rhythm, 12-lead as ordered, sedation recovery monitoring, check chest skin.",
     "Document shocks, joules and rhythm strips (policy says file strips in the paper chart; follow current Expanse practice)."
-   ]
-  },
-  {
-   "id": "15335635",
-   "title": "Crash Cart Check, EC EP0072",
-   "category": "Cardiac & Hemodynamics",
-   "last_approved": "08/2024",
-   "next_review": "08/2026",
-   "review_status": "past",
-   "outdated_emr_steps": false,
-   "open_item": null,
-   "on_hold": false,
-   "key_points": [
-    "Charge nurse or clinical coordinator confirms the cart check daily: LifePak plugged in, therapy cable in the test plug, 'SELF TEST SUCCEEDED' printout, supplies present, green readiness check. Log it.",
-    "Red X or failed self test: do the manual weekly test; if still failing, take it out of service and call Biomed.",
-    "Weekly defib test: 30 J test shock should print '30J TEST OK', plus a pacer and recorder check.",
-    "Carts and airway boxes stay locked except for emergencies or educator review. Pharmacy restocks meds 24/7; Supply Chain restocks the cart and airway box.",
-    "After a code: discard disposables, send the med tray to pharmacy (used or not), call Supply Chain for a new cart. After hours the nursing supervisor brings the sealed exchange cart; move the unit's defibrillator and checklist to it."
    ]
   },
   {
@@ -920,25 +902,6 @@
     "Attach to the Salem main lumen, or the stylet end of a small bore tube. Insert to about 30 to 35 cm nasal or 20 to 25 cm oral, squeeze the bellows once.",
     "Stays purple: keep going. Turns yellow: pull the tube back, clear the detector with the bellows until purple, then retry.",
     "Still needs an x-ray before use. Re-tape every 24 hours."
-   ]
-  },
-  {
-   "id": "18388796",
-   "title": "External Urinary Collection System (PureWick)",
-   "category": "GI, Nutrition & Drains",
-   "last_approved": "11/2025",
-   "next_review": "11/2028",
-   "review_status": "current",
-   "outdated_emr_steps": false,
-   "open_item": null,
-   "on_hold": false,
-   "key_points": [
-    "No order needed, except an order is required when it is used for strict I&O on a bedrest patient.",
-    "For incontinence not caused by obstruction or retention, immobility, skin risk, comfort care. Not for frequent stool incontinence, broken perineal skin, combative patients or profuse diarrhea.",
-    "Never take a urine specimen from it; straight cath instead.",
-    "No barrier creams or powders under the wick. Suction 40 mmHg continuous, up to 60 mmHg max.",
-    "Reposition and check placement and skin every 2 hours. Change the wick every 8 hours or if soiled with stool or blood.",
-    "Change the canister when over 75% full; liner and tubing every 24 hours. Document output every 8 hours if I&O ordered."
    ]
   },
   {
@@ -1368,7 +1331,7 @@
   {
    "id": "13785044",
    "title": "Accessing and Deaccessing the Dialysis Central Venous Catheter, Permacath/Quinton",
-   "category": "Kidney & Dialysis (SLED)",
+   "category": "Kidney, Dialysis (SLED) & Urinary",
    "last_approved": "06/2023",
    "next_review": "06/2026",
    "review_status": "past",
@@ -1388,7 +1351,7 @@
   {
    "id": "10469723",
    "title": "Adverse Reactions & Sentinel Events (Dialysis)",
-   "category": "Kidney & Dialysis (SLED)",
+   "category": "Kidney, Dialysis (SLED) & Urinary",
    "last_approved": "09/2021",
    "next_review": "09/2024",
    "review_status": "past",
@@ -1406,7 +1369,7 @@
   {
    "id": "1472492",
    "title": "Dialysis Catheter (Both Temporary and Permanent) - Protocol",
-   "category": "Kidney & Dialysis (SLED)",
+   "category": "Kidney, Dialysis (SLED) & Urinary",
    "last_approved": "11/2014",
    "next_review": "10/2017",
    "review_status": "past",
@@ -1429,7 +1392,7 @@
   {
    "id": "10469754",
    "title": "Dialysis Parameters for Physician Notification",
-   "category": "Kidney & Dialysis (SLED)",
+   "category": "Kidney, Dialysis (SLED) & Urinary",
    "last_approved": "09/2021",
    "next_review": "09/2024",
    "review_status": "past",
@@ -1446,7 +1409,7 @@
   {
    "id": "9562642",
    "title": "Dialysis Scope of Service of Acute Dialysis Unit",
-   "category": "Kidney & Dialysis (SLED)",
+   "category": "Kidney, Dialysis (SLED) & Urinary",
    "last_approved": "04/2021",
    "next_review": "04/2024",
    "review_status": "past",
@@ -1460,9 +1423,28 @@
    ]
   },
   {
+   "id": "18388796",
+   "title": "External Urinary Collection System (PureWick)",
+   "category": "Kidney, Dialysis (SLED) & Urinary",
+   "last_approved": "11/2025",
+   "next_review": "11/2028",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "No order needed, except an order is required when it is used for strict I&O on a bedrest patient.",
+    "For incontinence not caused by obstruction or retention, immobility, skin risk, comfort care. Not for frequent stool incontinence, broken perineal skin, combative patients or profuse diarrhea.",
+    "Never take a urine specimen from it; straight cath instead.",
+    "No barrier creams or powders under the wick. Suction 40 mmHg continuous, up to 60 mmHg max.",
+    "Reposition and check placement and skin every 2 hours. Change the wick every 8 hours or if soiled with stool or blood.",
+    "Change the canister when over 75% full; liner and tubing every 24 hours. Document output every 8 hours if I&O ordered."
+   ]
+  },
+  {
    "id": "9560712",
    "title": "General Infection Prevention for the Hemodialysis Patient",
-   "category": "Kidney & Dialysis (SLED)",
+   "category": "Kidney, Dialysis (SLED) & Urinary",
    "last_approved": "04/2021",
    "next_review": "03/2024",
    "review_status": "past",
@@ -1481,7 +1463,7 @@
   {
    "id": "10469776",
    "title": "Slow Low Efficiency Dialysis (SLED) in Adult Critical Care Units",
-   "category": "Kidney & Dialysis (SLED)",
+   "category": "Kidney, Dialysis (SLED) & Urinary",
    "last_approved": "09/2021",
    "next_review": "09/2024",
    "review_status": "past",
@@ -2110,24 +2092,6 @@
    ]
   },
   {
-   "id": "17899497",
-   "title": "Neuro-Trauma: Contingency Plan Neurosurgery Services",
-   "category": "Neuro & Stroke",
-   "last_approved": "04/2025",
-   "next_review": "04/2027",
-   "review_status": "current",
-   "outdated_emr_steps": false,
-   "open_item": null,
-   "on_hold": false,
-   "key_points": [
-    "Reston is a Level II trauma center. Neurosurgeon on call 24/7.",
-    "Response times: emergent 30 minutes or less, urgent 1 hour or less, routine by next morning.",
-    "Trauma surgeon does primary and secondary survey and starts neuro management.",
-    "If the neurosurgeon is tied up: trauma manages and reports, call backup neurosurgeon, neurosurgery APP may evaluate (document the communication). Unstable patients needing surgery may be transferred after stabilization via One-Step transfer center.",
-    "Neurosurgical diversion to EMS only in extreme cases; every use is reviewed in trauma peer review."
-   ]
-  },
-  {
    "id": "18397161",
    "title": "Seizure Precautions",
    "category": "Neuro & Stroke",
@@ -2191,7 +2155,7 @@
   {
    "id": "21413936",
    "title": "Assessment/Reassessment Policy",
-   "category": "Safety, Assessment & Comfort",
+   "category": "Safety, Codes & Assessment",
    "last_approved": "09/2026",
    "next_review": "09/2029",
    "review_status": "current",
@@ -2210,26 +2174,27 @@
    ]
   },
   {
-   "id": "4899421",
-   "title": "Bed, Specialty - Needs Assessment & Acquisition - Protocol",
-   "category": "Safety, Assessment & Comfort",
-   "last_approved": "05/2018",
-   "next_review": "05/2021",
+   "id": "15335635",
+   "title": "Crash Cart Check, EC EP0072",
+   "category": "Safety, Codes & Assessment",
+   "last_approved": "08/2024",
+   "next_review": "08/2026",
    "review_status": "past",
    "outdated_emr_steps": false,
    "open_item": null,
    "on_hold": false,
    "key_points": [
-    "Reasons for a specialty bed: skin protection or wounds, lung problems, weight over 500 lb, high fall risk.",
-    "Get a wound or skin nurse consult and a physician order. Contact UHS to order the bed.",
-    "Bed list is old (Advanta, VersaCare, Total Care Sport in CCU, high-low; rentals: Posey, bariatric up to 1,000 lb, Dolphin). Check what the unit has now.",
-    "A specialty bed doesn't replace turning and skin care. Reassess the need daily; tell UHS when a rental stops since rentals are charged daily."
+    "Charge nurse or clinical coordinator confirms the cart check daily: LifePak plugged in, therapy cable in the test plug, 'SELF TEST SUCCEEDED' printout, supplies present, green readiness check. Log it.",
+    "Red X or failed self test: do the manual weekly test; if still failing, take it out of service and call Biomed.",
+    "Weekly defib test: 30 J test shock should print '30J TEST OK', plus a pacer and recorder check.",
+    "Carts and airway boxes stay locked except for emergencies or educator review. Pharmacy restocks meds 24/7; Supply Chain restocks the cart and airway box.",
+    "After a code: discard disposables, send the med tray to pharmacy (used or not), call Supply Chain for a new cart. After hours the nursing supervisor brings the sealed exchange cart; move the unit's defibrillator and checklist to it."
    ]
   },
   {
    "id": "19188382",
    "title": "Critical Tests & Values, NPSG 2C",
-   "category": "Safety, Assessment & Comfort",
+   "category": "Safety, Codes & Assessment",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -2252,67 +2217,9 @@
    ]
   },
   {
-   "id": "4799647",
-   "title": "Dry Sterile Dressing Change",
-   "category": "Safety, Assessment & Comfort",
-   "last_approved": "04/2018",
-   "next_review": "04/2021",
-   "review_status": "past",
-   "outdated_emr_steps": false,
-   "open_item": null,
-   "on_hold": false,
-   "key_points": [
-    "Check the order, premedicate for pain if needed, two identifiers.",
-    "Remove the old dressing while stabilizing the skin. If it sticks, soak with saline until it lifts.",
-    "Assess for infection, edge approximation, granulation, tunneling and undermining. Measure with a sterile swab.",
-    "Clean from the center outward with the ordered solution; rinse with saline if an antiseptic was used.",
-    "Change to a new pair of sterile gloves, protect the wound edges with skin barrier, apply the dressing and don't slide it once placed.",
-    "Label the dressing with date, time and initials. Never let a granulating wound dry out; ask for a wound nurse consult if it does."
-   ]
-  },
-  {
-   "id": "18397171",
-   "title": "K-Pad - Heat Therapy",
-   "category": "Safety, Assessment & Comfort",
-   "last_approved": "07/2025",
-   "next_review": "07/2028",
-   "review_status": "current",
-   "outdated_emr_steps": false,
-   "open_item": null,
-   "on_hold": false,
-   "key_points": [
-    "Needs a physician order. Temperature is preset by Central Sterile.",
-    "Fill with distilled water to the line. Keep the unit slightly above the patient and the hose level with the bed.",
-    "Wrap the pad in a towel or pillowcase. For moist heat, wet the white side.",
-    "Leave on 20 to 30 minutes or as ordered, then check the skin. Patient reports pain or discomfort right away.",
-    "Chart time, reason, skin before and after, and the response."
-   ]
-  },
-  {
-   "id": "19649923",
-   "title": "Pain Management Policy",
-   "category": "Safety, Assessment & Comfort",
-   "last_approved": "06/2026",
-   "next_review": "06/2029",
-   "review_status": "current",
-   "outdated_emr_steps": false,
-   "open_item": null,
-   "on_hold": false,
-   "key_points": [
-    "Patient self-report is the most reliable measure. Assess on admission and set a realistic pain goal with the patient.",
-    "Scales: 0 to 10 numeric (1 to 3 mild, 4 to 6 moderate, 7 to 10 severe), Wong-Baker FACES, CPOT for non-communicative ICU patients. Document the scale in the chart.",
-    "PRN pain order with no pain score range: clarify with the prescriber, or use the policy's chart of usual PRN indications.",
-    "Moderate or severe pain meds may be given before ambulating after surgery, painful procedures (like wound care), sheath pulls, and transport, even if the current score is lower.",
-    "Patient may choose a weaker drug, lower dose, or less invasive route if both are ordered; document that it was their preference. Never give a stronger drug because the patient prefers it.",
-    "No two opioids at the same time unless one is a scheduled long-acting opioid. Duplicate opioid orders without clear criteria go to pharmacy to sort out.",
-    "Reassess after each intervention at peak: oral about 1 hour, IV/IM/SQ about 30 minutes, PCA every 4 hours, epidural or intrathecal every hour for 24 hours then every 4 hours.",
-    "End-of-life care: assessment may be less frequent to support comfort."
-   ]
-  },
-  {
    "id": "21112959",
    "title": "Patient Restraint Seclusion Policy",
-   "category": "Safety, Assessment & Comfort",
+   "category": "Safety, Codes & Assessment",
    "last_approved": "08/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -2334,9 +2241,104 @@
    ]
   },
   {
+   "id": "21931480",
+   "title": "Rapid Response Team Policy",
+   "category": "Safety, Codes & Assessment",
+   "last_approved": "11/2026",
+   "next_review": "11/2029",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Activate: dial *99999 and say Rapid Response Team plus the room number, or use the mobile device broadcast (Quick, Rapid Response Team, location).",
+    "Criteria: staff worried; acute change in HR; SBP change about 20% from baseline or symptomatic under 90; RR under 8 or over 28 or threatened airway; SpO2 under 90% on O2 (or below the patient's written range); change in LOC; MEWS over 5 or up 2 points after RN check.",
+    "Anyone (including family) may call if they think the patient is getting worse and concerns are not being addressed. OK for DNR and comfort care patients. Also for decline in procedural areas or during transport.",
+    "Team: hospitalist (neonatologist if 3 months or younger), ALS-certified critical care RN (ICU or ED), RT, assigned nurse, unit leader or coordinator, nursing supervisor, pharmacist as needed.",
+    "As the ICU responder: bring the rapid response kit, lead assessment including sepsis screen, give interventions, consider Code Neuro.",
+    "Assigned nurse keeps responsibility for the patient, has chart, MAR and labs ready, and starts the RRT documentation tool. Scan the tool to Code Blue RRT Records; the original goes in the paper chart.",
+    "Code Blue can be called independently of the RRT."
+   ]
+  },
+  {
+   "id": "4899421",
+   "title": "Bed, Specialty - Needs Assessment & Acquisition - Protocol",
+   "category": "Skin, Wound & Comfort",
+   "last_approved": "05/2018",
+   "next_review": "05/2021",
+   "review_status": "past",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Reasons for a specialty bed: skin protection or wounds, lung problems, weight over 500 lb, high fall risk.",
+    "Get a wound or skin nurse consult and a physician order. Contact UHS to order the bed.",
+    "Bed list is old (Advanta, VersaCare, Total Care Sport in CCU, high-low; rentals: Posey, bariatric up to 1,000 lb, Dolphin). Check what the unit has now.",
+    "A specialty bed doesn't replace turning and skin care. Reassess the need daily; tell UHS when a rental stops since rentals are charged daily."
+   ]
+  },
+  {
+   "id": "4799647",
+   "title": "Dry Sterile Dressing Change",
+   "category": "Skin, Wound & Comfort",
+   "last_approved": "04/2018",
+   "next_review": "04/2021",
+   "review_status": "past",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Check the order, premedicate for pain if needed, two identifiers.",
+    "Remove the old dressing while stabilizing the skin. If it sticks, soak with saline until it lifts.",
+    "Assess for infection, edge approximation, granulation, tunneling and undermining. Measure with a sterile swab.",
+    "Clean from the center outward with the ordered solution; rinse with saline if an antiseptic was used.",
+    "Change to a new pair of sterile gloves, protect the wound edges with skin barrier, apply the dressing and don't slide it once placed.",
+    "Label the dressing with date, time and initials. Never let a granulating wound dry out; ask for a wound nurse consult if it does."
+   ]
+  },
+  {
+   "id": "18397171",
+   "title": "K-Pad - Heat Therapy",
+   "category": "Skin, Wound & Comfort",
+   "last_approved": "07/2025",
+   "next_review": "07/2028",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Needs a physician order. Temperature is preset by Central Sterile.",
+    "Fill with distilled water to the line. Keep the unit slightly above the patient and the hose level with the bed.",
+    "Wrap the pad in a towel or pillowcase. For moist heat, wet the white side.",
+    "Leave on 20 to 30 minutes or as ordered, then check the skin. Patient reports pain or discomfort right away.",
+    "Chart time, reason, skin before and after, and the response."
+   ]
+  },
+  {
+   "id": "19649923",
+   "title": "Pain Management Policy",
+   "category": "Skin, Wound & Comfort",
+   "last_approved": "06/2026",
+   "next_review": "06/2029",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Patient self-report is the most reliable measure. Assess on admission and set a realistic pain goal with the patient.",
+    "Scales: 0 to 10 numeric (1 to 3 mild, 4 to 6 moderate, 7 to 10 severe), Wong-Baker FACES, CPOT for non-communicative ICU patients. Document the scale in the chart.",
+    "PRN pain order with no pain score range: clarify with the prescriber, or use the policy's chart of usual PRN indications.",
+    "Moderate or severe pain meds may be given before ambulating after surgery, painful procedures (like wound care), sheath pulls, and transport, even if the current score is lower.",
+    "Patient may choose a weaker drug, lower dose, or less invasive route if both are ordered; document that it was their preference. Never give a stronger drug because the patient prefers it.",
+    "No two opioids at the same time unless one is a scheduled long-acting opioid. Duplicate opioid orders without clear criteria go to pharmacy to sort out.",
+    "Reassess after each intervention at peak: oral about 1 hour, IV/IM/SQ about 30 minutes, PCA every 4 hours, epidural or intrathecal every hour for 24 hours then every 4 hours.",
+    "End-of-life care: assessment may be less frequent to support comfort."
+   ]
+  },
+  {
    "id": "20926888",
    "title": "Pressure Injury Prevention",
-   "category": "Safety, Assessment & Comfort",
+   "category": "Skin, Wound & Comfort",
    "last_approved": "07/2026",
    "next_review": "07/2028",
    "review_status": "current",
@@ -2352,26 +2354,6 @@
     "Devices: right size, pad the skin, don't place over existing injury, rotate pulse ox and masks when possible, prophylactic dressing under devices, switch rigid C-collar to soft once cleared.",
     "Consider a specialty surface for at-risk patients. Involve nutrition as needed.",
     "New or worsening wounds: document in the skin section, tell the provider and document that notification. Include type, location, length and width, wound bed, drainage, tissue type."
-   ]
-  },
-  {
-   "id": "21931480",
-   "title": "Rapid Response Team Policy",
-   "category": "Safety, Assessment & Comfort",
-   "last_approved": "11/2026",
-   "next_review": "11/2029",
-   "review_status": "current",
-   "outdated_emr_steps": false,
-   "open_item": null,
-   "on_hold": false,
-   "key_points": [
-    "Activate: dial *99999 and say Rapid Response Team plus the room number, or use the mobile device broadcast (Quick, Rapid Response Team, location).",
-    "Criteria: staff worried; acute change in HR; SBP change about 20% from baseline or symptomatic under 90; RR under 8 or over 28 or threatened airway; SpO2 under 90% on O2 (or below the patient's written range); change in LOC; MEWS over 5 or up 2 points after RN check.",
-    "Anyone (including family) may call if they think the patient is getting worse and concerns are not being addressed. OK for DNR and comfort care patients. Also for decline in procedural areas or during transport.",
-    "Team: hospitalist (neonatologist if 3 months or younger), ALS-certified critical care RN (ICU or ED), RT, assigned nurse, unit leader or coordinator, nursing supervisor, pharmacist as needed.",
-    "As the ICU responder: bring the rapid response kit, lead assessment including sepsis screen, give interventions, consider Code Neuro.",
-    "Assigned nurse keeps responsibility for the patient, has chart, MAR and labs ready, and starts the RRT documentation tool. Scan the tool to Code Blue RRT Records; the original goes in the paper chart.",
-    "Code Blue can be called independently of the RRT."
    ]
   },
   {
@@ -2527,6 +2509,24 @@
    "key_points": [
     "1:1 or 2:1 (patients to nurse) for trauma patients who are hemodynamically unstable and need continuous assessment, mechanically ventilated, in active resuscitation, on titrated meds or multiple IV infusions, or on continuous dialysis (SLED).",
     "3:1 is acceptable for ICU trauma patients with orders to downgrade to a lower level of care."
+   ]
+  },
+  {
+   "id": "17899497",
+   "title": "Neuro-Trauma: Contingency Plan Neurosurgery Services",
+   "category": "Trauma & Ortho",
+   "last_approved": "04/2025",
+   "next_review": "04/2027",
+   "review_status": "current",
+   "outdated_emr_steps": false,
+   "open_item": null,
+   "on_hold": false,
+   "key_points": [
+    "Reston is a Level II trauma center. Neurosurgeon on call 24/7.",
+    "Response times: emergent 30 minutes or less, urgent 1 hour or less, routine by next morning.",
+    "Trauma surgeon does primary and secondary survey and starts neuro management.",
+    "If the neurosurgeon is tied up: trauma manages and reports, call backup neurosurgeon, neurosurgery APP may evaluate (document the communication). Unstable patients needing surgery may be transferred after stabilization via One-Step transfer center.",
+    "Neurosurgical diversion to EMS only in extreme cases; every use is reviewed in trauma peer review."
    ]
   },
   {
