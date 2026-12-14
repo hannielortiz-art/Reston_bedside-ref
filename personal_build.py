@@ -330,6 +330,10 @@ s = s.replace("failure evaluation. If PA catheters are rare where you work, trea
 # 19. Reston unit uses SLED: 22.50 keeps "heparin in dialysis (SLED) circuits" (General says "HD, SLED or CRRT" since 12/13 build 2018).
 s = s.replace("heparin in dialysis circuits (HD, SLED or CRRT)", "heparin in dialysis (SLED) circuits")
 s = s.replace('<tr><td>22</td><td><strong>Changed</strong></td><td><a class="xr" href="#x22-50">22.50</a>: stopping heparin names dialysis circuits of any kind (HD, SLED or CRRT).</td></tr>\n', '')
+# 20. Policy counts come from the data (they read "103" before the 12/13 batch).
+NPOL = str(len(D['policies']))
+for a in ('All 103: summaries and full text', 'All 103, searchable', '103 of them in one searchable place', 'All 103 policies are also on', 'All 103 Reston Hospital Center policies'):
+    s = s.replace(a, a.replace('103', NPOL))
 open(out, 'w', encoding='utf-8').write(s)
 man = os.path.join(os.path.dirname(os.path.abspath(out)), 'manifest.webmanifest')
 if os.path.exists(man):
