@@ -1,5 +1,5 @@
 {
- "_note": "Book section id -> Reston policy ids. personal_build.py step 11 puts a 'Reston policy' box after the section's first Institutional Variation Alert, or at the end of the section when it has none. Curated by hand 12/05. 12/13 scans added 21 more.",
+ "_note": "Book section id -> Reston policy ids. personal_build.py step 11 puts a 'Reston policy' box after the section's first Institutional Variation Alert, or at the end of the section when it has none. Curated by hand 12/05. 12/13 scans added 21 more. 12/15 scans added 8 more.",
  "s7-h1": [
   "17476741"
  ],
@@ -102,7 +102,9 @@
  ],
  "x22-26": [
   "15335635",
-  "2737708"
+  "2737708",
+  "20644936",
+  "20645687"
  ],
  "x22-35": [
   "19219631"
@@ -240,7 +242,8 @@
   "10469754"
  ],
  "x27-10": [
-  "1465319"
+  "1465319",
+  "1762135"
  ],
  "x27-11": [
   "6387564"
@@ -314,7 +317,8 @@
   "5040928"
  ],
  "x31-6": [
-  "18388796"
+  "18388796",
+  "20076231"
  ],
  "x31-7": [
   "18396929",
@@ -362,7 +366,8 @@
  ],
  "x44-7": [
   "18389269",
-  "18397164"
+  "18397164",
+  "18255974"
  ],
  "x46-3": [
   "18395023"
@@ -424,5 +429,24 @@
  ],
  "x24-10": [
   "12697661"
+ ],
+ "xEM-2": [
+  "20644936",
+  "20645687"
+ ],
+ "x26-23": [
+  "18255974"
+ ],
+ "x25-8": [
+  "19170078"
+ ],
+ "x49-3": [
+  "19464844"
+ ],
+ "x49-4": [
+  "21148712"
+ ],
+ "xEM-46": [
+  "21148712"
  ]
 }

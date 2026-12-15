@@ -68,10 +68,10 @@ JS = r"""
     $('#bartitle').textContent = 'Reston policies'; document.title = 'Reston policies | Bedside Ref';
     const D = rpolData(), cats = [...new Set(D.policies.map((p) => p.category))].sort();
     const h = '<h2><span class="h2ttl">Reston policies</span></h2>' +
-      '<p class="rvnote">Personal copy. Summaries of Reston Hospital Center policies, read from scanned PolicyStat printouts on ' + esc(D.as_of || '') + '. Check numbers against the current policy. ' +
-      'Steps that name Meditech, the e-MAR or BCMA are outdated because the unit charts in Expanse.</p>' +
+      '<p class="rvnote">Personal copy. Summaries of Reston Hospital Center policies, read from scanned PolicyStat printouts (last updated ' + esc(D.as_of_text || D.as_of || '') + '). Check numbers against the current policy. ' +
+      'Steps that name Meditech, the electronic medication administration record (e-MAR), or bar-code medication administration (BCMA) are outdated because the unit documents in Expanse.</p>' +
       '<p class="exwarn"><b>On the unit, the current policy and the provider order win.</b> The charge nurse or educator settles anything unclear. Do not share this copy.</p>' +
-      '<div class="rpctl ui"><input id="rpq" type="search" autocomplete="off" placeholder="Search, e.g. vanco, SLED, K" aria-label="Search policies">' +
+      '<div class="rpctl ui"><input id="rpq" type="search" autocomplete="off" placeholder="Search, eg, vanco, SLED, K" aria-label="Search policies">' +
       '<select id="rpc" aria-label="Category"><option value="">All categories</option>' + cats.map((c) => '<option>' + esc(c) + '</option>').join('') + '</select>' +
       '<label><input id="rpo" type="checkbox"> Open items only</label></div>' +
       '<p class="exfine" id="rpcount" role="status" aria-live="polite"></p><div id="rplist"></div>';
@@ -229,7 +229,7 @@ if FT:
     const qv = (($('#rpq') || {}).value || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
     const mk = (x) => { x = esc(x); qv.forEach((w) => { const re = new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'); x = x.replace(re, '<mark class="hit">$1</mark>'); }); return x; };
     const BUL = /^[*•°®+»«·◦▪o\-–]$/;
-    let h = '<p class="rpftn">Machine-read from the paper scans and laid out to follow the printed page: headings, numbered steps, indents and two-column tables. Expect some misread words, especially where the COPY watermark crosses the text. Approval signatures are left out. Check anything important against the current policy.</p>';
+    let h = '<p class="rpftn">Machine-read from the paper scans and laid out to follow the printed page: headings, numbered steps, indents, and two-column tables. Expect some misread words, especially where the COPY watermark crosses the text. Approval signatures are left out. Check anything important against the current policy.</p>';
     if (typeof v === 'string') h += v.split(/\n\s*\n/).map((para) => '<p>' + para.split('\n').map(mk).join('<br>') + '</p>').join('');
     else v.forEach((x) => {
       const ind = 'margin-left:' + (1.6 * (x.i || 0)) + 'em';
@@ -261,7 +261,7 @@ def body_swap(tid, new_body):
     a = s.index('<template id="' + tid + '">'); h = s.index('</h2>', a) + 5; e = s.index('</template>', h)
     s = s[:h] + new_body + s[e:]
 FWD = """
-<p>This is your own edition of Bedside Ref, set up for one purpose: learning critical care well on the ICU at
+<p>This is your own edition of Bedside Ref, set up for one purpose: learning critical care well on the intensive care unit (ICU) at
 Reston Hospital Center, through orientation, the move to nights, and the years after.</p>
 
 <p>The book underneath is the same learning guide and bedside reference, built from national guidelines and
@@ -280,27 +280,27 @@ recognizing deterioration, and Sections <a class="xr" href="#s3">3</a> to <a cla
 get through the first year. Knowledge builds on its own if you stay curious. The habit of escalating early, and the
 habit of taking care of the person doing the work, have to be practiced on purpose.</p>
 
-<p>The patient in front of you, the current Reston policy and the provider&rsquo;s order always come first. This book
+<p>The patient in front of you, the current Reston policy, and the provider&rsquo;s order always come first. This book
 is here to help you understand them.</p>"""
 body_swap('c0', FWD)
 rep("""<p>This is a learning guide and bedside reference for registered nurses starting in an adult intensive care
 unit: the precepted orientation (usually 12 to 16 weeks in a nurse residency), the first year of
 independent practice on days and nights, and the second and third years, including preparation for the Critical Care Registered Nurse (CCRN)
 examination.</p>""", """<p>This is a personal edition of Bedside Ref, a learning guide and bedside reference for registered nurses in an
-adult intensive care unit. It is set up for learning on the ICU at Reston Hospital Center: the precepted
+adult intensive care unit. It is set up for learning on the intensive care unit (ICU) at Reston Hospital Center: the precepted
 orientation, the move to nights, and the first years of independent practice. Because it is for learning on the
-unit rather than examination prep, the CCRN preparation part is hidden from the Contents (search still finds it).</p>""")
+unit rather than examination prep, the Critical Care Registered Nurse (CCRN) preparation part is hidden from the Contents (search still finds it).</p>""")
 rep("""oxygenation, transplantation) are covered for recognition, stabilization, and transfer, and to the depth the
 CCRN examination expects.</p>""", """oxygenation, transplantation) are covered for recognition, stabilization, and transfer.</p>
 
 <p><strong>Reston policies are built in.</strong> After each Institutional Variation Alert that has a matching
 policy, a <strong>Reston policy</strong> box shows the policy&rsquo;s approval and review dates, its key points, and
 its full text read from the paper scans. All 103 policies are also on the <a href="#/policies" data-go="policies">Reston
-policies</a> page, searchable by title, key point or full text. Flags mark policies that still describe Meditech steps and policies with an open question. The summaries are personal study
+policies</a> page, searchable by title, key point, or full text. Flags mark policies that still describe Meditech steps and policies with an open question. The summaries are personal study
 notes, and the scanned text can contain reading errors, so check numbers against the current policy.</p>
 
-<p><strong>Unit facts the general book does not know.</strong> The unit charts in Expanse, not Meditech. Its renal
-replacement therapy is SLED, so read the CRRT material as background. Curos caps are not used.</p>""")
+<p><strong>Unit facts the general book does not know.</strong> The unit documents in Expanse, not Meditech. Its renal
+replacement therapy is sustained low-efficiency dialysis (SLED), so read the continuous renal replacement therapy (CRRT) material as background. Curos caps are not used.</p>""")
 rep("""It has not been reviewed or approved by any hospital, health system, or credentialing body.""",
     """It has not been reviewed or approved by any hospital, health system, or credentialing body, including Reston
 Hospital Center. The Reston policy summaries in this edition are personal study notes, not official copies.""")
@@ -322,7 +322,7 @@ rep("""<td>The examination and the Synergy Model, test-plan topics not covered e
 and thinking across systems.</td></tr>""", """<td>Hidden from the Contents in this edition, which is for learning on the unit rather than examination prep. Search and
 cross-references still reach it.</td></tr>""")
 rep("""<tr><td><strong>Back matter</strong></td>""", """<tr><td><strong>Reston policies</strong></td><td>Own page</td>
-<td>All 103 Reston Hospital Center policies with dates, key points and full scanned text, on their own
+<td>All 103 Reston Hospital Center policies with dates, key points, and full scanned text, on their own
 <a href="#/policies" data-go="policies">page</a> and in a box at each matching Institutional Variation Alert.</td></tr>
 <tr><td><strong>Back matter</strong></td>""")
 # menu and About page: no Questions and answers, Recommend this app or Contact the author
@@ -336,6 +336,11 @@ print('front matter and menu done')
 # 14. Unit uses SLED (Hanniel's unit facts): red-flag cards name SLED where the public text says kidney replacement therapy.
 rep('<td>Diuretic or kidney replacement therapy question</td>', '<td>Diuretic or SLED question</td>')
 rep('<td>Kidney replacement therapy question</td>', '<td>SLED question (the unit&rsquo;s kidney replacement therapy)</td>')
+for _cell, _old, _new in [('<td>Diuretic or SLED question</td>', 'Abbreviations: MAP, mean arterial pressure.</p>', 'Abbreviations: MAP, mean arterial pressure; SLED, sustained low-efficiency dialysis.</p>'),
+                          ('<td>SLED question (the unit&rsquo;s kidney replacement therapy)</td>', 'Abbreviations: BP, blood pressure.</p>', 'Abbreviations: BP, blood pressure; SLED, sustained low-efficiency dialysis.</p>')]:
+    _i = s.index(_cell); _t = s.index('</table>', _i); _n = s.index('<p class="tabnote">', _t)
+    assert _n - _t < 20 and s.startswith(_old, _n + len('<p class="tabnote">')), _cell
+    s = s[:_n] + '<p class="tabnote">' + _new + s[_n + len('<p class="tabnote">') + len(_old):]
 # 15. Personal app (Hanniel 12/06): no "Report" button on selected text (it emailed the author).
 rep('<button class="sbtn" id="selCopy">Copy</button><button class="sbtn" id="selReport">Report</button>', '<button class="sbtn" id="selCopy">Copy</button>')
 s, n = re.subn(r'<details class="qa"><summary>How do I report an error or ask a question\?</summary>.*?</details>\n?', '', s, count=1, flags=re.S); assert n == 1
@@ -395,6 +400,15 @@ NPOL = str(len(D['policies']))
 for a in ('All 103: summaries and full text', 'All 103, searchable', '103 of them in one searchable place', 'All 103 policies are also on', 'All 103 Reston Hospital Center policies'):
     s = s.replace(a, a.replace('103', NPOL))
 open(out, 'w', encoding='utf-8').write(s)
+# 23. Reston-only data changes (new policies) must reach installed copies too: the cache version carries the
+#     Reston data date, so a rebuild with new policies on the same public build still updates phones.
+swp = os.path.join(os.path.dirname(os.path.abspath(out)), 'sw.js')
+if os.path.exists(swp):
+    import re as _re
+    w = open(swp, encoding='utf-8').read()
+    w2, n = _re.subn(r"const VERSION = '([0-9.\-]+?)(?:-r[0-9\-]+)?';", lambda m: "const VERSION = '%s-r%s';" % (m.group(1), D.get('as_of', '')), w, count=1)
+    assert n == 1
+    open(swp, 'w', encoding='utf-8').write(w2)
 man = os.path.join(os.path.dirname(os.path.abspath(out)), 'manifest.webmanifest')
 if os.path.exists(man):
     M = json.load(open(man, encoding='utf-8'))
