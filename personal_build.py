@@ -137,7 +137,7 @@ rep("list.innerHTML = html + (open ? '</div></div>' : '');",
 rep('<b>Orientation to CCRN<small>An ICU Nurse&rsquo;s Bedside Reference</small></b>', '<b>Reston Bedside Ref<small>An ICU Nurse&rsquo;s Bedside Reference</small></b>')
 rep("<small>Orientation to CCRN: An ICU Nurse&rsquo;s Bedside Reference</small>", "<small>An ICU nurse&rsquo;s bedside reference for learning on the unit</small>")
 rep(' &bull; CCRN Prep</p>', '</p>')
-rep(', and CCRN prep puts the exam sections first;', ';')
+rep(', and CCRN prep puts the examination sections first;', ';')
 rep('opens them for Experienced and CCRN prep. Quick', 'opens them for Experienced. Quick')
 rep('content="Orientation to CCRN: An ICU Nurse\'s Bedside Reference as an offline reader', 'content="An ICU nurse\'s bedside reference as an offline reader')
 # 16. Status bar test (Hanniel 12/07): iOS draws a frosted haze over the black-translucent status bar
@@ -285,13 +285,13 @@ is here to help you understand them.</p>"""
 body_swap('c0', FWD)
 rep("""<p>This is a learning guide and bedside reference for registered nurses starting in an adult intensive care
 unit: the precepted orientation (usually 12 to 16 weeks in a nurse residency), the first year of
-independent practice on days and nights, and the second and third years, including preparation for the CCRN
-exam.</p>""", """<p>This is a personal edition of Bedside Ref, a learning guide and bedside reference for registered nurses in an
+independent practice on days and nights, and the second and third years, including preparation for the Critical Care Registered Nurse (CCRN)
+examination.</p>""", """<p>This is a personal edition of Bedside Ref, a learning guide and bedside reference for registered nurses in an
 adult intensive care unit. It is set up for learning on the ICU at Reston Hospital Center: the precepted
 orientation, the move to nights, and the first years of independent practice. Because it is for learning on the
-unit rather than exam prep, the CCRN preparation part is hidden from the Contents (search still finds it).</p>""")
+unit rather than examination prep, the CCRN preparation part is hidden from the Contents (search still finds it).</p>""")
 rep("""oxygenation, transplantation) are covered for recognition, stabilization, and transfer, and to the depth the
-CCRN exam expects.</p>""", """oxygenation, transplantation) are covered for recognition, stabilization, and transfer.</p>
+CCRN examination expects.</p>""", """oxygenation, transplantation) are covered for recognition, stabilization, and transfer.</p>
 
 <p><strong>Reston policies are built in.</strong> After each Institutional Variation Alert that has a matching
 policy, a <strong>Reston policy</strong> box shows the policy&rsquo;s approval and review dates, its key points, and
@@ -316,10 +316,10 @@ your next shift.</p>
 explains the why; the box tells you how the unit actually does it. When something on a shift sends you to a policy,
 search the <a href="#/policies" data-go="policies">Reston policies</a> page and then read the chapter it belongs
 to.</p>""")
-rep("""<p>The guide is in <strong>eight parts</strong>. Each part opens""",
-    """<p>The guide is in <strong>eight parts</strong>, seven of them shown in this edition. Each part opens""")
-rep("""<td>The exam and the Synergy Model, test-plan topics not covered elsewhere, an item-by-item coverage map,
-and thinking across systems.</td></tr>""", """<td>Hidden from the Contents in this edition, which is for learning on the unit rather than exam prep. Search and
+rep("""<p>The guide is in <strong>8 parts</strong>. Each part opens""",
+    """<p>The guide is in <strong>8 parts</strong>, 7 of them shown in this edition. Each part opens""")
+rep("""<td>The examination and the Synergy Model, test-plan topics not covered elsewhere, an item-by-item coverage map,
+and thinking across systems.</td></tr>""", """<td>Hidden from the Contents in this edition, which is for learning on the unit rather than examination prep. Search and
 cross-references still reach it.</td></tr>""")
 rep("""<tr><td><strong>Back matter</strong></td>""", """<tr><td><strong>Reston policies</strong></td><td>Own page</td>
 <td>All 103 Reston Hospital Center policies with dates, key points and full scanned text, on their own
@@ -329,8 +329,8 @@ rep("""<tr><td><strong>Back matter</strong></td>""", """<tr><td><strong>Reston p
 s, n = re.subn(r'\s*<button class="dplain" data-go="faq"><span>Questions and answers</span></button>', '', s); assert n == 1
 s, n = re.subn(r'\s*<button class="dplain" data-act="recommend"><span>Recommend this app</span></button>', '', s); assert n == 1
 s, n = re.subn(r'\s*<button class="dplain" data-act="feedback"><span>Contact the author</span></button>', '', s); assert n == 1
-s, n = re.subn(r'<h3>Recommend this app</h3>.*?(?=<h3>)', '', s, count=1, flags=re.S); assert n == 1
-s, n = re.subn(r'<h3>Contact the author</h3>.*?(?=<h3>)', '', s, count=1, flags=re.S); assert n == 1
+s, n = re.subn(r'<h3>Recommend This App</h3>.*?(?=<h3>)', '', s, count=1, flags=re.S); assert n == 1
+s, n = re.subn(r'<h3>Contact the Author</h3>.*?(?=<h3>)', '', s, count=1, flags=re.S); assert n == 1
 s, n = re.subn(r' &middot; <a href="#" data-act="feedback"[^>]*>Contact the author</a>', '', s); assert n >= 1
 print('front matter and menu done')
 # 14. Unit uses SLED (Hanniel's unit facts): red-flag cards name SLED where the public text says kidney replacement therapy.
@@ -350,6 +350,11 @@ for _o, _n in [('learn in orientation is escalation.', 'learn in 13 weeks is esc
     s = s.replace(_o, _n)
 s = re.sub(r'<tr><td>Throughout</td><td><strong>Changed</strong></td><td>Orientation length is no longer given as 13 weeks[^<]*</td></tr>', '', s)
 # 22b. Public ED2/ED3 (12/14) General-only orientation wording: Reston keeps 13 weeks.
+# 22c. Public ED5 (12/14, AMA pass): title-cased heading, Section 44 focus row, its REV row.
+s = s.replace('The 6 Things That Matter Most in Your First Weeks', 'The 6 Things That Matter Most in Your First 13 Weeks')
+s = s.replace('<tr><td>Orientation</td><td>Safe routines, assessment, drips,', '<tr><td>Orientation (weeks 1 to 13)</td><td>Safe routines, assessment, drips,')
+s = s.replace('<tr><td>44</td><td><strong>Changed</strong></td><td>The focus table row reads \u201cOrientation\u201d without a fixed number of weeks.</td></tr>\n', '')
+s = s.replace('heparin in dialysis circuits (hemodialysis [HD], SLED, or CRRT)', 'heparin in dialysis (SLED) circuits')
 s = s.replace(',"Part I no longer assumes a 13-week orientation: the week-by-week plan is now an example you can fit to your own program."', '')
 s, _k = re.subn(r'<tr><td>1, 3, 6</td><td><strong>Changed</strong></td><td>Orientation length is no longer fixed at 13 weeks:.*?</td></tr>\n?', '', s, flags=re.S)
 for _o, _n in [('How Orientation Will Actually Unfold', 'How the 13 Weeks Will Actually Unfold'),
