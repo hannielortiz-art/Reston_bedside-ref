@@ -401,6 +401,16 @@ if SC:
             assert w.count(a) == 1
             w = w.replace(a, a + g); open(swp, 'w', encoding='utf-8').write(w)
     print('scans linked', len(SC))
+# 24. Reston is hosted only on GitHub Pages (its own github.io site), so the privacy text keeps the one-host wording
+#     (General names Cloudflare for app.vantageinfusions.com since build 2026-12-15.1227). Contact, Report and
+#     Recommend are removed in Reston (step 13/15), so its What's new line keeps only what applies here.
+for _o, _n in [('the services that host the app (GitHub Pages, and Cloudflare for app.vantageinfusions.com) log visitors’ IP addresses for security, under their own privacy policies.',
+                'the service that hosts the app (GitHub Pages) logs visitors’ IP addresses for security, under its own privacy policy.'),
+               ('the services that host the app (GitHub Pages, and Cloudflare for app.vantageinfusions.com) log visitors’ IP addresses for security, under the GitHub and Cloudflare privacy policies.',
+                'the service that hosts the app (GitHub Pages) logs visitors’ IP addresses for security, under the GitHub privacy statement.'),
+               ('Contact the author and Report now open an email to admin@vantageinfusions.com, the publisher’s address. The privacy policy is now online at vantageinfusions.com, and Recommend this app and printed pages give the new web address, app.vantageinfusions.com.',
+                'The privacy policy is now online at vantageinfusions.com, and printed pages give the public Bedside Ref web address, app.vantageinfusions.com.')]:
+    s = s.replace(_o, _n)
 # 20. Policy counts come from the data (they read "103" before the 12/13 batch).
 NPOL = str(len(D['policies']))
 for a in ('All 103: summaries and full text', 'All 103, searchable', '103 of them in one searchable place', 'All 103 policies are also on', 'All 103 Reston Hospital Center policies'):
