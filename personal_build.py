@@ -41,6 +41,8 @@ JS = r"""
   // ---------- Reston policies (personal build only; added by personal_build.py) ----------
   let RPOL = null;
   function rpolData() { if (!RPOL) { const el = document.getElementById('rpol'); RPOL = el ? JSON.parse(el.textContent) : { policies: [] }; } return RPOL; }
+  const RPMON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const rpDate = (t) => { const m = /^(\d{1,2})\/(\d{4})$/.exec(String(t || '').trim()); return m && +m[1] >= 1 && +m[1] <= 12 ? RPMON[+m[1] - 1] + ' ' + m[2] : String(t || ''); };
   function rpolList() {
     const D = rpolData(), P = D.policies;
     const qv = ($('#rpq') || {}).value || '', terms = qv.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -56,7 +58,7 @@ JS = r"""
       const ch = [];
       if (p.outdated_emr_steps) ch.push('Expanse note'); if (p.on_hold) ch.push('On hold'); else if (p.open_item) ch.push('Open item');
       h += '<details class="rpol"' + (terms.length && n <= 5 ? ' open' : '') + '><summary><b>' + mk(p.title) + '</b> ' + ch.map((c) => '<span class="rpchip">' + c + '</span>').join(' ') + '</summary>' +
-        '<p class="rvnote">Reston policy ' + esc(p.id) + ', approved ' + esc(p.last_approved) + ', next review ' + esc(p.next_review) + '</p>' +
+        '<p class="rvnote">Reston policy ' + esc(p.id) + ', approved ' + esc(rpDate(p.last_approved)) + ', next review ' + esc(rpDate(p.next_review)) + '</p>' +
         (p.open_item ? '<p class="exwarn"><b>' + (p.on_hold ? 'On hold' : 'Open item') + ':</b> ' + esc(p.open_item) + '</p>' : '') +
         '<ul>' + p.key_points.map((k) => '<li>' + mk(k) + '</li>').join('') + '</ul></details>';
     });
@@ -178,6 +180,10 @@ if os.path.isdir(SCDIR):
             SC[f[:-4]] = '%d page%s, %.1f MB' % (n, '' if n == 1 else 's', len(b) / 1e6)
 def sclink(i):
     return ('<p class="rpscan"><a href="scans/' + i + '.pdf" target="_blank" rel="noopener">View the scan</a> <span>(' + SC[i] + ')</span></p>') if i in SC else ''
+_MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+def _date(t):
+    m = re.match(r'^(\d{1,2})/(\d{4})$', (t or '').strip())
+    return _MON[int(m.group(1)) - 1] + ' ' + m.group(2) if m and 1 <= int(m.group(1)) <= 12 else (t or '?')
 def rpbox(ids):
     h = '<div class="rpiv"><p class="rpivh">Reston policy</p>'
     for i in ids:
@@ -186,7 +192,7 @@ def rpbox(ids):
         if x.get('outdated_emr_steps'): chips.append('Meditech steps, now Expanse')
         if x.get('on_hold'): chips.append('on hold')
         if x.get('open_item'): chips.append('open question')
-        meta = 'Approved ' + _e(x.get('last_approved') or '?') + ' &middot; review ' + _e(x.get('next_review') or '?')
+        meta = 'Approved ' + _e(_date(x.get('last_approved'))) + ' &middot; review ' + _e(_date(x.get('next_review')))
         h += ('<details class="rpivp"><summary><b>' + _e(x['title']) + '</b><span class="rpivm">' + meta +
               ''.join('<span class="rpchip">' + c + '</span>' for c in chips) + '</span></summary><ul>' +
               ''.join('<li>' + _e(k) + '</li>' for k in x['key_points']) + '</ul>' +
@@ -345,7 +351,7 @@ for _cell, _old, _new in [('<td>Diuretic or SLED question</td>', 'Abbreviations:
 rep('<button class="sbtn" id="selCopy">Copy</button><button class="sbtn" id="selReport">Report</button>', '<button class="sbtn" id="selCopy">Copy</button>')
 s, n = re.subn(r'<details class="qa"><summary>How do I report an error or ask a question\?</summary>.*?</details>\n?', '', s, count=1, flags=re.S); assert n == 1
 # 17. Reston unit fact (Hanniel's unit): 16.7 keeps "your unit doesn't do open hearts or transplants"; the General app made it neutral 12/11.
-s = s.replace("failure evaluation. If PA catheters are rare where you work, treat this section as", "failure evaluation. Since your unit doesn't do open hearts or transplants, treat this section as")
+s = s.replace("failure evaluation. If PA catheters are rare where you work, treat this section as", "failure evaluation. Because your unit does not take patients after open-heart surgery or transplant, treat this section as")
 # 22. Reston residency is 13 weeks: undo the General-only orientation wording from public ED1 (12/14).
 for _o, _n in [('learn in orientation is escalation.', 'learn in 13 weeks is escalation.'),
                ('Your weeks with a preceptor will follow', 'Your 13 weeks with a preceptor will follow'),
@@ -366,12 +372,12 @@ for _o, _n in [('How Orientation Will Actually Unfold', 'How the 13 Weeks Will A
                ('Top 10 Tips for Orientation', 'Top 10 Tips for Your First 13 Weeks'),
                ('Your Orientation Study Plan', 'Your 13-Week Study Plan'),
                ('your orientation study plan (6)', 'your 13-week study plan (6)'),
-               ('If you are still feeling behind at the end of orientation, you are on schedule.', 'If you are still feeling behind at week thirteen, you are on schedule.'),
+               ('If you are still feeling behind at the end of orientation, you are on schedule.', 'If you are still feeling behind at week 13, you are on schedule.'),
                ("you're still feeling behind at the end of orientation, you are on schedule, not failing.", "you're still feeling behind at week 13, you are on schedule, not failing."),
-               ('if you still feel behind at the end of orientation, you are on schedule.', 'if you still feel behind at week thirteen, you are on schedule.'),
-               ('What orientation will actually look like', 'What the thirteen weeks will actually look like'),
-               ('Build those deliberately during orientation, because', 'Build those deliberately in the first thirteen weeks, because'),
-               ('you will develop in\norientation is not titration', 'you will develop in\nthirteen weeks is not titration'),
+               ('if you still feel behind at the end of orientation, you are on schedule.', 'if you still feel behind at week 13, you are on schedule.'),
+               ('What orientation will actually look like', 'What the 13 weeks will actually look like'),
+               ('Build those deliberately during orientation, because', 'Build those deliberately in the first 13 weeks, because'),
+               ('you will develop in\norientation is not titration', 'you will develop in\n13 weeks is not titration'),
                ('</strong> Orientation does\nnot produce a comfortable nurse.', '</strong> Thirteen weeks of orientation does\nnot produce a comfortable nurse.'),
                (' The table uses a 13-week program as the example; stretch or compress the weeks to fit yours.', '')]:
     s = s.replace(_o, _n)

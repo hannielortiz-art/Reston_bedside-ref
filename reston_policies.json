@@ -8,7 +8,7 @@
   {
    "id": "14611820",
    "title": "ABCDEF Bundle: Policy",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "11/2023",
    "next_review": "11/2026",
    "review_status": "past",
@@ -33,7 +33,7 @@
   {
    "id": "19307685",
    "title": "Adult Oxygen Therapy Guideline of Care",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "11/2025",
    "next_review": "11/2027",
    "review_status": "current",
@@ -56,7 +56,7 @@
   {
    "id": "12650229",
    "title": "Care of the Patient with a Closed Tracheal Suction System",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "05/2023",
    "next_review": "04/2025",
    "review_status": "past",
@@ -74,7 +74,7 @@
   {
    "id": "18396929",
    "title": "Chest Tubes Insertion and Management",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -92,7 +92,7 @@
   {
    "id": "1311385",
    "title": "Continuous Mechanical Ventilation Patient Maintenance - Protocol",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "05/2014",
    "next_review": "04/2017",
    "review_status": "past",
@@ -100,7 +100,7 @@
    "open_item": null,
    "on_hold": false,
    "key_points": [
-    "Old respiratory therapist (RT) setup procedure; replaced by the 11/2025 Mechanical Ventilation Guideline of Care and the nursing vent policy (batch 1).",
+    "Old respiratory therapist (RT) setup procedure; replaced by the November 2025 Mechanical Ventilation Guideline of Care and the nursing vent policy (batch 1).",
     "Order must include mode, tidal volume (or inspiratory pressure for PCV), rate, Fio2, positive end-expiratory pressure (PEEP), and I:E or inspiratory time.",
     "Alarm: check the patient first, then find the cause.",
     "Pressure support works only in synchronized intermittent mandatory ventilation (SIMV) or continuous positive airway pressure (CPAP) modes per this policy."
@@ -109,7 +109,7 @@
   {
    "id": "19170078",
    "title": "Emergent Airway Management",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "10/2025",
    "next_review": "10/2027",
    "review_status": "current",
@@ -129,7 +129,7 @@
   {
    "id": "3378079",
    "title": "Endotracheal Tube Care",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "03/2017",
    "next_review": "03/2020",
    "review_status": "past",
@@ -150,7 +150,7 @@
   {
    "id": "19307893",
    "title": "Mechanical Ventilation Guideline of Care (Respiratory)",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "11/2025",
    "next_review": "11/2027",
    "review_status": "current",
@@ -177,7 +177,7 @@
   {
    "id": "4223542",
    "title": "Nerve Stimulator, Peripheral (PNS)",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "11/2017",
    "next_review": "11/2019",
    "review_status": "past",
@@ -198,7 +198,7 @@
   {
    "id": "12648816",
    "title": "Nursing Care of the Adult Patient on Mechanical Ventilation",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "11/2022",
    "next_review": "11/2025",
    "review_status": "past",
@@ -223,7 +223,7 @@
   {
    "id": "1355234",
    "title": "Paralytics or Neuromuscular Blocking Agents (NMBAs) Continuous IV Infusion - Protocol",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "11/2014",
    "next_review": "10/2017",
    "review_status": "past",
@@ -231,7 +231,7 @@
    "open_item": null,
    "on_hold": false,
    "key_points": [
-    "Very old; check the current order set. For traumatic brain injury (TBI), the 09/2026 TBI guideline sets Richmond Agitation-Sedation Scale (RASS) -5 and train-of-four (TOF) 2 of 4.",
+    "Very old; check the current order set. For traumatic brain injury (TBI), the September 2026 TBI guideline sets Richmond Agitation-Sedation Scale (RASS) -5 and train-of-four (TOF) 2 of 4.",
     "Only on intubated patients on full vent support, continuous monitoring. Bag and separate O2 source at the bedside.",
     "Neuromuscular blocking agents (NMBAs) give no sedation or pain relief. Sedation and analgesia must be running and working before you start.",
     "Vecuronium 100 mg/100 mL (1 mg/mL), start 1 mcg/kg/min, usual 0.8 to 1.2. Double check. Pump with drug library. Don't mix with alkaline drugs.",
@@ -246,7 +246,7 @@
   {
    "id": "18346375",
    "title": "Post Intubation Tube Placement Confirmation",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "06/2025",
    "next_review": "06/2028",
    "review_status": "current",
@@ -261,7 +261,7 @@
   {
    "id": "18348782",
    "title": "Tracheostomy - Management of Patient With - Protocol",
-   "category": "Airway, Ventilation & Chest Tubes",
+   "category": "Airway, Ventilation, and Chest Tubes",
    "last_approved": "06/2025",
    "next_review": "06/2028",
    "review_status": "current",
@@ -280,7 +280,7 @@
   {
    "id": "16118780",
    "title": "Adult Blood / Blood Component Administration - Protocol",
-   "category": "Blood, Transfusion & Anticoagulation",
+   "category": "Blood, Transfusion, and Anticoagulation",
    "last_approved": "07/2024",
    "next_review": "07/2027",
    "review_status": "current",
@@ -288,7 +288,7 @@
    "open_item": null,
    "on_hold": false,
    "key_points": [
-    "Older companion to the 01/2026 'Blood & Blood Products, Administration Of' policy (batch 1). Same core rules; where they differ, the 2026 policy wins. Most of this one is Meditech BCTA screen steps, which are outdated now that documenting is in Expanse.",
+    "Older companion to the January 2026 'Blood & Blood Products, Administration Of' policy (batch 1). Same core rules; where they differ, the 2026 policy wins. Most of this one is Meditech BCTA screen steps, which are outdated now that documenting is in Expanse.",
     "Need an order to transfuse, not just a type and cross. Consent (or refusal) required; the consent form is good for 30 days.",
     "Before: history of reactions, heart, lung, or kidney problems, anticoagulants, transplant, pregnancies. Check laboratory results, skin, edema, and breath sounds; report crackles before starting.",
     "Intravenous (IV) 20 gauge or larger for adults if possible. Pre-transfusion VS; call the provider for temp 101 F or higher.",
@@ -311,7 +311,7 @@
   {
    "id": "21397742",
    "title": "Argatroban IV Infusion Protocol (Pharmacy)",
-   "category": "Blood, Transfusion & Anticoagulation",
+   "category": "Blood, Transfusion, and Anticoagulation",
    "last_approved": "09/2026",
    "next_review": "09/2028",
    "review_status": "current",
@@ -334,7 +334,7 @@
   {
    "id": "1684147",
    "title": "Autotransfusion - CBC II ConstaVac System - Protocol",
-   "category": "Blood, Transfusion & Anticoagulation",
+   "category": "Blood, Transfusion, and Anticoagulation",
    "last_approved": "07/2015",
    "next_review": "07/2018",
    "review_status": "past",
@@ -352,7 +352,7 @@
   {
    "id": "4797181",
    "title": "Autotransfusion of Blood from Chest Drainage System - Guidelines",
-   "category": "Blood, Transfusion & Anticoagulation",
+   "category": "Blood, Transfusion, and Anticoagulation",
    "last_approved": "04/2018",
    "next_review": "04/2021",
    "review_status": "past",
@@ -374,7 +374,7 @@
   {
    "id": "19296045",
    "title": "Blood & Blood Products, Administration Of",
-   "category": "Blood, Transfusion & Anticoagulation",
+   "category": "Blood, Transfusion, and Anticoagulation",
    "last_approved": "01/2026",
    "next_review": "01/2029",
    "review_status": "current",
@@ -402,7 +402,7 @@
   {
    "id": "1772062",
    "title": "Blood Fluid Warmer System - Procedure",
-   "category": "Blood, Transfusion & Anticoagulation",
+   "category": "Blood, Transfusion, and Anticoagulation",
    "last_approved": "09/2015",
    "next_review": "08/2018",
    "review_status": "past",
@@ -423,7 +423,7 @@
   {
    "id": "21558863",
    "title": "Heparin Infusion (2026 Nursing Driven Update)",
-   "category": "Blood, Transfusion & Anticoagulation",
+   "category": "Blood, Transfusion, and Anticoagulation",
    "last_approved": "10/2026",
    "next_review": "10/2029",
    "review_status": "current",
@@ -452,7 +452,7 @@
   {
    "id": "17993992",
    "title": "Management of Trauma Patients on Anticoagulants Guideline",
-   "category": "Blood, Transfusion & Anticoagulation",
+   "category": "Blood, Transfusion, and Anticoagulation",
    "last_approved": "04/2025",
    "next_review": "04/2027",
    "review_status": "current",
@@ -475,7 +475,7 @@
   {
    "id": "20161645",
    "title": "Massive Transfusion Protocol (MTP)",
-   "category": "Blood, Transfusion & Anticoagulation",
+   "category": "Blood, Transfusion, and Anticoagulation",
    "last_approved": "04/2026",
    "next_review": "04/2028",
    "review_status": "current",
@@ -499,7 +499,7 @@
   {
    "id": "21193451",
    "title": "Adult Cardiac ICU Electrolyte Repletion Policy",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "08/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -522,7 +522,7 @@
   {
    "id": "21551740",
    "title": "Cardiac Surgery Insulin Infusion Drip Policy",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "09/2026",
    "next_review": "09/2029",
    "review_status": "current",
@@ -538,14 +538,14 @@
     "Levels 5 and 6 need a provider OK and 3 straight hours at the current level first.",
     "Call the provider if nutrition stops suddenly, K under 3.3, phos under 1, BG over 300 twice in a row, BG over 200 by midnight POD 0, or once BG has been in range 3 straight hours and it is postoperative day 1.",
     "To switch to subcut: glargine 1 to 2 hours before stopping the drip. Change the bag every 24 hours.",
-    "Dosing table, units/h (1 unit/mL, so units/h = mL/h), Levels 0 to 6: under 120 OFF at every level; 120-140: 0.3, 0.5, 1, 2, 3, 5, 6.5; 141-160: 0.5, 1, 2, 3, 4.5, 7, 9; 161-180: 0.8, 1.5, 2.5, 4, 6, 9, 12; 181-210: 1, 2, 3, 5, 7.5, 11, 15; 211-240: 1.3, 2.5, 4, 6.5, 9.5, 14, 19; 241-270: 1.5, 3, 5, 8, 11, 17, 23; 271-300: 1.8, 3.5, 6, 9, 13, 20, 26; 301-330: 2, 4, 7, 10.5, 15, 23, 30; 331-360: 2.3, 4.5, 8, 12, 17, 26, 34; over 360: 2.5, 5, 9, 14, 19, 29, 37. Read from the 12/05 rescan.",
+    "Dosing table, units/h (1 unit/mL, so units/h = mL/h), Levels 0 to 6: under 120 OFF at every level; 120-140: 0.3, 0.5, 1, 2, 3, 5, 6.5; 141-160: 0.5, 1, 2, 3, 4.5, 7, 9; 161-180: 0.8, 1.5, 2.5, 4, 6, 9, 12; 181-210: 1, 2, 3, 5, 7.5, 11, 15; 211-240: 1.3, 2.5, 4, 6.5, 9.5, 14, 19; 241-270: 1.5, 3, 5, 8, 11, 17, 23; 271-300: 1.8, 3.5, 6, 9, 13, 20, 26; 301-330: 2, 4, 7, 10.5, 15, 23, 30; 331-360: 2.3, 4.5, 8, 12, 17, 26, 34; over 360: 2.5, 5, 9, 14, 19, 29, 37. Read from the December 5 rescan.",
     "Insulin can't be added to bags already mixed with other drugs, except total parenteral nutrition (TPN) or peripheral parenteral nutrition (PPN). Policy says document titration in the medication administration record (MAR) as milliliters per hour; use the Expanse equivalent."
    ]
   },
   {
    "id": "19219631",
    "title": "Cardioversion",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "12/2025",
    "next_review": "12/2027",
    "review_status": "current",
@@ -566,7 +566,7 @@
   {
    "id": "17451310",
    "title": "EKG, Obtaining a 12 Lead Electrocardiogram - Procedure",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "01/2025",
    "next_review": "01/2028",
    "review_status": "current",
@@ -583,7 +583,7 @@
   {
    "id": "19458475",
    "title": "Epicardial Wires (Wire Care and Wire Removal)",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "09/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -605,7 +605,7 @@
   {
    "id": "14216697",
    "title": "FemoStop (Femoral Compression Device) Placement and Removal",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "10/2023",
    "next_review": "10/2026",
    "review_status": "past",
@@ -625,7 +625,7 @@
   {
    "id": "3791157",
    "title": "Labetalol IV Infusion",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "07/2017",
    "next_review": "07/2020",
    "review_status": "past",
@@ -648,7 +648,7 @@
   {
    "id": "18397176",
    "title": "Myocardial Pain - Protocol",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -668,7 +668,7 @@
   {
    "id": "1531608",
    "title": "Pacemaker: Transcutaneous, Transvenous, Epicardial, Temporary Permanent, Post-Device Care",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "06/2025",
    "next_review": "06/2028",
    "review_status": "current",
@@ -690,7 +690,7 @@
   {
    "id": "20614320",
    "title": "Pulmonary Artery Catheter: Insertion, Care, Monitoring and Removal",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "08/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -713,7 +713,7 @@
   {
    "id": "19329853",
    "title": "Radial Artery Compression Device (TR Band) Placement and Removal",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "12/2025",
    "next_review": "12/2028",
    "review_status": "current",
@@ -733,7 +733,7 @@
   {
    "id": "12697661",
    "title": "Therapeutic Hypothermia (Post-Cardiac Arrest) Policy (TTM, Code Ice)",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "11/2022",
    "next_review": "11/2023",
    "review_status": "past",
@@ -757,7 +757,7 @@
   {
    "id": "18778941",
    "title": "TNKase (Tenecteplase) Administration for STEMI",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "08/2025",
    "next_review": "08/2028",
    "review_status": "current",
@@ -780,7 +780,7 @@
   {
    "id": "15981201",
    "title": "Transcutaneous Pacing",
-   "category": "Cardiac & Hemodynamics",
+   "category": "Cardiac and Hemodynamics",
    "last_approved": "07/2024",
    "next_review": "07/2026",
    "review_status": "past",
@@ -801,7 +801,7 @@
   {
    "id": "18397164",
    "title": "Body Release Authorization",
-   "category": "End of Life & Donation",
+   "category": "End of Life and Donation",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -818,7 +818,7 @@
   {
    "id": "18255974",
    "title": "Brain Death Evaluation",
-   "category": "End of Life & Donation",
+   "category": "End of Life and Donation",
    "last_approved": "05/2025",
    "next_review": "05/2028",
    "review_status": "current",
@@ -841,7 +841,7 @@
   {
    "id": "18389269",
    "title": "Death and Pronouncement",
-   "category": "End of Life & Donation",
+   "category": "End of Life and Donation",
    "last_approved": "06/2025",
    "next_review": "06/2028",
    "review_status": "current",
@@ -864,7 +864,7 @@
   {
    "id": "14659189",
    "title": "DNR and Limited DNR Resuscitation Policy (RI-1025)",
-   "category": "End of Life & Donation",
+   "category": "End of Life and Donation",
    "last_approved": "11/2023",
    "next_review": "11/2025",
    "review_status": "past",
@@ -887,7 +887,7 @@
   {
    "id": "18138591",
    "title": "Organ and Tissue Donation",
-   "category": "End of Life & Donation",
+   "category": "End of Life and Donation",
    "last_approved": "05/2025",
    "next_review": "05/2028",
    "review_status": "current",
@@ -911,7 +911,7 @@
   {
    "id": "1465319",
    "title": "Blakemore Tube - Esophagogastric Balloon Tamponade - Protocol",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "04/2015",
    "next_review": "04/2018",
    "review_status": "past",
@@ -933,7 +933,7 @@
   {
    "id": "1762135",
    "title": "Blakemore Tube - Esophagogastric Balloon Tamponade Preparation, Insertion and Maintenance - Procedure",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "08/2015",
    "next_review": "08/2018",
    "review_status": "past",
@@ -957,7 +957,7 @@
   {
    "id": "5040928",
    "title": "CO2 Detector for Placement of Gastric Tubes",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "06/2018",
    "next_review": "06/2021",
    "review_status": "past",
@@ -974,7 +974,7 @@
   {
    "id": "18397182",
    "title": "Fecal Management System (FMS) - DigniShield",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "10/2025",
    "next_review": "10/2028",
    "review_status": "current",
@@ -993,7 +993,7 @@
   {
    "id": "19329828",
    "title": "Fecal Management System (FMS), Flexi-Seal Protect with ENFit Connector",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "09/2026",
    "next_review": "09/2029",
    "review_status": "current",
@@ -1002,7 +1002,7 @@
    "on_hold": false,
    "key_points": [
     "Registered nurse (RN) needs an order to insert. Only for bedbound adults with liquid or semi-liquid stool. Remove as soon as stool firms up. Maximum 29 days.",
-    "Do not use with: colon or rectal surgery within 1 year, rectal stricture, rectal mucosa injury or tumor, any other rectal device or suppository, or coagulopathy (platelets under 30 000 or international normalized ratio [INR] 'less than 1.5'. The 12/05 rescan confirms the policy prints 'less than 1.5', which is probably a typo for greater than 1.5. Ask the educator.).",
+    "Do not use with: colon or rectal surgery within 1 year, rectal stricture, rectal mucosa injury or tumor, any other rectal device or suppository, or coagulopathy (platelets under 30 000 or international normalized ratio [INR] 'less than 1.5'. The December 5 rescan confirms the policy prints 'less than 1.5', which is probably a typo for greater than 1.5. Ask the educator.).",
     "Left side-lying. Balloon gets 45 mL water or normal saline (NS) maximum (stop when the green dome shows). Pull gently to seat against the rectal floor. Mark the date and watch the position line.",
     "A little seepage is expected; it does not mean add more water. It may mean a blockage or a poorly seated balloon.",
     "Deflate the cuff for 2 to 3 minutes once a shift and document it. Check and document the fill volume.",
@@ -1015,7 +1015,7 @@
   {
    "id": "17446210",
    "title": "Gastric Tubes and Tube Feeding, and Volume-Based Feeding",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "03/2025",
    "next_review": "03/2027",
    "review_status": "current",
@@ -1023,14 +1023,14 @@
    "open_item": null,
    "on_hold": false,
    "key_points": [
-    "Same content as the 07/2026 gastrointestinal (GI) insertion and feeding policy, except small bore tubes get one x-ray instead of two. Use the 07/2026 policy.",
-    "The volume-based tube feeding protocol arrived 12/13 as its own policy (Volume-Based Tube Feeding, intensive care unit [ICU]/CVICU only). See that entry."
+    "Same content as the July 2026 gastrointestinal (GI) insertion and feeding policy, except small bore tubes get one x-ray instead of two. Use the July 2026 policy.",
+    "The volume-based tube feeding protocol arrived December 13 as its own policy (Volume-Based Tube Feeding, intensive care unit [ICU]/CVICU only). See that entry."
    ]
   },
   {
    "id": "18397119",
    "title": "Gastrointestinal Insertion and Tube Feeding",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "07/2026",
    "next_review": "07/2029",
    "review_status": "current",
@@ -1038,7 +1038,7 @@
    "open_item": null,
    "on_hold": false,
    "key_points": [
-    "Newest of the 3 gastrointestinal (GI) tube policies (07/2026). The 03/2025 'Gastric tubes and tube feeding' and 'Gastrointestinal Tubes - Adult' policies are nearly the same text; use this one when they differ.",
+    "Newest of the 3 gastrointestinal (GI) tube policies (July 2026). The March 2025 'Gastric tubes and tube feeding' and 'Gastrointestinal Tubes - Adult' policies are nearly the same text; use this one when they differ.",
     "Head of bed (HOB) at least 30 degrees, ideally 45, for anyone on tube feeds. Use reverse Trendelenburg if they cannot sit up. If HOB must be down more than 15 minutes, hold the feed.",
     "Intubated patient: oral route preferred for a gastric tube. Do not place or reposition a tube after gastric, nose, throat, or esophageal surgery without an order.",
     "X-ray confirmation before first use of any blindly placed gastric or small bore tube. Never rely on auscultation. Mark the tube at the nare after confirmation.",
@@ -1063,7 +1063,7 @@
   {
    "id": "16438924",
    "title": "Gastrointestinal Tubes - Adult Patient - Protocol",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "03/2025",
    "next_review": "03/2027",
    "review_status": "current",
@@ -1071,7 +1071,7 @@
    "open_item": null,
    "on_hold": false,
    "key_points": [
-    "Mostly the same as the 07/2026 gastrointestinal (GI) policy. Extras worth knowing:",
+    "Mostly the same as the July 2026 gastrointestinal (GI) policy. Extras worth knowing:",
     "Initial placement check: x-ray, or pH of aspirate (fasting pH 1 to 5.5 suggests gastric). After that, use tube markings and external length vs documented length.",
     "Check the external bumper position and anchoring; new tension can mean migration.",
     "Lists a capnography detector and radiology 2-step method for small bore tubes.",
@@ -1081,7 +1081,7 @@
   {
    "id": "3477474",
    "title": "JP (Jackson-Pratt), Removal of Drain",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "04/2017",
    "next_review": "04/2020",
    "review_status": "past",
@@ -1100,7 +1100,7 @@
   {
    "id": "5136243",
    "title": "Ostomy Management",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "07/2018",
    "next_review": "07/2021",
    "review_status": "past",
@@ -1118,7 +1118,7 @@
   {
    "id": "21892517",
    "title": "Parenteral Nutrition (TPN)",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "12/2026",
    "next_review": "11/2029",
    "review_status": "current",
@@ -1138,7 +1138,7 @@
   {
    "id": "16439198",
    "title": "Volume-Based Tube Feeding (ICU/CVICU only)",
-   "category": "GI, Nutrition & Drains",
+   "category": "Gastrointestinal, Nutrition, and Drains",
    "last_approved": "03/2025",
    "next_review": "03/2027",
    "review_status": "current",
@@ -1159,7 +1159,7 @@
   {
    "id": "18397080",
    "title": "Bedside Glucose Testing by Nova StatStrip Glucose Meter",
-   "category": "Glucose & Insulin",
+   "category": "Glucose and Insulin",
    "last_approved": "08/2025",
    "next_review": "08/2028",
    "review_status": "current",
@@ -1181,7 +1181,7 @@
   {
    "id": "12523111",
    "title": "Diabetes, Patient with - Protocol",
-   "category": "Glucose & Insulin",
+   "category": "Glucose and Insulin",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -1204,7 +1204,7 @@
   {
    "id": "12571717",
    "title": "Hypoglycemia Management - Protocol",
-   "category": "Glucose & Insulin",
+   "category": "Glucose and Insulin",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -1223,7 +1223,7 @@
   {
    "id": "2996138",
    "title": "Insulin Pump Therapy - Personal External Insulin Pump - Hospital Use",
-   "category": "Glucose & Insulin",
+   "category": "Glucose and Insulin",
    "last_approved": "11/2016",
    "next_review": "11/2019",
    "review_status": "past",
@@ -1242,7 +1242,7 @@
   {
    "id": "21549211",
    "title": "Active Surveillance Culture (ASC) Protocol - MRSA and MSSA",
-   "category": "Infection & Sepsis",
+   "category": "Infection and Sepsis",
    "last_approved": "09/2026",
    "next_review": "09/2029",
    "review_status": "current",
@@ -1250,7 +1250,7 @@
    "open_item": null,
    "on_hold": false,
    "key_points": [
-    "Replaces the old methicillin-resistant Staphylococcus aureus (MRSA) Active Surveillance policy (21185545, retired 9/2026).",
+    "Replaces the old methicillin-resistant Staphylococcus aureus (MRSA) Active Surveillance policy (21185545, retired September 2026).",
     "Swab both anterior nares, including the septum, with one swab. Complete the MRSA screening questions in the EMR; any yes triggers the swab. The nurse can order it per protocol; the patient isn't charged.",
     "Screen: transfers from another hospital or a group living facility (ED-to-ED and urgent care transfers don't count unless they meet another rule), and history of MRSA. Pre-op methicillin-susceptible Staphylococcus aureus (MSSA)/MRSA screen for heart surgery, joints, and implant ortho, and listed spine surgeries.",
     "Refused swab, MRSA in the past year, or positive swab: Contact Precautions.",
@@ -1265,7 +1265,7 @@
   {
    "id": "18364769",
    "title": "Blood Culture Collection Policy",
-   "category": "Infection & Sepsis",
+   "category": "Infection and Sepsis",
    "last_approved": "07/2025",
    "next_review": "07/2028",
    "review_status": "current",
@@ -1289,7 +1289,7 @@
   {
    "id": "1921144",
    "title": "Culture Collection, Herpes - Procedure",
-   "category": "Infection & Sepsis",
+   "category": "Infection and Sepsis",
    "last_approved": "09/2015",
    "next_review": "08/2018",
    "review_status": "past",
@@ -1307,7 +1307,7 @@
   {
    "id": "1515762",
    "title": "Culture Collection, Wet Prep - Procedure",
-   "category": "Infection & Sepsis",
+   "category": "Infection and Sepsis",
    "last_approved": "04/2015",
    "next_review": "03/2018",
    "review_status": "past",
@@ -1323,7 +1323,7 @@
   {
    "id": "13920174",
    "title": "ED Code Sepsis Tracking Worksheet",
-   "category": "Infection & Sepsis",
+   "category": "Infection and Sepsis",
    "last_approved": "07/2023",
    "next_review": "07/2025",
    "review_status": "past",
@@ -1340,7 +1340,7 @@
   {
    "id": "18389176",
    "title": "Genital Tract Cultures",
-   "category": "Infection & Sepsis",
+   "category": "Infection and Sepsis",
    "last_approved": "07/2026",
    "next_review": "07/2029",
    "review_status": "current",
@@ -1357,7 +1357,7 @@
   {
    "id": "21714639",
    "title": "Patient Room Daily Cleaning",
-   "category": "Infection & Sepsis",
+   "category": "Infection and Sepsis",
    "last_approved": "10/2026",
    "next_review": "10/2028",
    "review_status": "current",
@@ -1374,7 +1374,7 @@
   {
    "id": "4994731",
    "title": "Severe Sepsis / Septic Shock Management",
-   "category": "Infection & Sepsis",
+   "category": "Infection and Sepsis",
    "last_approved": "05/2018",
    "next_review": "05/2020",
    "review_status": "past",
@@ -1398,7 +1398,7 @@
   {
    "id": "13785044",
    "title": "Accessing and Deaccessing the Dialysis Central Venous Catheter, Permacath/Quinton",
-   "category": "Kidney, Dialysis (SLED) & Urinary",
+   "category": "Kidney, Sustained Low-Efficiency Dialysis (SLED), and Urinary",
    "last_approved": "06/2023",
    "next_review": "06/2026",
    "review_status": "past",
@@ -1418,7 +1418,7 @@
   {
    "id": "10469723",
    "title": "Adverse Reactions & Sentinel Events (Dialysis)",
-   "category": "Kidney, Dialysis (SLED) & Urinary",
+   "category": "Kidney, Sustained Low-Efficiency Dialysis (SLED), and Urinary",
    "last_approved": "09/2021",
    "next_review": "09/2024",
    "review_status": "past",
@@ -1436,7 +1436,7 @@
   {
    "id": "1472492",
    "title": "Dialysis Catheter (Both Temporary and Permanent) - Protocol",
-   "category": "Kidney, Dialysis (SLED) & Urinary",
+   "category": "Kidney, Sustained Low-Efficiency Dialysis (SLED), and Urinary",
    "last_approved": "11/2014",
    "next_review": "10/2017",
    "review_status": "past",
@@ -1459,7 +1459,7 @@
   {
    "id": "10469754",
    "title": "Dialysis Parameters for Physician Notification",
-   "category": "Kidney, Dialysis (SLED) & Urinary",
+   "category": "Kidney, Sustained Low-Efficiency Dialysis (SLED), and Urinary",
    "last_approved": "09/2021",
    "next_review": "09/2024",
    "review_status": "past",
@@ -1467,7 +1467,7 @@
    "open_item": null,
    "on_hold": false,
    "key_points": [
-    "Table checked on the 12/05 rescan. Call the charge nurse and provider for: pre-weight below the last post-weight after reweighing; temp over 100.4 or under 95.0; respiratory rate (RR) under 12 or over 28 or a marked change; new shortness of breath or higher O2 need; new arrhythmia or chest pain; pre-BP over 200/105 (call the MD for systolic blood pressure [SBP] under 90); post-BP over 180/105 or under 90/50; change in mental status; new injury, fall, or bleeding; loss of bruit or thrill or access patency, or signs of infection or aneurysm; post-treatment bleeding over 30 minutes; critical laboratory results; can't reach the ordered blood flow or UF goal; circuit clotting with blood that can't be returned.",
+    "Table checked on the December 5 rescan. Call the charge nurse and provider for: pre-weight below the last post-weight after reweighing; temp over 100.4 or under 95.0; respiratory rate (RR) under 12 or over 28 or a marked change; new shortness of breath or higher O2 need; new arrhythmia or chest pain; pre-BP over 200/105 (call the MD for systolic blood pressure [SBP] under 90); post-BP over 180/105 or under 90/50; change in mental status; new injury, fall, or bleeding; loss of bruit or thrill or access patency, or signs of infection or aneurysm; post-treatment bleeding over 30 minutes; critical laboratory results; can't reach the ordered blood flow or UF goal; circuit clotting with blood that can't be returned.",
     "Report with symptoms: fluid removal more than 1 kg off the UF goal; heart rate (HR) under 60, over 120, irregular, or 30 off baseline.",
     "Charge nurse's discretion: intra-dialysis blood pressure (BP) drop of 20 mm Hg or more, or a rise to 180/90 or higher; infiltration, hard cannulation, bleeding around the catheter or needles, or changed venous pressure readings.",
     "Reference ranges listed: temp 96 to 100 F, HR 60 to 100 and regular, RR 16 to 24."
@@ -1476,7 +1476,7 @@
   {
    "id": "9562642",
    "title": "Dialysis Scope of Service of Acute Dialysis Unit",
-   "category": "Kidney, Dialysis (SLED) & Urinary",
+   "category": "Kidney, Sustained Low-Efficiency Dialysis (SLED), and Urinary",
    "last_approved": "04/2021",
    "next_review": "04/2024",
    "review_status": "past",
@@ -1492,7 +1492,7 @@
   {
    "id": "18388796",
    "title": "External Urinary Collection System (PureWick)",
-   "category": "Kidney, Dialysis (SLED) & Urinary",
+   "category": "Kidney, Sustained Low-Efficiency Dialysis (SLED), and Urinary",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -1511,7 +1511,7 @@
   {
    "id": "9560712",
    "title": "General Infection Prevention for the Hemodialysis Patient",
-   "category": "Kidney, Dialysis (SLED) & Urinary",
+   "category": "Kidney, Sustained Low-Efficiency Dialysis (SLED), and Urinary",
    "last_approved": "04/2021",
    "next_review": "03/2024",
    "review_status": "past",
@@ -1530,7 +1530,7 @@
   {
    "id": "10469776",
    "title": "Slow Low Efficiency Dialysis (SLED) in Adult Critical Care Units",
-   "category": "Kidney, Dialysis (SLED) & Urinary",
+   "category": "Kidney, Sustained Low-Efficiency Dialysis (SLED), and Urinary",
    "last_approved": "09/2021",
    "next_review": "09/2024",
    "review_status": "past",
@@ -1550,7 +1550,7 @@
   {
    "id": "20076231",
    "title": "Urinary Catheter - Protocol",
-   "category": "Kidney, Dialysis (SLED) & Urinary",
+   "category": "Kidney, Sustained Low-Efficiency Dialysis (SLED), and Urinary",
    "last_approved": "04/2026",
    "next_review": "04/2029",
    "review_status": "current",
@@ -1574,7 +1574,7 @@
   {
    "id": "12571786",
    "title": "Allen's Test, Modified - Procedure",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -1590,7 +1590,7 @@
   {
    "id": "12573431",
    "title": "Arterial Line (A-Line): Insertion, Monitoring, Dressing and Tubing Change, Lab Draws, and Removal",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "10/2022",
    "next_review": "10/2024",
    "review_status": "past",
@@ -1617,7 +1617,7 @@
   {
    "id": "19219670",
    "title": "Care and Maintenance of Central Venous Access Devices",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "04/2026",
    "next_review": "03/2028",
    "review_status": "current",
@@ -1643,7 +1643,7 @@
   {
    "id": "13369468",
    "title": "Care and Management of IV and Central Lines: Frequency of Care (table)",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "03/2023",
    "next_review": "03/2026",
    "review_status": "past",
@@ -1664,7 +1664,7 @@
   {
    "id": "3762172",
    "title": "Care of the Midline Catheter in Adults (older policy)",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "06/2017",
    "next_review": "06/2020",
    "review_status": "past",
@@ -1672,7 +1672,7 @@
    "open_item": null,
    "on_hold": false,
    "key_points": [
-    "The 06/2026 Midline policy and the 2026 CVAD policy from batch 1 replace this; use those when they differ.",
+    "The June 2026 Midline policy and the 2026 CVAD policy from batch 1 replace this; use those when they differ.",
     "Midline: for 5 to 28 days of therapy; must come out by day 29.",
     "Not for continuous vesicants or infusions over 900 mOsm/L. Check with nephrology for chronic kidney disease (CKD) patients.",
     "This old version flushes all lumens every 8 hours with 10 mL normal saline (NS) (20 mL after blood). Use the newer policy's routine.",
@@ -1683,7 +1683,7 @@
   {
    "id": "12523103",
    "title": "Central Line, Hickman-Broviac Catheter - Procedure",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -1702,7 +1702,7 @@
   {
    "id": "18395334",
    "title": "Central Line, Port, Implanted Vascular Access Device (VAD)",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -1721,7 +1721,7 @@
   {
    "id": "1732804",
    "title": "Central Venous Catheter (Short-Term) Nursing Care - Procedure (older policy)",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "06/2015",
    "next_review": "05/2018",
    "review_status": "past",
@@ -1729,7 +1729,7 @@
    "open_item": null,
    "on_hold": false,
    "key_points": [
-    "Replaced by the 04/2026 CVAD policy (batch 1). Several steps here conflict with it: heparin flushes, flushing unused lumens every 8 hours, and caps every 7 days. Follow the 2026 policy.",
+    "Replaced by the April 2026 CVAD policy (batch 1). Several steps here conflict with it: heparin flushes, flushing unused lumens every 8 hours, and caps every 7 days. Follow the 2026 policy.",
     "Still useful: maximal sterile barrier for insertion (provider and nurse), chest x-ray before use, 10 mL or larger syringe only.",
     "Cap change or line open to air: patient supine, Valsalva or hold breath, to prevent air embolism.",
     "Pause infusions 1 minute before a draw. Routine central line draws are discouraged.",
@@ -1739,7 +1739,7 @@
   {
    "id": "5138725",
    "title": "Hickman/Broviac - Tunneled Long-Term Catheters",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "07/2018",
    "next_review": "07/2021",
    "review_status": "past",
@@ -1753,13 +1753,13 @@
     "Unused lumens: 3 mL heparin 100 units/mL daily (or 5 mL normal saline [NS] every 8 hours instead). SASH after use. 10-mL syringe or larger.",
     "Dressing at 24 hours after insertion, then transparent every 7 days or gauze every 48 hours.",
     "Report trouble drawing or infusing; never force a flush. Watch white blood cell (WBC) and the exit site.",
-    "The 10/2022 Hickman-Broviac procedure (12523103) repeats the same dressing, cap, and flush steps."
+    "The October 2022 Hickman-Broviac procedure (12523103) repeats the same dressing, cap, and flush steps."
    ]
   },
   {
    "id": "12571796",
    "title": "I-TRACE: Tubing and Line Safety for All Patients - Procedure",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -1777,7 +1777,7 @@
   {
    "id": "2737708",
    "title": "Intraosseous Vascular Access Insertion Policy",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "08/2016",
    "next_review": "08/2018",
    "review_status": "past",
@@ -1799,7 +1799,7 @@
   {
    "id": "18396987",
    "title": "Midline Peripheral Intravenous Catheters",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "06/2026",
    "next_review": "06/2029",
    "review_status": "current",
@@ -1821,7 +1821,7 @@
   {
    "id": "10020358",
    "title": "Peripheral IV Catheter Insertion Using Ultrasound Guidance",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "06/2021",
    "next_review": "06/2024",
    "review_status": "past",
@@ -1841,7 +1841,7 @@
   {
    "id": "19315461",
    "title": "Vesicant Therapy and Extravasation: Non-Cytotoxic (Non-Chemotherapy) Medications, MM-3114",
-   "category": "Lines & Access",
+   "category": "Lines and Access",
    "last_approved": "11/2025",
    "next_review": "11/2027",
    "review_status": "current",
@@ -1849,7 +1849,7 @@
    "open_item": "Terbutaline printed as '3 mg (3 mL)' of 0.1 mg/mL, which is 0.3 mg. Ask pharmacy.",
    "on_hold": false,
    "key_points": [
-    "Attachment A (pharmacy list, last updated 11/2017) names the drugs not to give through a peripheral intravenous (IV) or midline: all chemo; calcium gluconate as a continuous infusion; KCl 60 mEq/1000 mL or more continuous, or riders of 20 mEq/100 mL or more; 3% saline only peripheral for under 12 hours; mannitol and phenobarbital as continuous infusions; dobutamine, dopamine, epinephrine, norepinephrine, phenylephrine, vasopressin; dextrose over 12.5%; total parenteral nutrition (TPN; not peripheral parenteral nutrition [PPN]).",
+    "Attachment A (pharmacy list, last updated November 2017) names the drugs not to give through a peripheral intravenous (IV) or midline: all chemo; calcium gluconate as a continuous infusion; KCl 60 mEq/1000 mL or more continuous, or riders of 20 mEq/100 mL or more; 3% saline only peripheral for under 12 hours; mannitol and phenobarbital as continuous infusions; dobutamine, dopamine, epinephrine, norepinephrine, phenylephrine, vasopressin; dextrose over 12.5%; total parenteral nutrition (TPN; not peripheral parenteral nutrition [PPN]).",
     "Exception: ONE low-dose vasopressor may run peripheral or midline for up to 12 hours: epinephrine 2 mcg/min or less (8 mcg/mL), norepinephrine 10 mcg/min or less (16 mcg/mL), phenylephrine 100 mcg/min or less (80 mcg/mL). The provider re-evaluates at 12 hours: under 12 more hours may continue if no phlebitis; central access strongly recommended past 24 hours.",
     "Risk: hand or flexion sites, fragile veins, can't communicate, neuropathy. Avoid hands, flexion areas, and legs for vesicants. Clear dressing. Flush with at least 10 mL normal saline (NS) after.",
     "Signs: tightness, coolness, blanching, swelling, pain or burning, loss of blood return. Pain may be absent, and a pump will not reliably show resistance.",
@@ -1858,13 +1858,13 @@
     "Vasopressors: phentolamine (adult 0.5 mg/mL, inject 1 mg = 2 mL subcut), or terbutaline if phentolamine is short; nitro paste as an adjunct; warm compress.",
     "Hyper- or hypo-osmolar agents (TPN, calcium, dextrose 10% or more, potassium, hypertonic saline, bicarb, contrast), and others: hyaluronidase 15 units/mL, 0.2 mL injections around the site, up to 5. Expect less blanching by 10 minutes and less swelling by 30, or call.",
     "Compresses: cold for most; warm for vasopressors and acid or alkaline drugs (amiodarone, acyclovir, phenytoin). Up to 20 minutes at least 4 times a day for 24 hours. K-Pad no higher than 100 F.",
-    "The terbutaline large-extravasation dose is printed this way in the policy itself (confirmed on the 12/05 rescan): 0.1 mg/mL solution, 'inject 3 mg (3 mL)'. 3 mL of that solution is 0.3 mg, so the mg and mL don't match. Ask pharmacy which is meant."
+    "The terbutaline large-extravasation dose is printed this way in the policy itself (confirmed on the December 5 rescan): 0.1 mg/mL solution, 'inject 3 mg (3 mL)'. 3 mL of that solution is 0.3 mg, so the mg and mL don't match. Ask pharmacy which is meant."
    ]
   },
   {
    "id": "17422292",
    "title": "Concentrated Electrolytes: Use of in the Hospital",
-   "category": "Medications, Drips & Electrolytes",
+   "category": "Medications, Drips, and Electrolytes",
    "last_approved": "03/2025",
    "next_review": "03/2028",
    "review_status": "current",
@@ -1884,7 +1884,7 @@
   {
    "id": "19296027",
    "title": "I.V. Therapy - Admixtures, Guidelines for Preparation",
-   "category": "Medications, Drips & Electrolytes",
+   "category": "Medications, Drips, and Electrolytes",
    "last_approved": "06/2026",
    "next_review": "06/2029",
    "review_status": "current",
@@ -1904,7 +1904,7 @@
   {
    "id": "21790800",
    "title": "ICU Electrolyte Repletion Policy (non-Cardiac ICU)",
-   "category": "Medications, Drips & Electrolytes",
+   "category": "Medications, Drips, and Electrolytes",
    "last_approved": "10/2026",
    "next_review": "10/2029",
    "review_status": "current",
@@ -1930,7 +1930,7 @@
   {
    "id": "20040966",
    "title": "IV Medication Administration Guide for Adults (MM-3502)",
-   "category": "Medications, Drips & Electrolytes",
+   "category": "Medications, Drips, and Electrolytes",
    "last_approved": "03/2026",
    "next_review": "03/2029",
    "review_status": "current",
@@ -1947,7 +1947,7 @@
   {
    "id": "18395023",
    "title": "Nursing Documentation of Titrated IV Medication Infusions (Block Charting)",
-   "category": "Medications, Drips & Electrolytes",
+   "category": "Medications, Drips, and Electrolytes",
    "last_approved": "08/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -1967,7 +1967,7 @@
   {
    "id": "17476741",
    "title": "Standard Medication Administration Times",
-   "category": "Medications, Drips & Electrolytes",
+   "category": "Medications, Drips, and Electrolytes",
    "last_approved": "03/2025",
    "next_review": "03/2028",
    "review_status": "current",
@@ -1988,7 +1988,7 @@
   {
    "id": "13376030",
    "title": "Submitting Change Requests for the IV Pump Library",
-   "category": "Medications, Drips & Electrolytes",
+   "category": "Medications, Drips, and Electrolytes",
    "last_approved": "03/2023",
    "next_review": "03/2026",
    "review_status": "past",
@@ -1998,13 +1998,13 @@
    "key_points": [
     "Pump library change requests go by email on the Attachment A form to the Division Director of Clinical Pharmacy, with every field filled: dosing unit and all soft and hard limits. Attach literature for anything outside normal use.",
     "Monthly cycle: submit by end of week 1, pharmacy review by end of week 2, answers to questions by end of week 3, vote in week 4, results the week after.",
-    "The scan also holds a page of a separate titration policy (PolicyStat 21193461, effective 08/2026): titration orders must state the goal (for example titrate to blood pressure [BP] of __/__), have a set maximum dose, and patients need frequent assessment while titrating."
+    "The scan also holds a page of a separate titration policy (PolicyStat 21193461, effective August 2026): titration orders must state the goal (for example titrate to blood pressure [BP] of __/__), have a set maximum dose, and patients need frequent assessment while titrating."
    ]
   },
   {
    "id": "15522161",
    "title": "Vancomycin Dosing Protocol for Adults",
-   "category": "Medications, Drips & Electrolytes",
+   "category": "Medications, Drips, and Electrolytes",
    "last_approved": "08/2024",
    "next_review": "08/2026",
    "review_status": "past",
@@ -2029,7 +2029,7 @@
   {
    "id": "16318218",
    "title": "Acute Management of the Stroke Patient",
-   "category": "Neuro & Stroke",
+   "category": "Neurology and Stroke",
    "last_approved": "07/2024",
    "next_review": "07/2026",
    "review_status": "past",
@@ -2052,12 +2052,12 @@
   {
    "id": "15334216",
    "title": "Alcohol Withdrawal: Adult Policy",
-   "category": "Neuro & Stroke",
+   "category": "Neurology and Stroke",
    "last_approved": "02/2024",
    "next_review": "02/2027",
    "review_status": "current",
    "outdated_emr_steps": true,
-   "open_item": "Intensive care unit (ICU) and Non-ICU dosing attachments are missing. On hold per Hanniel (12/05).",
+   "open_item": "Intensive care unit (ICU) and Non-ICU dosing attachments are missing. On hold by your choice (December 5, 2026).",
    "on_hold": true,
    "key_points": [
     "Symptom-triggered benzodiazepine dosing by CIWA-Ar score. Not for delirium tremens; delirium tremens (DTs) get individualized scheduled treatment.",
@@ -2073,7 +2073,7 @@
   {
    "id": "12523122",
    "title": "Deep Tendon Reflexes (DTR) and Clonus Assessment - Procedure",
-   "category": "Neuro & Stroke",
+   "category": "Neurology and Stroke",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -2090,7 +2090,7 @@
   {
    "id": "8489659",
    "title": "Intercranial Pressure Monitoring and Drainage",
-   "category": "Neuro & Stroke",
+   "category": "Neurology and Stroke",
    "last_approved": "08/2020",
    "next_review": "08/2023",
    "review_status": "past",
@@ -2110,13 +2110,13 @@
     "Clamp the EVD for transport, repositioning or any move that drops the zero point below the tragus; re-level and re-zero after.",
     "Neuro checks every hour. Call the provider for ICP 20 or more for over 5 minutes, CPP under 60 for over 5 minutes, drainage over the ordered amount, cloudy or bloody CSF, or a device problem.",
     "Lower ICP: head of bed (HOB) 30, head midline, nothing tight on the neck, hips not flexed past 90, cluster care, low stimulation, preoxygenate before suction without hyperventilating, keep normothermia, bowel regimen.",
-    "The traumatic brain injury (TBI) guideline (09/2026) is newer and sets the drug and tier steps."
+    "The traumatic brain injury (TBI) guideline (September 2026) is newer and sets the drug and tier steps."
    ]
   },
   {
    "id": "12523114",
    "title": "Lumbar Puncture (Adult & Pediatric) - Procedure",
-   "category": "Neuro & Stroke",
+   "category": "Neurology and Stroke",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -2136,7 +2136,7 @@
   {
    "id": "21438582",
    "title": "Management of Adult Traumatic Brain Injury",
-   "category": "Neuro & Stroke",
+   "category": "Neurology and Stroke",
    "last_approved": "09/2026",
    "next_review": "09/2028",
    "review_status": "current",
@@ -2157,7 +2157,7 @@
     "Pressors for CPP 60: norepinephrine if heart rate (HR) under 120, phenylephrine if HR 120 or more. Use pupillometry.",
     "Tier 2 (ICP 20 or more, or CPP under 60): external ventricular drain (EVD), 3% saline 1.4 to 2.5 mL/kg every 4 hours PRN (peripheral OK; hold if Na over 160 or osm over 350), 23.4% saline 30 mL every 4 hours PRN (central only; hold if Na over 155 or osm over 350), mannitol 0.5 to 1 g/kg every 4 hours PRN (hold if osm over 350). Serum osm every 6 hours. Paco2 30 to 35. Midazolam, test dose of paralytic at RASS -5.",
     "Tier 3: craniectomy, continuous paralytic at RASS -5 titrated to train-of-four (TOF) 2 of 4, continuous electroencephalogram (EEG) toward burst suppression.",
-    "Goals table, checked on the 12/05 rescan: CPP 60 to 70, ICP 22 or less, temp 36 to 38, international normalized ratio (INR) 1.4 or less, Hgb 7 or more, platelets 100 or more for 24 hours. The printed table itself is misaligned: it lists Na as 25 to 50 mm Hg, Pco2 as 135 to 145, and systolic blood pressure (SBP) as 35 to 45 mm Hg. Na 135 to 145 and Paco2 35 to 45 are the likely intent. The policy gives no usable SBP goal; ask the educator or neurosurgery.",
+    "Goals table, checked on the December 5 rescan: CPP 60 to 70, ICP 22 or less, temp 36 to 38, international normalized ratio (INR) 1.4 or less, Hgb 7 or more, platelets 100 or more for 24 hours. The printed table itself is misaligned: it lists Na as 25 to 50 mm Hg, Pco2 as 135 to 145, and systolic blood pressure (SBP) as 35 to 45 mm Hg. Na 135 to 145 and Paco2 35 to 45 are the likely intent. The policy gives no usable SBP goal; ask the educator or neurosurgery.",
     "Consider trach within 4 days if not improving fast; check eligibility daily from day 4. Delay non-brain surgery 24 to 48 hours if ICP is high.",
     "Older adults: GCS underestimates injury, get baseline from family, reverse anticoagulants early. Age alone is not a reason to limit treatment."
    ]
@@ -2165,7 +2165,7 @@
   {
    "id": "21435148",
    "title": "Neuro Alert (Code Neuro)",
-   "category": "Neuro & Stroke",
+   "category": "Neurology and Stroke",
    "last_approved": "09/2026",
    "next_review": "09/2028",
    "review_status": "current",
@@ -2185,7 +2185,7 @@
   {
    "id": "18397161",
    "title": "Seizure Precautions",
-   "category": "Neuro & Stroke",
+   "category": "Neurology and Stroke",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -2204,7 +2204,7 @@
   {
    "id": "16317459",
    "title": "Stroke: Care of the Patient",
-   "category": "Neuro & Stroke",
+   "category": "Neurology and Stroke",
    "last_approved": "07/2024",
    "next_review": "07/2026",
    "review_status": "past",
@@ -2227,7 +2227,7 @@
   {
    "id": "21358764",
    "title": "Swallow Impairment",
-   "category": "Neuro & Stroke",
+   "category": "Neurology and Stroke",
    "last_approved": "08/2026",
    "next_review": "08/2028",
    "review_status": "current",
@@ -2246,7 +2246,7 @@
   {
    "id": "21413936",
    "title": "Assessment/Reassessment Policy",
-   "category": "Safety, Codes & Assessment",
+   "category": "Safety, Codes, and Assessment",
    "last_approved": "09/2026",
    "next_review": "09/2029",
    "review_status": "current",
@@ -2267,7 +2267,7 @@
   {
    "id": "21148712",
    "title": "Behavioral Emergency Response Policy (BERT)",
-   "category": "Safety, Codes & Assessment",
+   "category": "Safety, Codes, and Assessment",
    "last_approved": "08/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -2289,7 +2289,7 @@
   {
    "id": "20644936",
    "title": "Code Blue Policy",
-   "category": "Safety, Codes & Assessment",
+   "category": "Safety, Codes, and Assessment",
    "last_approved": "05/2026",
    "next_review": "05/2029",
    "review_status": "current",
@@ -2312,7 +2312,7 @@
   {
    "id": "20645687",
    "title": "Code Blue Roles and Responsibilities, EC EP-4070B",
-   "category": "Safety, Codes & Assessment",
+   "category": "Safety, Codes, and Assessment",
    "last_approved": "06/2026",
    "next_review": "06/2029",
    "review_status": "current",
@@ -2334,7 +2334,7 @@
   {
    "id": "15335635",
    "title": "Crash Cart Check, EC EP0072",
-   "category": "Safety, Codes & Assessment",
+   "category": "Safety, Codes, and Assessment",
    "last_approved": "08/2024",
    "next_review": "08/2026",
    "review_status": "past",
@@ -2352,7 +2352,7 @@
   {
    "id": "19188382",
    "title": "Critical Tests & Values, NPSG 2C",
-   "category": "Safety, Codes & Assessment",
+   "category": "Safety, Codes, and Assessment",
    "last_approved": "11/2025",
    "next_review": "11/2028",
    "review_status": "current",
@@ -2377,7 +2377,7 @@
   {
    "id": "21112959",
    "title": "Patient Restraint Seclusion Policy",
-   "category": "Safety, Codes & Assessment",
+   "category": "Safety, Codes, and Assessment",
    "last_approved": "08/2026",
    "next_review": "08/2029",
    "review_status": "current",
@@ -2401,7 +2401,7 @@
   {
    "id": "21931480",
    "title": "Rapid Response Team Policy",
-   "category": "Safety, Codes & Assessment",
+   "category": "Safety, Codes, and Assessment",
    "last_approved": "11/2026",
    "next_review": "11/2029",
    "review_status": "current",
@@ -2421,7 +2421,7 @@
   {
    "id": "19464844",
    "title": "Suicide Assessment in a Non Behavioral Health Setting",
-   "category": "Safety, Codes & Assessment",
+   "category": "Safety, Codes, and Assessment",
    "last_approved": "12/2025",
    "next_review": "12/2028",
    "review_status": "current",
@@ -2442,7 +2442,7 @@
   {
    "id": "4899421",
    "title": "Bed, Specialty - Needs Assessment & Acquisition - Protocol",
-   "category": "Skin, Wound & Comfort",
+   "category": "Skin, Wounds, and Comfort",
    "last_approved": "05/2018",
    "next_review": "05/2021",
    "review_status": "past",
@@ -2459,7 +2459,7 @@
   {
    "id": "4799647",
    "title": "Dry Sterile Dressing Change",
-   "category": "Skin, Wound & Comfort",
+   "category": "Skin, Wounds, and Comfort",
    "last_approved": "04/2018",
    "next_review": "04/2021",
    "review_status": "past",
@@ -2478,7 +2478,7 @@
   {
    "id": "18397171",
    "title": "K-Pad - Heat Therapy",
-   "category": "Skin, Wound & Comfort",
+   "category": "Skin, Wounds, and Comfort",
    "last_approved": "07/2025",
    "next_review": "07/2028",
    "review_status": "current",
@@ -2496,7 +2496,7 @@
   {
    "id": "19649923",
    "title": "Pain Management Policy",
-   "category": "Skin, Wound & Comfort",
+   "category": "Skin, Wounds, and Comfort",
    "last_approved": "06/2026",
    "next_review": "06/2029",
    "review_status": "current",
@@ -2517,7 +2517,7 @@
   {
    "id": "20926888",
    "title": "Pressure Injury Prevention",
-   "category": "Skin, Wound & Comfort",
+   "category": "Skin, Wounds, and Comfort",
    "last_approved": "07/2026",
    "next_review": "07/2028",
    "review_status": "current",
@@ -2538,7 +2538,7 @@
   {
    "id": "6387564",
    "title": "Abdominal Compartment Syndrome (ACS), Potential for - Protocol",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "05/2019",
    "next_review": "05/2022",
    "review_status": "past",
@@ -2558,7 +2558,7 @@
   {
    "id": "12523115",
    "title": "Casts - Protocol",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -2578,7 +2578,7 @@
   {
    "id": "2952089",
    "title": "Compartment Syndrome - Policy",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "11/2016",
    "next_review": "11/2019",
    "review_status": "past",
@@ -2598,7 +2598,7 @@
   {
    "id": "4119634",
    "title": "Hare Traction Splint Application Policy",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "10/2017",
    "next_review": "10/2020",
    "review_status": "past",
@@ -2616,7 +2616,7 @@
   {
    "id": "12523109",
    "title": "Helicopter Transport, Arranging for - Procedure",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "10/2022",
    "next_review": "10/2025",
    "review_status": "past",
@@ -2634,7 +2634,7 @@
   {
    "id": "18906264",
    "title": "Hemorrhagic Shock Resuscitation Management Guideline",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "09/2025",
    "next_review": "09/2027",
    "review_status": "current",
@@ -2658,7 +2658,7 @@
   {
    "id": "17079261",
    "title": "Hip Fracture Protocol",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "11/2024",
    "next_review": "11/2026",
    "review_status": "past",
@@ -2672,13 +2672,13 @@
     "Goal: surgery within 24 hours unless delayed for ST-segment elevation myocardial infarction (STEMI), non–ST-segment elevation myocardial infarction (NSTEMI), unstable angina, serious arrhythmia, symptomatic brady, CHF flare, Na under 130, blood pressure (BP) over 180/120, or systolic blood pressure (SBP) under 90 or mean arterial pressure (MAP) under 65.",
     "Post-op intensive care unit (ICU) for age over 90, or age 80 to 90 with two or more of: ejection fraction (EF) under 35%, moderate to severe aortic stenosis (AS), systolic heart failure (HF), renal insufficiency, insulin-requiring diabetes, prior stroke.",
     "New AFib: trend troponin and CK-MB at 0, 4 and 8 hours if chest pain, instability, or ischemic electrocardiogram (ECG); check lytes, Mg, thyroid; echo; oral beta blocker to heart rate (HR) under 100.",
-    "The angiotensin-converting enzyme (ACE)/ARB line reads 'hold if SBP over 90 or under 140', which looks like an OCR or source error. Still unresolved: the 12/05 file named 'Hip Fracture Protocol.pdf' actually contains the traumatic brain injury (TBI) policy, so this policy hasn't been rescanned."
+    "The angiotensin-converting enzyme (ACE)/ARB line reads 'hold if SBP over 90 or under 140', which looks like an OCR or source error. Still unresolved: the December 5 file named 'Hip Fracture Protocol.pdf' actually contains the traumatic brain injury (TBI) policy, so this policy hasn't been rescanned."
    ]
   },
   {
    "id": "18295600",
    "title": "ICU Staffing Policy for Trauma Patients",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "06/2025",
    "next_review": "06/2027",
    "review_status": "current",
@@ -2693,7 +2693,7 @@
   {
    "id": "17899497",
    "title": "Neuro-Trauma: Contingency Plan Neurosurgery Services",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "04/2025",
    "next_review": "04/2027",
    "review_status": "current",
@@ -2711,7 +2711,7 @@
   {
    "id": "17899506",
    "title": "Ortho-Trauma Guideline: Contingency Plan Orthopedic Services",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "04/2025",
    "next_review": "04/2027",
    "review_status": "current",
@@ -2727,7 +2727,7 @@
   {
    "id": "19201267",
    "title": "Patient Management: Trauma Patient in the ICU",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "10/2025",
    "next_review": "10/2028",
    "review_status": "current",
@@ -2745,7 +2745,7 @@
   {
    "id": "21765333",
    "title": "Trauma - ICU Admission and Downgrade Criteria",
-   "category": "Trauma & Ortho",
+   "category": "Trauma and Orthopedics",
    "last_approved": "10/2026",
    "next_review": "10/2028",
    "review_status": "current",
