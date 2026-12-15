@@ -1,5 +1,5 @@
 // Bedside Ref offline support. Changing VERSION is what tells installed copies to fetch the new book.
-const VERSION = '2026-12-15.1227-r2026-12-15';
+const VERSION = '2026-12-15.1642-r2026-12-15';
 const CACHE = 'bedside-ref-' + VERSION;
 const FILES = [
  "./",
@@ -119,7 +119,7 @@ const FILES = [
 const HASHES = {
  "ICU-Brain-Sheet-Template.pdf": "112b57ca5792",
  "aorta.jpg": "d2abf6f9c43a",
- "apple-touch-icon.png": "2b92b13e64b1",
+ "apple-touch-icon.png": "100b05294b72",
  "ards.jpg": "98b5d0cd9a5f",
  "armarteries.jpg": "4887fad81ec5",
  "atkinson-hyperlegible-latin-400-italic.woff2": "de4c0c22fd4e",
@@ -150,7 +150,7 @@ const HASHES = {
  "effusion.jpg": "b5173e888c60",
  "ett.jpg": "dbc39a4b3b46",
  "extravasation.jpg": "03e483f49fde",
- "favicon-32.png": "115b234f1c36",
+ "favicon-32.png": "03b270150f0f",
  "fivelead.jpg": "3a4c47cc3393",
  "fredoka-latin-500-normal.woff2": "d0feaff862a7",
  "fredoka-latin-600-normal.woff2": "f56ba4069e24",
@@ -166,8 +166,8 @@ const HASHES = {
  "hdcath.jpg": "74a6ae3c6006",
  "hf.jpg": "d803c7e5ae2d",
  "iabp.jpg": "44c309d86dc9",
- "icon-192.png": "13c7e6c5409e",
- "icon-512.png": "af532f4b9210",
+ "icon-192.png": "88427321266d",
+ "icon-512.png": "830d06854670",
  "icuroom.jpg": "6b758408ef25",
  "impella.jpg": "1af9cc576dd4",
  "libre-baskerville-latin-400-italic.woff2": "8c81de4cdf14",
