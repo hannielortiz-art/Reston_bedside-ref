@@ -155,9 +155,10 @@ for a, b in [('--chrome: #8c2f3f', '--chrome: ' + NAVY), ('--chrome: #5a1d28', '
              ("dark ? '#5a1d28' : '#8c2f3f'", "dark ? '" + NAVY_D + "' : '" + NAVY + "'"),
              ('background: #e9eef3; color: #8c2f3f', 'background: #e9eef3; color: ' + NAVY),
              ('#bartitle .n { background: #fff; color: #8c2f3f', '#bartitle .n { background: #fff; color: ' + NAVY)]:
-    assert s.count(a) >= 1, a
+    # General build 2026-12-16.0155 (B5 lighter bars) dropped the wine theme-color meta and the dark ternary: optional now.
+    assert s.count(a) >= 1 or a.startswith('<meta name="theme-color"') or a.startswith("dark ?"), a
     s = s.replace(a, b)
-for a, b in [('#8c2f3f', RUST), ('#6b1f2c', RUST_D), ('#5a1d28', NAVY_D), ('#234a63', NAVY), ('#1f3d52', NAVY),
+for a, b in [('#8c2f3f', RUST), ('#9b3446', RUST), ('#6b1f2c', RUST_D), ('#5a1d28', NAVY_D), ('#234a63', NAVY), ('#1f3d52', NAVY),
              ('#e8c6cc', '#baccc4'), ('#dcb3ba', '#e2b3a2'), ('#e4c0c7', '#c5d6ce'), ('#f7ecee', '#eef3f1'),
              ('#fbf4f5', '#f6f9f7'), ('#f5e9eb', '#e8f0ec'), ('#eadfe1', '#e3e8e5'), ('#f3e6e8', '#e3ece8')]:
     s = re.sub(a, b, s, flags=re.I)
@@ -412,6 +413,8 @@ for _o, _n in [('the services that host the app (GitHub Pages, and Cloudflare fo
                ('Contact the author and Report now open an email to admin@vantageinfusions.com, the publisher’s address. The privacy policy is now online at vantageinfusions.com, and Recommend this app and printed pages give the new web address, app.vantageinfusions.com.',
                 'The privacy policy is now online at vantageinfusions.com, and printed pages give the public Bedside Ref web address, app.vantageinfusions.com.')]:
     s = s.replace(_o, _n)
+# 25. Reston has no iPhone app: drop What's new items about it (General build 2026-12-16.0155 items 3 and 7).
+s = re.sub(r',"In the iPhone app, [^"]*"', '', s)
 # 20. Policy counts come from the data (they read "103" before the 12/13 batch).
 NPOL = str(len(D['policies']))
 for a in ('All 103: summaries and full text', 'All 103, searchable', '103 of them in one searchable place', 'All 103 policies are also on', 'All 103 Reston Hospital Center policies'):
