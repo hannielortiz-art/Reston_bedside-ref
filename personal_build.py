@@ -90,6 +90,7 @@ CSS = ('<style id="rpolcss">.rpctl{display:flex;flex-wrap:wrap;gap:8px;align-ite
        '.rpctl input[type=search]{flex:1 1 220px;min-width:0;font:inherit;padding:8px 10px;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit}'
        '.rpctl select{-webkit-appearance:none;appearance:none;font:inherit;color:inherit;max-width:56%;padding:8px 44px 8px 10px;border:1px solid currentColor;border-radius:8px;background-color:transparent;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 23px) 52%,calc(100% - 17px) 52%;background-size:6px 6px,6px 6px;background-repeat:no-repeat}.rpctl select option{color:#000;background:#fff}'
        '.rpctl label{display:flex;gap:4px;align-items:center}'
+       '.rpctl input[type=search],.rpctl select{font-size:max(16px,1em)}'   # iPhone zooms on focus under 16 px (General build 2026-12-15.2337 rule)
        'details.rpol{border:1px solid currentColor;border-radius:10px;margin:8px 0;padding:0 12px}details.rpol summary{cursor:pointer;padding:10px 0}'
        '.rpchip{display:inline-block;font-size:.72em;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 7px;margin:2px 2px 0 0}'
        'h3.rpcat{margin-top:1.4em}</style>')
