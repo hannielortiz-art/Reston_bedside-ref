@@ -415,6 +415,77 @@ for _o, _n in [('the services that host the app (GitHub Pages, and Cloudflare fo
     s = s.replace(_o, _n)
 # 25. Reston has no iPhone app: drop What's new items about it (General build 2026-12-16.0155 items 3 and 7).
 s = re.sub(r',"In the iPhone app, [^"]*"', '', s)
+# 26. MyPath answers (Hanniel 12/16: "I need to copy and paste the information into MyPath"): his Stage 3 critical
+#     thinking answers, de-identified, on their own page (menu, under Reston policies; route #/mypath). Each answer and
+#     each labeled part has a Copy button that copies plain text only, exactly as shown. Data: mypath_stage3.json.
+_mpp = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'mypath_stage3.json')
+MP = json.load(open(_mpp, encoding='utf-8')) if _os.path.exists(_mpp) else None
+if MP:
+    _ic = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+           '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>')
+    _pb = '<span>Reston policies</span><small>All 103: summaries and full text</small></button>'
+    rep(_pb, _pb + '\n    <button data-go="mypath">' + _ic + '<span>MyPath answers</span><small>Stage 3 critical thinking, tap to copy</small></button>')
+    rep("    if (h === 'policies') return { ch: -14 };", "    if (h === 'policies') return { ch: -14 };\n    if (h === 'mypath') return { ch: -15 };")
+    rep("    if (r.ch === -14) { renderPolicies(); updateBack(); return; }", "    if (r.ch === -14) { renderPolicies(); updateBack(); return; }\n    if (r.ch === -15) { renderMyPath(); updateBack(); return; }")
+    rep("g.dataset.go === 'policies' || g.dataset.go === 'mock'", "g.dataset.go === 'policies' || g.dataset.go === 'mypath' || g.dataset.go === 'mock'")
+    MJS = r"""
+  // ---------- MyPath answers (personal build only; added by personal_build.py step 26) ----------
+  let MPD = null;
+  function mpData() { if (!MPD) { const el = document.getElementById('mpdata'); MPD = el ? JSON.parse(el.textContent) : { questions: [] }; } return MPD; }
+  const mpPart = (p) => p.label ? (p.text.indexOf('\n') >= 0 ? p.label + ':\n' + p.text : p.label + ': ' + p.text) : p.text;
+  const mpAnswer = (q) => q.parts.map(mpPart).join('\n\n');
+  function mpCopyText(t) {
+    const fb = () => { const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+      document.body.appendChild(ta); ta.focus(); ta.setSelectionRange(0, t.length); let ok = false; try { ok = document.execCommand('copy'); } catch (er) {} ta.remove(); return ok; };
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t).then(() => true, () => fb());
+    return Promise.resolve(fb());
+  }
+  function renderMyPath() {
+    cur = -1;
+    $('#bartitle').textContent = 'MyPath answers'; document.title = 'MyPath answers | Reston Bedside Ref';
+    const D = mpData(), cb = (k, lab, aria) => '<button class="mpcopy" type="button" data-mp="' + k + '" aria-label="' + esc(aria) + '">' + lab + '</button>';
+    let h = '<h2><span class="h2ttl">MyPath answers</span></h2>' +
+      '<p class="rvnote">' + esc(D.intro || '') + '</p>' +
+      '<p class="rvnote">Tap <b>Copy</b>, then paste into the matching MyPath box. It copies plain text only, exactly as shown here. You can also press and hold to select part of an answer.</p>' +
+      '<div class="ui mpall">' + cb('all', 'Copy all 11 answers', 'Copy all answers') + '</div>';
+    D.questions.forEach((q, i) => {
+      const multi = q.parts.length > 1;
+      h += '<section class="mpq" id="mpq' + q.n + '"><div class="mphead"><h3>' + q.n + '. ' + esc(q.title) + '</h3>' + cb(String(i), 'Copy', 'Copy answer ' + q.n) + '</div>';
+      q.parts.forEach((p, j) => {
+        h += '<div class="mppart"><div class="mptext">' + (p.label ? '<b>' + esc(p.label) + ':</b>' + (p.text.indexOf('\n') >= 0 ? '\n' : ' ') : '') + esc(p.text) + '</div>' +
+          (multi ? '<div class="mpbar ui">' + cb(i + '.' + j, 'Copy part', 'Copy ' + (p.label || 'first part') + ', answer ' + q.n) + '</div>' : '') + '</div>';
+      });
+      h += '</section>';
+    });
+    page.innerHTML = '<div id="content" class="terms about review mppage">' + h + '</div><div class="chnav ui"><button data-act="home"><small>&larr; Back to</small><b>Home</b></button></div>';
+    markToc(-1); $('#prog i').style.width = '0'; window.scrollTo(0, 0);
+  }
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest && e.target.closest('.mpcopy'); if (!b) return;
+    const D = mpData(), k = b.dataset.mp; let t = '';
+    if (k === 'all') t = D.questions.map((q) => q.n + '. ' + q.title + '\n' + mpAnswer(q)).join('\n\n');
+    else if (k.indexOf('.') > 0) { const [i, j] = k.split('.').map(Number); t = mpPart(D.questions[i].parts[j]); }
+    else t = mpAnswer(D.questions[+k]);
+    mpCopyText(t).then((ok) => {
+      document.querySelectorAll('.mpcopy.done').forEach((x) => { x.classList.remove('done'); x.textContent = x.dataset.lab; });
+      if (!b.dataset.lab) b.dataset.lab = b.textContent;
+      if (ok) { b.classList.add('done'); b.textContent = 'Copied'; toast('Copied. Paste it into MyPath.'); setTimeout(() => { b.classList.remove('done'); b.textContent = b.dataset.lab; }, 2500); }
+      else toast('Could not copy. Press and hold the text to select it instead.');
+    });
+  });
+"""
+    rep("  let unitT = 0;", MJS + "  let unitT = 0;")
+    rep('</style>\n<meta name="robots"',
+        '.mpall{margin:10px 0 4px}.mpq{border:1px solid currentColor;border-radius:12px;padding:4px 12px 10px;margin:14px 0}'
+        '.mphead{display:flex;align-items:center;justify-content:space-between;gap:10px}'
+        '#content.terms .mphead h3{margin:.6em 0 .3em}.mppart{margin:8px 0 0}.mppart+.mppart{border-top:1px dashed currentColor;padding-top:8px}.mpbar{display:flex;justify-content:flex-end;margin-top:6px}'
+        '.mptext{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5;-webkit-user-select:text;user-select:text}'
+        '.mpcopy{flex:none;font:inherit;font-size:max(15px,.9em);font-weight:700;min-height:44px;min-width:72px;padding:0 14px;border:1.5px solid currentColor;border-radius:999px;background:transparent;color:inherit;cursor:pointer}'
+        '.mpbar .mpcopy{min-height:40px;font-size:max(14px,.82em);font-weight:600;padding:0 12px}'
+        '.mpcopy.done{background:var(--fg);color:var(--bg)}</style>\n<meta name="robots"')
+    _i = s.rfind('<script>')
+    s = s[:_i] + '<script id="mpdata" type="application/json">' + json.dumps(MP, ensure_ascii=False).replace('</', '<\\/') + '</script>\n' + s[_i:]
+    print('mypath answers', len(MP['questions']))
 # 20. Policy counts come from the data (they read "103" before the 12/13 batch).
 NPOL = str(len(D['policies']))
 for a in ('All 103: summaries and full text', 'All 103, searchable', '103 of them in one searchable place', 'All 103 policies are also on', 'All 103 Reston Hospital Center policies'):
@@ -422,11 +493,12 @@ for a in ('All 103: summaries and full text', 'All 103, searchable', '103 of the
 open(out, 'w', encoding='utf-8').write(s)
 # 23. Reston-only data changes (new policies) must reach installed copies too: the cache version carries the
 #     Reston data date, so a rebuild with new policies on the same public build still updates phones.
+#     The MyPath answers date counts too (step 26): the later of the two dates is used.
 swp = os.path.join(os.path.dirname(os.path.abspath(out)), 'sw.js')
 if os.path.exists(swp):
     import re as _re
     w = open(swp, encoding='utf-8').read()
-    w2, n = _re.subn(r"const VERSION = '([0-9.\-]+?)(?:-r[0-9\-]+)?';", lambda m: "const VERSION = '%s-r%s';" % (m.group(1), D.get('as_of', '')), w, count=1)
+    w2, n = _re.subn(r"const VERSION = '([0-9.\-]+?)(?:-r[0-9\-]+)?';", lambda m: "const VERSION = '%s-r%s';" % (m.group(1), max(D.get('as_of', ''), (MP or {}).get('as_of', ''))), w, count=1)
     assert n == 1
     open(swp, 'w', encoding='utf-8').write(w2)
 man = os.path.join(os.path.dirname(os.path.abspath(out)), 'manifest.webmanifest')
