@@ -1,0 +1,193 @@
+{
+ "title": "MyPath Stage 3 critical thinking answers",
+ "as_of": "2026-12-16",
+ "intro": "Critical Thinking Exercise, Integrative Practice: Predictive Judgement. One patient, de-identified (no name, MRN, DOB, room or dates). Times are 24-hour. Night 1 is the first night caring for him; night 2 is the second.",
+ "questions": [
+  {
+   "n": 1,
+   "title": "Patient diagnosis",
+   "parts": [
+    {
+     "label": "",
+     "text": "72-year-old male admitted to the MSICU with severe diabetic ketoacidosis (DKA) complicated by lactic acidosis, cardiogenic shock and acute metabolic encephalopathy after cardiac arrest. He came to the ED with epigastric pain and altered mental status, went from stable VT to unstable VT to PEA, and had ROSC after CPR. He arrested twice more in the ICU with ROSC each time. After resuscitation the family chose a limited DNR (no compressions, no defibrillation)."
+    },
+    {
+     "label": "Admission data",
+     "text": "glucose 555, pH 7.13, PaCO2 28.4, HCO3 11, CO2 12, anion gap 31, lactate 12.82, K 3.6, Na 134, BUN 44, Cr 2.41, WBC 16.96."
+    },
+    {
+     "label": "Pathophysiology",
+     "text": "In type 1 diabetes, absolute insulin deficiency leaves glucagon unopposed. Fat breaks down and the liver makes ketoacids, which use up bicarbonate and cause a high anion gap metabolic acidosis. High glucose causes osmotic diuresis, dehydration and loss of potassium, magnesium and phosphate. Total body potassium is low even when the serum level looks normal, because acidosis shifts potassium out of the cells and insulin drives it back in. Severe acidosis weakens the heart muscle and blood vessel tone and makes arrhythmias more likely. The arrests and low cardiac output caused poor tissue perfusion, anaerobic metabolism and lactic acidosis, and global brain ischemia after arrest led to encephalopathy."
+    },
+    {
+     "label": "Comorbidities and risk factors",
+     "text": "type 1 diabetes, CAD s/p CABG, s/p TAVR, hypertension, hyperlipidemia, CKD stage 3, obesity, OSA, dementia, depression, right BKA, age 72."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Most significant current or potential problems",
+   "parts": [
+    {
+     "label": "",
+     "text": "1. Hemodynamic instability (cardiogenic shock) with labile MAPs on quad-strength Levophed and vasopressin. Stat.\n2. Hypokalemia with insulin therapy (K 3.6 dropped to 3.4). Within 10 to 15 min.\n3. Persistent hyperglycemia and slow anion gap closure, with risk of hypoglycemia as insulin is titrated. Within 10 to 15 min.\n4. Ongoing lactic acidosis from hypoperfusion (lactate 12.82). Within 10 to 15 min.\n5. Post-arrest brain injury, seizure activity and neuro decline. Before end of case.\n6. RECURRENT CARDIAC ARREST OR LETHAL ARRHYTHMIA (VT, PEA), with limited DNR meaning no compressions or defibrillation. Stat."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Potential complications based on pertinent risk factors",
+   "parts": [
+    {
+     "label": "",
+     "text": "1. Arrhythmia and myocardial ischemia from CAD, prior CABG and TAVR, and electrolyte shifts (rhythm changed to accelerated junctional at 2221). Within 5 min.\n2. Worsening AKI on CKD stage 3: oliguria, fluid overload, possible need for CRRT or SLED (Cr 2.41). Before end of case.\n3. Hypoglycemia or rebound hyperglycemia from type 1 diabetes, insulin drip, dextrose and IV steroids. Within 5 min.\n4. Infection or sepsis (WBC 16.96, femoral CVC, intubation). Before end of case.\n5. Bleeding or clotting on the heparin drip (anti-Xa ranged 0.1 to 1.14). Within 5 min.\n6. Ventilator-associated pneumonia and hypoxemia from OSA, obesity and PEEP 12. Before end of case.\n7. SUDDEN HEMODYNAMIC COLLAPSE AND RE-ARREST FROM UNDERLYING CARDIAC DISEASE. Stat."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Anticipatory actions to prevent issues",
+   "parts": [
+    {
+     "label": "Plan of care",
+     "text": "MAP goal 65 or higher and SBP above 90, titrating vasopressors per protocol. DKA protocol with hourly glucose and insulin titration, potassium every 4 hours with replacement riders. Lactate every 2 hours. Hourly intake and output. No fluid boluses because he was oliguric and retaining fluid."
+    },
+    {
+     "label": "Room set-up, equipment and supplies",
+     "text": "next vasopressor bags requested and ready at the bedside before the running bag emptied. Dedicated central line lumens (vasopressors in one lumen, potassium in another). Arterial line zeroed and leveled. Suction, bag-valve mask and emergency medications available. Pupillometer, Arctic Sun and Bair Hugger ready for neuro checks and temperature management."
+    },
+    {
+     "label": "Assessment and monitoring",
+     "text": "continuous arterial MAP, continuous telemetry with rhythm strip review, hourly neuro checks with pupil size and NPi, vent settings and alarms, hourly urine output through the temperature-sensing Foley, esophageal and bladder temperatures."
+    },
+    {
+     "label": "Nursing interventions",
+     "text": "change vasopressor bags on the same line to avoid a pause in infusion. Give potassium riders through the central line. VAP bundle with head of bed elevated and oral care. OG tube to low intermittent suction. Restraint checks every 2 hours. Pause sedation for neuro assessment when ordered."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Signs and symptoms if the potential issue occurs",
+   "parts": [
+    {
+     "label": "Hemodynamic collapse",
+     "text": "MAP below 65 or SBP below 90 on the arterial line. MAPs dropped to the 40s and 50s during the two Levophed bag changes on night 1. Other signs are new rhythm changes, rising lactate, falling urine output, and cool or mottled extremities with delayed capillary refill."
+    },
+    {
+     "label": "How I knew",
+     "text": "arterial line trends and alarms, telemetry (sinus changed to accelerated junctional in the 70s at 2221), lab trends, and the hourly glucose and urine output."
+    },
+    {
+     "label": "Electrolyte problems",
+     "text": "K 3.4 on recheck, Mg 1.6, and possible ectopy on the monitor."
+    },
+    {
+     "label": "Neuro changes",
+     "text": "he was sedated and unresponsive, so I relied on the pupillometer. NPi dropped from 3.2/3.1 at 0200 to 2.5/2.8 at 0500. Sporadic jerking movements led to a 24-hour EEG."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Your role in the response",
+   "parts": [
+    {
+     "label": "",
+     "text": "Titrated Levophed about 15 times on night 1 (0.4 to 0.7 mcg/kg/min) to keep MAP at 65 or higher, and weaned it when MAPs reached the 90s and 100s to avoid excess vasoconstriction and limb or gut ischemia. On night 2 I weaned from 0.4 to 0.32 while MAPs stayed above 90, then increased back to 0.4 as MAPs fell.\nHad new vasopressor bags ready and changed them on the same line to keep the infusion going.\nChecked glucose hourly and titrated the insulin drip per the DKA protocol (20, then 30, then 40 units/hr). Glucose fell from 548 to 278 by 0600.\nGave three 20 mEq potassium riders and four 1 g magnesium riders per protocol, and rechecked levels.\nRecognized the rhythm change to accelerated junctional at 2221 and reported it to the ICU physician, who stopped the lidocaine.\nReported the lactate of 6.9 at 2247 to the physician. Amiodarone was stopped around 0500, partly because it ran in D5 and worsened the hyperglycemia.\nPlaced an OG tube (55 cm at the lip) to low intermittent suction, and paused Precedex at 0400 for a neuro assessment.\nNight 2: for an anti-Xa of 1.14, called pharmacy and held the heparin. When the repeat around 0430 was 0.8, restarted at 6.5 units/kg/hr per pharmacy.\nManaged TTM: normothermia at 36°C, then rewarming from 0113 to a goal of 37°C using the Arctic Sun and a Bair Hugger at 43°C. Goal reached at 0600. Gave Tylenol 650 mg by OG every 8 hours to prevent rebound hyperthermia.\nWhen glucose rose to 240 at 0600 on IV methylprednisolone, called the ICU physician, who approved a sliding scale, and gave 4 units of regular insulin.\nIncreased propofol from 10 to 20 for vent dyssynchrony, which stopped once he was synchronous with the vent."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Preparation for action 1a: knowledge, resources, policies, lab parameters and medications",
+   "parts": [
+    {
+     "label": "Knowledge and policies",
+     "text": "DKA protocol: insulin titration, potassium must be at least 3.3 before and during insulin, add dextrose as glucose falls, gap closure criteria, transition to subcutaneous insulin.\nVasopressor titration policy: MAP and SBP goals, quad-strength Levophed concentration, vasopressin at a fixed 0.04 units/min, central line administration.\nHeparin anti-Xa nomogram and pharmacy-to-dose communication (goal range per unit protocol).\nPost-arrest TTM and normothermia protocol: device settings, rewarming rate, dual temperature monitoring, Tylenol to prevent rebound fever, shivering assessment.\nElectrolyte replacement protocol (potassium and magnesium riders).\nLimited DNR scope: what is and is not done during an arrest.\nRestraint policy for ventilated patients."
+    },
+    {
+     "label": "Lab parameters",
+     "text": "glucose (hourly), K 3.3 to 5.0, Mg at least 2.0, phos, anion gap 12 or less for closure, lactate under 2, ABG, anti-Xa, Cr and BUN."
+    },
+    {
+     "label": "Medications and their actions",
+     "text": "Norepinephrine: alpha and beta-1 agonist that raises SVR and MAP.\nVasopressin: V1 vasoconstrictor that spares catecholamines.\nLidocaine and amiodarone: antiarrhythmics; watch for conduction changes.\nRegular insulin drip: lowers glucose, stops ketogenesis and shifts potassium into cells.\nSodium bicarbonate drip: buffers severe acidosis.\nDexmedetomidine and propofol: sedation; watch for hypotension.\nHeparin: anticoagulation.\nMethylprednisolone: raises glucose.\nPiperacillin-tazobactam: broad-spectrum antibiotic.\nAcetaminophen: prevents rebound hyperthermia."
+    },
+    {
+     "label": "Resources",
+     "text": "preceptor, charge nurse, ICU physician, pharmacist, respiratory therapist, neurology and EEG tech."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Preparation for action 1b: equipment and supplies",
+   "parts": [
+    {
+     "label": "",
+     "text": "Spare vasopressor bags from pharmacy, labeled and at the bedside before the current bag empties. Primed tubing and an open pump channel.\nPotassium and magnesium riders, insulin drip, heparin and bicarbonate from the unit medication dispenser or pharmacy.\nPoint-of-care glucose meter and strips, ABG syringes and lab tubes for lactate, electrolytes and anti-Xa.\nPupillometer for neuro checks.\nArctic Sun with pads, esophageal temperature probe, triple-lumen temperature-sensing Foley, and Bair Hugger.\nOG tube, suction canister and tubing for low intermittent suction.\nBag-valve mask, suction and emergency medications at the bedside. Restraints per policy."
+    },
+    {
+     "label": "Prep before use",
+     "text": "call pharmacy early for the next vasopressor bag, prime and label lines, confirm the correct central line lumen, and zero and level the arterial line."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Preparation for action 1c: communication and teamwork (SBAR)",
+   "parts": [
+    {
+     "label": "",
+     "text": "To the ICU physician at 2221, night 1:"
+    },
+    {
+     "label": "S",
+     "text": "This is Hanniel, the RN caring for the 72-year-old male admitted with DKA and cardiogenic shock after cardiac arrest. At 2221 his rhythm changed from sinus to an accelerated junctional rhythm in the 70s."
+    },
+    {
+     "label": "B",
+     "text": "He had VT that progressed to PEA in the ED and two more arrests in the ICU, and he is now a limited DNR. He is on quad-strength Levophed, vasopressin 0.04, lidocaine 2, amiodarone 1, insulin 20 units/hr and a bicarbonate drip. His last K was 3.4 and he is getting potassium riders."
+    },
+    {
+     "label": "A",
+     "text": "His MAP is holding at 65 or higher on current pressors, with no new ectopy. I am concerned about the effect of the antiarrhythmics on his conduction and about his electrolyte shifts."
+    },
+    {
+     "label": "R",
+     "text": "Would you like to stop or adjust the lidocaine or amiodarone, or order any additional labs or a 12-lead ECG?"
+    },
+    {
+     "label": "Outcome",
+     "text": "the physician stopped the lidocaine. Other teamwork: the pharmacist directed the heparin hold and restart, and respiratory therapy helped manage the vent settings."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Evaluation",
+   "parts": [
+    {
+     "label": "Successful",
+     "text": "MAP kept at 65 or higher for most of both nights. Levophed came down from a peak of 0.7 to 0.4, and MAPs were sustained in the 70s at handoff.\nGlucose fell from 548 to 278 on night 1, the anion gap fell from 31 to 15, and lactate fell from 12.82 to 6.9, then 6.09, then 3.55.\nPotassium rose from 3.4 to 4.8, so riders were no longer needed. Magnesium rose from 1.6 to 2.2.\nHeparin: held for an anti-Xa of 1.14, and restarted at 6.5 when the repeat was 0.8.\nTTM: reached 36°C, then rewarmed to the goal of 37°C by 0600.\nPropofol at 20 ended the vent dyssynchrony."
+    },
+    {
+     "label": "Unsuccessful or still in progress",
+     "text": "The rhythm stayed accelerated junctional after the lidocaine was stopped.\nUrine output stayed low: about 100 mL on night 1 and about 206 mL over 12 hours on night 2, with SLED under consideration.\nNeuro status did not improve: unresponsive, no withdrawal or grimace to pain, and no movement at handoff.\nGlucose rose again to 240 on IV steroids and needed sliding scale insulin."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Documentation",
+   "parts": [
+    {
+     "label": "",
+     "text": "Every vasopressor titration with time, dose, MAP and reason.\nAll drips, riders and pushes on the MAR, with insulin rates matched to hourly glucose on the DKA flowsheet.\nElectrolyte replacement and rechecks.\nHeparin hold and restart with anti-Xa values and the pharmacist communication.\nProvider notifications (rhythm change at 2221, lactate at 2247, sliding scale at 0600) with orders received and read back.\nRhythm strip interpretation.\nHourly neuro checks with pupil size and NPi.\nTTM flowsheet: device and patient temperatures from both sites, rewarming start and goal times, shivering assessment.\nRestraint checks every 2 hours and order renewal.\nHourly intake and output.\nOG tube placement and verification (55 cm at the lip).\nLine and drain documentation (femoral CVC, arterial line, PIVs, Foley).\nVent settings and code status (limited DNR)."
+    }
+   ]
+  }
+ ]
+}
