@@ -141,7 +141,7 @@ rep('<b>Orientation to CCRN<small>An ICU Nurse&rsquo;s Bedside Reference</small>
 rep("<small>Orientation to CCRN: An ICU Nurse&rsquo;s Bedside Reference</small>", "<small>An ICU nurse&rsquo;s bedside reference for learning on the unit</small>")
 rep(' &bull; CCRN Prep</p>', '</p>')
 rep(', and CCRN prep puts the examination sections first;', ';')
-rep('opens them for Experienced and CCRN prep. Quick', 'opens them for Experienced. Quick')
+rep('opens them for Experienced and CCRN prep.', 'opens them for Experienced.')   # "Quick hides them." removed in General build 2026-12-16.0554
 rep('content="Orientation to CCRN: An ICU Nurse\'s Bedside Reference as an offline reader', 'content="An ICU nurse\'s bedside reference as an offline reader')
 # 16. Status bar test (Hanniel 12/07): iOS draws a frosted haze over the black-translucent status bar
 #     (WebKit bug 301994). 'default' makes iOS draw its own solid bar (theme-color) instead.
