@@ -1,6 +1,6 @@
 {
  "title": "MyPath Stage 3 critical thinking answers",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "intro": "Critical Thinking Exercise, Integrative Practice: Predictive Judgement. One patient, de-identified (no name, MRN, DOB, room or dates). Times are 24-hour. Night 1 is the first night caring for him; night 2 is the second.",
  "questions": [
   {
@@ -14,6 +14,10 @@
     {
      "label": "Admission data",
      "text": "glucose 555, pH 7.13, PaCO2 28.4, HCO3 11, CO2 12, anion gap 31, lactate 12.82, K 3.6, Na 134, BUN 44, Cr 2.41, WBC 16.96."
+    },
+    {
+     "label": "High-sensitivity troponin I",
+     "text": "2,686 on day 1 (1351), peak of 125,000 on day 2 (0821), and 94,420 on day 3 (1418), showing major myocardial injury from the arrests and shock."
     },
     {
      "label": "Pathophysiology",
@@ -41,7 +45,7 @@
    "parts": [
     {
      "label": "",
-     "text": "1. Arrhythmia and myocardial ischemia from CAD, prior CABG and TAVR, and electrolyte shifts (rhythm changed to accelerated junctional at 2221). Within 5 min.\n2. Worsening AKI on CKD stage 3: oliguria, fluid overload, possible need for CRRT or SLED (Cr 2.41). Before end of case.\n3. Hypoglycemia or rebound hyperglycemia from type 1 diabetes, insulin drip, dextrose and IV steroids. Within 5 min.\n4. Infection or sepsis (WBC 16.96, femoral CVC, intubation). Before end of case.\n5. Bleeding or clotting on the heparin drip (anti-Xa ranged 0.1 to 1.14). Within 5 min.\n6. Ventilator-associated pneumonia and hypoxemia from OSA, obesity and PEEP 12. Before end of case.\n7. SUDDEN HEMODYNAMIC COLLAPSE AND RE-ARREST FROM UNDERLYING CARDIAC DISEASE. Stat."
+     "text": "1. Arrhythmia and myocardial ischemia from CAD, prior CABG and TAVR, and electrolyte shifts (rhythm changed to accelerated junctional at 2221). Within 5 min.\n2. Worsening AKI on CKD stage 3: oliguria, fluid overload, possible need for CRRT or SLED (Cr 2.41). Vancomycin adds to the risk, and its random level rose from 11.9 to 15.5 while output stayed low. Before end of case.\n3. Hypoglycemia or rebound hyperglycemia from type 1 diabetes, insulin drip, dextrose and IV steroids. Within 5 min.\n4. Infection or sepsis (WBC 16.96, femoral CVC, intubation), treated with vancomycin and Zosyn. Before end of case.\n5. Bleeding or clotting on the heparin drip (anti-Xa ranged 0.1 to above 1.5). Within 5 min.\n6. Ventilator-associated pneumonia and hypoxemia from OSA, obesity and PEEP 12. Before end of case.\n7. SUDDEN HEMODYNAMIC COLLAPSE AND RE-ARREST FROM UNDERLYING CARDIAC DISEASE. Stat."
     }
    ]
   },
@@ -95,7 +99,7 @@
    "parts": [
     {
      "label": "",
-     "text": "Titrated Levophed about 15 times on night 1 (0.4 to 0.7 mcg/kg/min) to keep MAP at 65 or higher, and weaned it when MAPs reached the 90s and 100s to avoid excess vasoconstriction and limb or gut ischemia. On night 2 I weaned from 0.4 to 0.32 while MAPs stayed above 90, then increased back to 0.4 as MAPs fell.\nHad new vasopressor bags ready and changed them on the same line to keep the infusion going.\nChecked glucose hourly and titrated the insulin drip per the DKA protocol (20, then 30, then 40 units/hr). Glucose fell from 548 to 278 by 0600.\nGave three 20 mEq potassium riders and four 1 g magnesium riders per protocol, and rechecked levels.\nRecognized the rhythm change to accelerated junctional at 2221 and reported it to the ICU physician, who stopped the lidocaine.\nReported the lactate of 6.9 at 2247 to the physician. Amiodarone was stopped around 0500, partly because it ran in D5 and worsened the hyperglycemia.\nPlaced an OG tube (55 cm at the lip) to low intermittent suction, and paused Precedex at 0400 for a neuro assessment.\nNight 2: for an anti-Xa of 1.14, called pharmacy and held the heparin. When the repeat around 0430 was 0.8, restarted at 6.5 units/kg/hr per pharmacy.\nManaged TTM: normothermia at 36°C, then rewarming from 0113 to a goal of 37°C using the Arctic Sun and a Bair Hugger at 43°C. Goal reached at 0600. Gave Tylenol 650 mg by OG every 8 hours to prevent rebound hyperthermia.\nWhen glucose rose to 240 at 0600 on IV methylprednisolone, called the ICU physician, who approved a sliding scale, and gave 4 units of regular insulin.\nIncreased propofol from 10 to 20 for vent dyssynchrony, which stopped once he was synchronous with the vent."
+     "text": "Titrated Levophed about 15 times on night 1 (0.4 to 0.7 mcg/kg/min) to keep MAP at 65 or higher, and weaned it when MAPs reached the 90s and 100s to avoid excess vasoconstriction and limb or gut ischemia. On night 2 I weaned from 0.4 to 0.32 while MAPs stayed above 90, then increased back to 0.4 as MAPs fell.\nHad new vasopressor bags ready and changed them on the same line to keep the infusion going.\nChecked glucose hourly and titrated the insulin drip per the DKA protocol (20, then 30, then 40 units/hr). Glucose fell from 548 to 278 by 0600.\nGave three 20 mEq potassium riders and four 1 g magnesium riders per protocol, and rechecked levels.\nRecognized the rhythm change to accelerated junctional at 2221 and reported it to the ICU physician, who stopped the lidocaine.\nReported the lactate of 6.9 at 2247 to the physician. Amiodarone was stopped around 0500, partly because it ran in D5 and worsened the hyperglycemia.\nPlaced an OG tube (55 cm at the lip) to low intermittent suction, and paused Precedex at 0400 for a neuro assessment.\nNight 2: after a 2,800-unit IV heparin bolus at 2032, the heparin was held at 2100 per pharmacy. Anti-Xa was above 1.5 at 2203 and 0.79 at 2346, and the drip was restarted at 6.5 units/kg/hr per pharmacy. It was 0.36 at 0747.\nManaged TTM: normothermia at 36°C, then rewarming from 0113 to a goal of 37°C using the Arctic Sun and a Bair Hugger at 43°C. Goal reached at 0600. Gave Tylenol 650 mg by OG every 8 hours to prevent rebound hyperthermia.\nWhen glucose rose to 240 at 0600 on IV hydrocortisone (100 mg IV push at 2155 and 0544), called the ICU physician, who approved a sliding scale, and gave 4 units of regular insulin.\nIncreased propofol from 10 to 20 for vent dyssynchrony, which stopped once he was synchronous with the vent."
     }
    ]
   },
@@ -109,11 +113,11 @@
     },
     {
      "label": "Lab parameters",
-     "text": "glucose (hourly), K 3.3 to 5.0, Mg at least 2.0, phos, anion gap 12 or less for closure, lactate under 2, ABG, anti-Xa, Cr and BUN."
+     "text": "glucose (hourly), K 3.3 to 5.0, Mg at least 2.0, phos, anion gap 12 or less for closure, lactate under 2, ABG, anti-Xa, vancomycin random levels (dosed by pharmacy), troponin trend, Cr and BUN."
     },
     {
      "label": "Medications and their actions",
-     "text": "Norepinephrine: alpha and beta-1 agonist that raises SVR and MAP.\nVasopressin: V1 vasoconstrictor that spares catecholamines.\nLidocaine and amiodarone: antiarrhythmics; watch for conduction changes.\nRegular insulin drip: lowers glucose, stops ketogenesis and shifts potassium into cells.\nSodium bicarbonate drip: buffers severe acidosis.\nDexmedetomidine and propofol: sedation; watch for hypotension.\nHeparin: anticoagulation.\nMethylprednisolone: raises glucose.\nPiperacillin-tazobactam: broad-spectrum antibiotic.\nAcetaminophen: prevents rebound hyperthermia."
+     "text": "Norepinephrine: alpha and beta-1 agonist that raises SVR and MAP.\nVasopressin: V1 vasoconstrictor that spares catecholamines.\nLidocaine and amiodarone: antiarrhythmics; watch for conduction changes.\nRegular insulin drip: lowers glucose, stops ketogenesis and shifts potassium into cells.\nSodium bicarbonate drip: buffers severe acidosis.\nDexmedetomidine and propofol: sedation; watch for hypotension.\nHeparin: anticoagulation.\nHydrocortisone PF 100 mg IV push over 2 minutes every 8 hours: stress-dose steroid for shock; raises glucose.\nPiperacillin-tazobactam (Zosyn) 3.375 g in 50 mL NS at 12.5 mL/hr, a 4-hour extended infusion: broad-spectrum antibiotic.\nVancomycin 1 g in 250 mL NS at 166.7 mL/hr: covers gram-positive organisms including MRSA; can harm the kidneys, so random levels and creatinine are followed.\nAcetaminophen: prevents rebound hyperthermia."
     },
     {
      "label": "Resources",
@@ -171,7 +175,7 @@
    "parts": [
     {
      "label": "Successful",
-     "text": "MAP kept at 65 or higher for most of both nights. Levophed came down from a peak of 0.7 to 0.4, and MAPs were sustained in the 70s at handoff.\nGlucose fell from 548 to 278 on night 1, the anion gap fell from 31 to 15, and lactate fell from 12.82 to 6.9, then 6.09, then 3.55.\nPotassium rose from 3.4 to 4.8, so riders were no longer needed. Magnesium rose from 1.6 to 2.2.\nHeparin: held for an anti-Xa of 1.14, and restarted at 6.5 when the repeat was 0.8.\nTTM: reached 36°C, then rewarmed to the goal of 37°C by 0600.\nPropofol at 20 ended the vent dyssynchrony."
+     "text": "MAP kept at 65 or higher for most of both nights. Levophed came down from a peak of 0.7 to 0.4, and MAPs were sustained in the 70s at handoff.\nGlucose fell from 548 to 278 on night 1, the anion gap fell from 31 to 15, and lactate fell from 12.82 to 6.9, then 6.09, then 3.55.\nTroponin I came down from its peak of 125,000 to 94,420.\nPotassium rose from 3.4 to 4.8, so riders were no longer needed. Magnesium rose from 1.6 to 2.2.\nHeparin: held after the anti-Xa rose above 1.5, restarted at 6.5 when it fell to 0.79, and 0.36 by 0747.\nTTM: reached 36°C, then rewarmed to the goal of 37°C by 0600.\nPropofol at 20 ended the vent dyssynchrony."
     },
     {
      "label": "Unsuccessful or still in progress",
