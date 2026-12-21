@@ -1,8 +1,8 @@
 {
  "title": "Self-evaluation answers",
  "where": "your self-evaluation",
- "as_of": "2026-12-21",
- "intro": "2026 Capital Division Performance Plan, self-evaluation, Overall section. Drafts: edit anything that does not match how your year went.",
+ "as_of": "2026-12-21-2",
+ "intro": "2026 Capital Division Performance Plan and talent profile. Drafts: edit anything that does not match how your year went.",
  "questions": [
   {
    "n": 1,
@@ -12,7 +12,9 @@
      "label": "",
      "text": "Started in the ICU as a new graduate nurse resident in HCA's Critical Care Nurse Residency and completed orientation with my preceptors. I built a structured way to organize my patient care and handoffs, including a personal brain sheet that I refine based on feedback and real shifts. I also created Bedside Ref, a bedside ICU reference app, and with guidance from our clinical educators shared it with my cohort and other nurse residents in the Capital Region. I ask questions early, take feedback well, and focus on safe, consistent care."
     }
-   ]
+   ],
+   "section": "Overall",
+   "section_note": "Self Evaluation, Overall section."
   },
   {
    "n": 2,
@@ -21,6 +23,64 @@
     {
      "label": "",
      "text": "Build confidence and independence managing complex ICU patients on nights, especially titrating drips, managing hemodynamics and recognizing deterioration early. Strengthen my time management and prioritization with higher-acuity assignments. Prepare for and earn my CCRN. Long term, continue my education toward a DNP/PhD and contribute to unit education and evidence-based practice at HCA."
+    }
+   ],
+   "section": "Overall"
+  },
+  {
+   "n": 1,
+   "section": "Values and key behaviors comments",
+   "section_note": "Optional. Notes are only asked for ratings of 1, 2, or 5.",
+   "title": "Colleague comments",
+   "parts": [
+    {
+     "label": "",
+     "text": "Throughout my first year in the ICU residency, I focused on safe, consistent care, asking questions early and acting on feedback from my preceptors. I took initiative by building Bedside Ref, a bedside reference I shared with my cohort with guidance from our clinical educators."
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "section": "Career highlights",
+   "section_note": "Talent profile, Career Plan. Tick the confirmation box at the bottom yourself once you have read it over.",
+   "title": "What do you consider your key strengths?",
+   "parts": [
+    {
+     "label": "",
+     "text": "Twenty years in healthcare before becoming an RN, including Navy service, so I stay calm and organized in high-acuity situations. Strong rhythm interpretation from about six years as a cardiac monitor technician. Vascular access skill and teaching, including ultrasound-guided IV insertion. I build structured tools that support safe care, like my brain sheet and Bedside Ref, a bedside ICU reference app. I ask questions early and act on feedback."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "Career highlights",
+   "title": "What opportunities would be key to your professional development?",
+   "parts": [
+    {
+     "label": "",
+     "text": "Experience with higher-acuity ICU assignments on nights, with support while I build independence. Time to prepare for and earn my CCRN, plus my vascular access certification (VA-BC). Chances to take part in unit education, evidence-based practice, or quality improvement projects, especially around vascular access. Tuition support and mentorship as I work toward a DNP/PhD."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "Career highlights",
+   "title": "List jobs or functions you have held where you have been most successful.",
+   "parts": [
+    {
+     "label": "",
+     "text": "Vascular access educator, training RNs in ultrasound-guided peripheral IV insertion at GW Hospital. Navy service, where I trained corpsmen and medics in vascular access. Cardiac monitor technician for about six years. ICU RN resident in HCA's Critical Care Nurse Residency at Reston Hospital Center."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "Career highlights",
+   "title": "Which jobs or functions have you held that you were most passionate about?",
+   "parts": [
+    {
+     "label": "",
+     "text": "Vascular access and teaching it. Training corpsmen, medics, and nurses to place IVs safely, and seeing them gain confidence, is the work I enjoy most. I am also passionate about critical care, where I can use everything I learned as a monitor technician at the bedside."
     }
    ]
   }

@@ -194,5 +194,6 @@
    ]
   }
  ],
- "where": "MyPath"
+ "where": "MyPath",
+ "copy_all": true
 }

@@ -421,7 +421,8 @@ s = re.sub(r',"In the iPhone app, [^"]*"', '', s)
 #       thinking answers, de-identified; route #/mypath; data mypath_stage3.json.
 #     - Self-evaluation answers (Hanniel 12/21: "Add these responses to Reston Bedside Ref"): the Overall section of
 #       his 2026 performance plan self-evaluation; route #/selfeval; data self_eval.json.
-#     A set whose data file is missing is skipped.
+#     A set whose data file is missing is skipped. Optional data keys: copy_all (show Copy all), and per question
+#     section / section_note (a heading before the first question of each section; numbering restarts per section).
 _here = _os.path.dirname(_os.path.abspath(__file__))
 ANSETS = []   # (key, route, ch, menu label, menu note, file)
 for _k, _r, _c, _lab, _note, _f in [('mp', 'mypath', -15, 'MyPath answers', 'Stage 3 critical thinking, tap to copy', 'mypath_stage3.json'),
@@ -459,10 +460,12 @@ if ANSETS:
     let h = '<h2><span class="h2ttl">' + esc(ttl) + '</span></h2>' +
       (D.intro ? '<p class="rvnote">' + esc(D.intro) + '</p>' : '') +
       '<p class="rvnote">Tap <b>Copy</b>, then paste into the matching box in ' + esc(where) + '. It copies plain text only, exactly as shown here. You can also press and hold to select part of an answer.</p>' +
-      (D.questions.length > 2 ? '<div class="ui mpall">' + cb('all', 'Copy all ' + D.questions.length + ' answers', 'Copy all answers') + '</div>' : '');
+      (D.copy_all ? '<div class="ui mpall">' + cb('all', 'Copy all ' + D.questions.length + ' answers', 'Copy all answers') + '</div>' : '');
+    let sec = '';
     D.questions.forEach((q, i) => {
       const multi = q.parts.length > 1;
-      h += '<section class="mpq" id="mpq' + q.n + '"><div class="mphead"><h3>' + q.n + '. ' + esc(q.title) + '</h3>' + cb(String(i), 'Copy', 'Copy answer ' + q.n) + '</div>';
+      if (q.section && q.section !== sec) { sec = q.section; h += '<h3 class="mpsec">' + esc(sec) + '</h3>' + (q.section_note ? '<p class="rvnote">' + esc(q.section_note) + '</p>' : ''); }
+      h += '<section class="mpq" id="mpq' + (i + 1) + '"><div class="mphead"><h3>' + q.n + '. ' + esc(q.title) + '</h3>' + cb(String(i), 'Copy', 'Copy answer ' + q.n) + '</div>';
       q.parts.forEach((p, j) => {
         h += '<div class="mppart"><div class="mptext">' + (p.label ? '<b>' + esc(p.label) + ':</b>' + (p.text.indexOf('\n') >= 0 ? '\n' : ' ') : '') + esc(p.text) + '</div>' +
           (multi ? '<div class="mpbar ui">' + cb(i + '.' + j, 'Copy part', 'Copy ' + (p.label || 'first part') + ', answer ' + q.n) + '</div>' : '') + '</div>';
@@ -490,7 +493,7 @@ if ANSETS:
     rep('</style>\n<meta name="robots"',
         '.mpall{margin:10px 0 4px}.mpq{border:1px solid currentColor;border-radius:12px;padding:4px 12px 10px;margin:14px 0}'
         '.mphead{display:flex;align-items:center;justify-content:space-between;gap:10px}'
-        '#content.terms .mphead h3{margin:.6em 0 .3em}.mppart{margin:8px 0 0}.mppart+.mppart{border-top:1px dashed currentColor;padding-top:8px}.mpbar{display:flex;justify-content:flex-end;margin-top:6px}'
+        '#content.terms h3.mpsec{margin:1.4em 0 .2em;font-size:1.2em}#content.terms .mphead h3{margin:.6em 0 .3em}.mppart{margin:8px 0 0}.mppart+.mppart{border-top:1px dashed currentColor;padding-top:8px}.mpbar{display:flex;justify-content:flex-end;margin-top:6px}'
         '.mptext{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5;-webkit-user-select:text;user-select:text}'
         '.mpcopy{flex:none;font:inherit;font-size:max(15px,.9em);font-weight:700;min-height:44px;min-width:72px;padding:0 14px;border:1.5px solid currentColor;border-radius:999px;background:transparent;color:inherit;cursor:pointer}'
         '.mpbar .mpcopy{min-height:40px;font-size:max(14px,.82em);font-weight:600;padding:0 12px}'
