@@ -415,23 +415,34 @@ for _o, _n in [('the services that host the app (GitHub Pages, and Cloudflare fo
     s = s.replace(_o, _n)
 # 25. Reston has no iPhone app: drop What's new items about it (General build 2026-12-16.0155 items 3 and 7).
 s = re.sub(r',"In the iPhone app, [^"]*"', '', s)
-# 26. MyPath answers (Hanniel 12/16: "I need to copy and paste the information into MyPath"): his Stage 3 critical
-#     thinking answers, de-identified, on their own page (menu, under Reston policies; route #/mypath). Each answer and
-#     each labeled part has a Copy button that copies plain text only, exactly as shown. Data: mypath_stage3.json.
-_mpp = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'mypath_stage3.json')
-MP = json.load(open(_mpp, encoding='utf-8')) if _os.path.exists(_mpp) else None
-if MP:
+# 26. Copy-and-paste answer pages (personal build only). Each set is its own page in the menu, under Reston policies.
+#     Each answer and each labeled part has a Copy button that copies plain text only, exactly as shown.
+#     - MyPath answers (Hanniel 12/16: "I need to copy and paste the information into MyPath"): his Stage 3 critical
+#       thinking answers, de-identified; route #/mypath; data mypath_stage3.json.
+#     - Self-evaluation answers (Hanniel 12/21: "Add these responses to Reston Bedside Ref"): the Overall section of
+#       his 2026 performance plan self-evaluation; route #/selfeval; data self_eval.json.
+#     A set whose data file is missing is skipped.
+_here = _os.path.dirname(_os.path.abspath(__file__))
+ANSETS = []   # (key, route, ch, menu label, menu note, file)
+for _k, _r, _c, _lab, _note, _f in [('mp', 'mypath', -15, 'MyPath answers', 'Stage 3 critical thinking, tap to copy', 'mypath_stage3.json'),
+                                    ('se', 'selfeval', -16, 'Self-evaluation answers', 'Performance plan, Overall, tap to copy', 'self_eval.json')]:
+    _p = _os.path.join(_here, _f)
+    if _os.path.exists(_p):
+        _d = json.load(open(_p, encoding='utf-8')); _d['page'] = _lab
+        ANSETS.append((_k, _r, _c, _lab, _note, _d))
+MP = {'as_of': max([a[5].get('as_of', '') for a in ANSETS] or [''])} if ANSETS else None   # step 23 reads MP['as_of']
+if ANSETS:
     _ic = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
            '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>')
     _pb = '<span>Reston policies</span><small>All 103: summaries and full text</small></button>'
-    rep(_pb, _pb + '\n    <button data-go="mypath">' + _ic + '<span>MyPath answers</span><small>Stage 3 critical thinking, tap to copy</small></button>')
-    rep("    if (h === 'policies') return { ch: -14 };", "    if (h === 'policies') return { ch: -14 };\n    if (h === 'mypath') return { ch: -15 };")
-    rep("    if (r.ch === -14) { renderPolicies(); updateBack(); return; }", "    if (r.ch === -14) { renderPolicies(); updateBack(); return; }\n    if (r.ch === -15) { renderMyPath(); updateBack(); return; }")
-    rep("g.dataset.go === 'policies' || g.dataset.go === 'mock'", "g.dataset.go === 'policies' || g.dataset.go === 'mypath' || g.dataset.go === 'mock'")
+    rep(_pb, _pb + ''.join('\n    <button data-go="' + r + '">' + _ic + '<span>' + lab + '</span><small>' + note + '</small></button>' for k, r, c, lab, note, d in ANSETS))
+    rep("    if (h === 'policies') return { ch: -14 };", "    if (h === 'policies') return { ch: -14 };" + ''.join("\n    if (h === '%s') return { ch: %d };" % (r, c) for k, r, c, lab, note, d in ANSETS))
+    rep("    if (r.ch === -14) { renderPolicies(); updateBack(); return; }", "    if (r.ch === -14) { renderPolicies(); updateBack(); return; }" + ''.join("\n    if (r.ch === %d) { renderAnswers('%s'); updateBack(); return; }" % (c, k) for k, r, c, lab, note, d in ANSETS))
+    rep("g.dataset.go === 'policies' || g.dataset.go === 'mock'", "g.dataset.go === 'policies' || " + ''.join("g.dataset.go === '%s' || " % r for k, r, c, lab, note, d in ANSETS) + "g.dataset.go === 'mock'")
     MJS = r"""
-  // ---------- MyPath answers (personal build only; added by personal_build.py step 26) ----------
-  let MPD = null;
-  function mpData() { if (!MPD) { const el = document.getElementById('mpdata'); MPD = el ? JSON.parse(el.textContent) : { questions: [] }; } return MPD; }
+  // ---------- Copy-and-paste answer pages (personal build only; added by personal_build.py step 26) ----------
+  let ANS = null;
+  function ansData(k) { if (!ANS) { const el = document.getElementById('ansdata'); ANS = el ? JSON.parse(el.textContent) : {}; } return ANS[k] || { questions: [] }; }
   const mpPart = (p) => p.label ? (p.text.indexOf('\n') >= 0 ? p.label + ':\n' + p.text : p.label + ': ' + p.text) : p.text;
   const mpAnswer = (q) => q.parts.map(mpPart).join('\n\n');
   function mpCopyText(t) {
@@ -440,14 +451,15 @@ if MP:
     if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t).then(() => true, () => fb());
     return Promise.resolve(fb());
   }
-  function renderMyPath() {
+  function renderAnswers(set) {
     cur = -1;
-    $('#bartitle').textContent = 'MyPath answers'; document.title = 'MyPath answers | Reston Bedside Ref';
-    const D = mpData(), cb = (k, lab, aria) => '<button class="mpcopy" type="button" data-mp="' + k + '" aria-label="' + esc(aria) + '">' + lab + '</button>';
-    let h = '<h2><span class="h2ttl">MyPath answers</span></h2>' +
-      '<p class="rvnote">' + esc(D.intro || '') + '</p>' +
-      '<p class="rvnote">Tap <b>Copy</b>, then paste into the matching MyPath box. It copies plain text only, exactly as shown here. You can also press and hold to select part of an answer.</p>' +
-      '<div class="ui mpall">' + cb('all', 'Copy all 11 answers', 'Copy all answers') + '</div>';
+    const D = ansData(set), ttl = D.page || 'Answers', where = D.where || 'the form';
+    $('#bartitle').textContent = ttl; document.title = ttl + ' | Reston Bedside Ref';
+    const cb = (k, lab, aria) => '<button class="mpcopy" type="button" data-set="' + set + '" data-mp="' + k + '" aria-label="' + esc(aria) + '">' + lab + '</button>';
+    let h = '<h2><span class="h2ttl">' + esc(ttl) + '</span></h2>' +
+      (D.intro ? '<p class="rvnote">' + esc(D.intro) + '</p>' : '') +
+      '<p class="rvnote">Tap <b>Copy</b>, then paste into the matching box in ' + esc(where) + '. It copies plain text only, exactly as shown here. You can also press and hold to select part of an answer.</p>' +
+      (D.questions.length > 2 ? '<div class="ui mpall">' + cb('all', 'Copy all ' + D.questions.length + ' answers', 'Copy all answers') + '</div>' : '');
     D.questions.forEach((q, i) => {
       const multi = q.parts.length > 1;
       h += '<section class="mpq" id="mpq' + q.n + '"><div class="mphead"><h3>' + q.n + '. ' + esc(q.title) + '</h3>' + cb(String(i), 'Copy', 'Copy answer ' + q.n) + '</div>';
@@ -462,14 +474,14 @@ if MP:
   }
   document.addEventListener('click', (e) => {
     const b = e.target.closest && e.target.closest('.mpcopy'); if (!b) return;
-    const D = mpData(), k = b.dataset.mp; let t = '';
+    const D = ansData(b.dataset.set), k = b.dataset.mp; let t = '';
     if (k === 'all') t = D.questions.map((q) => q.n + '. ' + q.title + '\n' + mpAnswer(q)).join('\n\n');
     else if (k.indexOf('.') > 0) { const [i, j] = k.split('.').map(Number); t = mpPart(D.questions[i].parts[j]); }
     else t = mpAnswer(D.questions[+k]);
     mpCopyText(t).then((ok) => {
       document.querySelectorAll('.mpcopy.done').forEach((x) => { x.classList.remove('done'); x.textContent = x.dataset.lab; });
       if (!b.dataset.lab) b.dataset.lab = b.textContent;
-      if (ok) { b.classList.add('done'); b.textContent = 'Copied'; toast('Copied. Paste it into MyPath.'); setTimeout(() => { b.classList.remove('done'); b.textContent = b.dataset.lab; }, 2500); }
+      if (ok) { b.classList.add('done'); b.textContent = 'Copied'; toast('Copied. Paste it into ' + (D.where || 'the form') + '.'); setTimeout(() => { b.classList.remove('done'); b.textContent = b.dataset.lab; }, 2500); }
       else toast('Could not copy. Press and hold the text to select it instead.');
     });
   });
@@ -484,8 +496,8 @@ if MP:
         '.mpbar .mpcopy{min-height:40px;font-size:max(14px,.82em);font-weight:600;padding:0 12px}'
         '.mpcopy.done{background:var(--fg);color:var(--bg)}</style>\n<meta name="robots"')
     _i = s.rfind('<script>')
-    s = s[:_i] + '<script id="mpdata" type="application/json">' + json.dumps(MP, ensure_ascii=False).replace('</', '<\\/') + '</script>\n' + s[_i:]
-    print('mypath answers', len(MP['questions']))
+    s = s[:_i] + '<script id="ansdata" type="application/json">' + json.dumps({a[0]: a[5] for a in ANSETS}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n' + s[_i:]
+    print('answer pages', [(a[1], len(a[5]['questions'])) for a in ANSETS])
 # 20. Policy counts come from the data (they read "103" before the 12/13 batch).
 NPOL = str(len(D['policies']))
 for a in ('All 103: summaries and full text', 'All 103, searchable', '103 of them in one searchable place', 'All 103 policies are also on', 'All 103 Reston Hospital Center policies'):
@@ -493,7 +505,7 @@ for a in ('All 103: summaries and full text', 'All 103, searchable', '103 of the
 open(out, 'w', encoding='utf-8').write(s)
 # 23. Reston-only data changes (new policies) must reach installed copies too: the cache version carries the
 #     Reston data date, so a rebuild with new policies on the same public build still updates phones.
-#     The MyPath answers date counts too (step 26): the later of the two dates is used.
+#     The answer pages' dates count too (step 26): the latest date is used.
 swp = os.path.join(os.path.dirname(os.path.abspath(out)), 'sw.js')
 if os.path.exists(swp):
     import re as _re
