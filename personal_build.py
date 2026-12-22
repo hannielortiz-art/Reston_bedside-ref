@@ -421,12 +421,15 @@ s = re.sub(r',"In the iPhone app, [^"]*"', '', s)
 #       thinking answers, de-identified; route #/mypath; data mypath_stage3.json.
 #     - Self-evaluation answers (Hanniel 12/21: "Add these responses to Reston Bedside Ref"): the Overall section of
 #       his 2026 performance plan self-evaluation; route #/selfeval; data self_eval.json.
-#     A set whose data file is missing is skipped. Optional data keys: copy_all (show Copy all), and per question
+#     - End of shift note (Hanniel 12/22, temporary: he types it into Expanse at work, then asks for it to be removed;
+#       already de-identified, add nothing); route #/eosnote; data end_of_shift_note.json. Remove = delete the file.
+#     A set whose data file is missing is skipped. Optional data keys: copy_all (show Copy all), numbered (false hides 1., 2.), and per question
 #     section / section_note (a heading before the first question of each section; numbering restarts per section).
 _here = _os.path.dirname(_os.path.abspath(__file__))
 ANSETS = []   # (key, route, ch, menu label, menu note, file)
 for _k, _r, _c, _lab, _note, _f in [('mp', 'mypath', -15, 'MyPath answers', 'Stage 3 critical thinking, tap to copy', 'mypath_stage3.json'),
-                                    ('se', 'selfeval', -16, 'Self-evaluation answers', 'Performance plan, Overall, tap to copy', 'self_eval.json')]:
+                                    ('se', 'selfeval', -16, 'Self-evaluation answers', 'Performance plan, Overall, tap to copy', 'self_eval.json'),
+                                    ('eos', 'eosnote', -17, 'End of shift note', 'Temporary, tap to copy', 'end_of_shift_note.json')]:
     _p = _os.path.join(_here, _f)
     if _os.path.exists(_p):
         _d = json.load(open(_p, encoding='utf-8')); _d['page'] = _lab
@@ -460,12 +463,12 @@ if ANSETS:
     let h = '<h2><span class="h2ttl">' + esc(ttl) + '</span></h2>' +
       (D.intro ? '<p class="rvnote">' + esc(D.intro) + '</p>' : '') +
       '<p class="rvnote">Tap <b>Copy</b>, then paste into the matching box in ' + esc(where) + '. It copies plain text only, exactly as shown here. You can also press and hold to select part of an answer.</p>' +
-      (D.copy_all ? '<div class="ui mpall">' + cb('all', 'Copy all ' + D.questions.length + ' answers', 'Copy all answers') + '</div>' : '');
+      (D.copy_all ? '<div class="ui mpall">' + cb('all', D.all_label || 'Copy all ' + D.questions.length + ' answers', D.all_label || 'Copy all answers') + '</div>' : '');
     let sec = '';
     D.questions.forEach((q, i) => {
       const multi = q.parts.length > 1;
       if (q.section && q.section !== sec) { sec = q.section; h += '<h3 class="mpsec">' + esc(sec) + '</h3>' + (q.section_note ? '<p class="rvnote">' + esc(q.section_note) + '</p>' : ''); }
-      h += '<section class="mpq" id="mpq' + (i + 1) + '"><div class="mphead"><h3>' + q.n + '. ' + esc(q.title) + '</h3>' + cb(String(i), 'Copy', 'Copy answer ' + q.n) + '</div>';
+      h += '<section class="mpq" id="mpq' + (i + 1) + '"><div class="mphead"><h3>' + (D.numbered === false ? '' : q.n + '. ') + esc(q.title) + '</h3>' + cb(String(i), 'Copy', 'Copy answer ' + q.n) + '</div>';
       q.parts.forEach((p, j) => {
         h += '<div class="mppart"><div class="mptext">' + (p.label ? '<b>' + esc(p.label) + ':</b>' + (p.text.indexOf('\n') >= 0 ? '\n' : ' ') : '') + esc(p.text) + '</div>' +
           (multi ? '<div class="mpbar ui">' + cb(i + '.' + j, 'Copy part', 'Copy ' + (p.label || 'first part') + ', answer ' + q.n) + '</div>' : '') + '</div>';
@@ -478,7 +481,7 @@ if ANSETS:
   document.addEventListener('click', (e) => {
     const b = e.target.closest && e.target.closest('.mpcopy'); if (!b) return;
     const D = ansData(b.dataset.set), k = b.dataset.mp; let t = '';
-    if (k === 'all') t = D.questions.map((q) => q.n + '. ' + q.title + '\n' + mpAnswer(q)).join('\n\n');
+    if (k === 'all') t = D.questions.map((q) => (D.numbered === false ? q.title + ':' : q.n + '. ' + q.title) + '\n' + mpAnswer(q)).join('\n\n');
     else if (k.indexOf('.') > 0) { const [i, j] = k.split('.').map(Number); t = mpPart(D.questions[i].parts[j]); }
     else t = mpAnswer(D.questions[+k]);
     mpCopyText(t).then((ok) => {
