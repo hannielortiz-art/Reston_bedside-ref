@@ -1,0 +1,189 @@
+{
+ "title": "End of shift note",
+ "where": "Expanse",
+ "as_of": "2026-12-22-6",
+ "copy_all": false,
+ "numbered": false,
+ "all_label": "Copy the whole note",
+ "intro": "Temporary page with two notes. Type or paste each section into Expanse, then ask for this page to be removed.",
+ "questions": [
+  {
+   "title": "Opening",
+   "section": "End of shift note, cath lab patient",
+   "parts": [
+    {
+     "label": "",
+     "text": "Received bedside report from ________, cath lab RN, and assumed care of patient. Sedation and narcotic infusions verified at bedside with the cath lab RN, including drug, concentration, rate, and volume remaining. I-TRACE completed on all lines and tubes."
+    }
+   ],
+   "n": 1
+  },
+  {
+   "n": 2,
+   "title": "Arrival",
+   "parts": [
+    {
+     "label": "",
+     "text": "Patient arrived in the ICU from the cath lab at 20:42. Per family, he became lethargic during a meal at home, was eased to the floor, and family started CPR. EMS intubated him in the field and placed an IO in the left proximal tibia. In the cath lab he had balloon angioplasty of the existing stents from a prior PCI, per report, and an OG tube was placed."
+    }
+   ],
+   "section": "End of shift note, cath lab patient"
+  },
+  {
+   "n": 3,
+   "title": "History",
+   "parts": [
+    {
+     "label": "",
+     "text": "Admission history provided at bedside by family. CAD with stents to the LAD, LCX and RCA. 50% stenosis of both carotid arteries. Right hemispheric ischemic stroke, with left-sided weakness before this admission. Left subclavian permanent pacemaker."
+    }
+   ],
+   "section": "End of shift note, cath lab patient"
+  },
+  {
+   "n": 4,
+   "title": "On arrival",
+   "parts": [
+    {
+     "label": "",
+     "text": "On propofol and norepinephrine, vent in PRVC (see chart), and hemodynamically unstable. AFib on telemetry with no paced beats at first. IO in the left proximal tibia still in place. A large amount of food debris was suctioned from the oropharynx. OG tube placement verified by x-ray, then put to low intermittent suction. Neuro: Not alert or oriented. Spontaneous movement mostly in the lower extremities. No withdrawal to pain in the upper extremities and no response to sound. Cough and gag weak. Pupils reactive but sluggish. Gaze deviated to the left. Head CT done earlier, unremarkable per report. Right femoral access site: Dressing clean, dry and intact, with no bleeding, swelling or hematoma. Pedal pulses Doppler only and weak on both sides. Both feet pale, cool and cyanotic. Flat until 22:30 per the cath lab RN."
+    }
+   ],
+   "section": "End of shift note, cath lab patient"
+  },
+  {
+   "n": 5,
+   "title": "Shift events",
+   "parts": [
+    {
+     "label": "",
+     "text": "21:00: Propofol held for SAT and SBT.\nAbout 22:00: Intensivist notified of the lower-extremity findings.\n22:05: Arctic Sun normothermia started, goal 36 °C.\n22:28: SAT and SBT failed due to vent dyssynchrony with SpO2 in the low 80s. Propofol restarted, and the propofol block began.\n23:15: Norepinephrine block began.\n00:08: Critical troponin 84,921. 00:15: Critical lactate 7.1. Both reported to the intensivist and acknowledged.\nAbout 01:00: Fentanyl started for vent synchrony.\n01:26: Temperature 34.8 to 34.9 °C, so a Bair Hugger was added. Temperature stayed below 35.6 °C. Intensivist aware.\nVasopressin started for refractory hypotension, then an epinephrine IV push (see MAR).\n02:20: Epinephrine drip started. A second epinephrine push was given later (see MAR).\n03:00: Intensivist placed a left IJ triple-lumen central line, confirmed by bedside chest x-ray. During placement, MAPs fell to the 30s and 40s on maximum pressors. Sodium bicarbonate 4 amps and LR 1.5 L given (see MAR). MAPs then rose above goal, and pressors were titrated down.\n03:15: Second norepinephrine block began.\n04:00: Critical fibrinogen 75, reported to the intensivist. Cryo 1 unit and FFP 2 units given, with no transfusion reaction. Sodium bicarbonate infusion started afterward. MAPs improved only briefly.\nAbout 04:00: Code status changed from full code to limited DNR (no compressions or defibrillation, medications continued) after the intensivist spoke with the family decision maker.\nAbout 04:00 to 05:00: MAPs fell back to the 30s and 40s despite maximum support. RN updated the family. Family at bedside.\nBecame asystolic. At the family's request, a magnet was placed over the device, since it was unclear whether it was a pacemaker only or also an ICD.\nPronounced by the day-shift intensivist (time of death, see chart). All tubes, lines and IVs were left in place."
+    }
+   ],
+   "section": "End of shift note, cath lab patient"
+  },
+  {
+   "n": 6,
+   "title": "Throughout the shift",
+   "parts": [
+    {
+     "label": "",
+     "text": "I-TRACE completed with each line access. Hygiene and routine care every 4 hours. Two bowel movements (see flowsheet). OG tube drained undigested food. In-line suction returned pink-tinged secretions."
+    }
+   ],
+   "section": "End of shift note, cath lab patient"
+  },
+  {
+   "n": 7,
+   "title": "Block charting",
+   "parts": [
+    {
+     "label": "",
+     "text": "Block charting was started because of hemodynamic instability that needed frequent, rapid vasoactive and sedation titrations, with the RN at the bedside giving continuous critical care. Titrations are in the MAR. Propofol: 22:28 to 00:50, 10 to a max of 25, ending at 10 mcg/kg/min. Goal: vent synchrony. Norepinephrine: 23:15 to 03:15, 0.1 to a max of 1.0, ending at 1.0. Then 03:15 to 07:15, max 1.4, ending at 1.2 mcg/kg/min. Goal: MAP 65 to 70. Epinephrine: 02:20 to 06:20, 0.04 to a max of 1.2, ending at 1.2 mcg/kg/min. Goal: MAP 65 to 70."
+    }
+   ],
+   "section": "End of shift note, cath lab patient"
+  },
+  {
+   "n": 8,
+   "title": "Handoff",
+   "parts": [
+    {
+     "label": "",
+     "text": "Bedside shift report given to ________, RN, at 07:30. Post-mortem care handed off."
+    }
+   ],
+   "section": "End of shift note, cath lab patient"
+  },
+  {
+   "title": "Opening",
+   "section": "End of shift note, trauma ICU patient",
+   "parts": [
+    {
+     "label": "",
+     "text": "Received bedside shift report from ________, RN, and assumed care of patient. Sedation and narcotic infusions verified at bedside with the off-going RN, including drug, concentration, rate, and volume remaining. I-TRACE completed on all lines and tubes."
+    }
+   ],
+   "n": 9
+  },
+  {
+   "title": "History",
+   "section": "End of shift note, trauma ICU patient",
+   "parts": [
+    {
+     "label": "",
+     "text": "Patient admitted with abdominal pain and hypotension. CT of the abdomen showed fluid, and he went for a colectomy. Now post-op day 2, abdomen left open with a wound vac."
+    }
+   ],
+   "n": 10
+  },
+  {
+   "title": "On initial assessment",
+   "section": "End of shift note, trauma ICU patient",
+   "parts": [
+    {
+     "label": "",
+     "text": "Intubated and sedated. Vent settings, see flowsheet. Drips: Propofol at 20 mcg/kg/min. Fentanyl at 50 mcg/h. Quad-strength norepinephrine at 0.4 mcg/kg/min. Sodium bicarbonate infusion at 110 mL/h. Lines and tubes: 18 gauge right AC, 20 gauge left AC, 20 gauge left wrist. Right IJ triple-lumen central line. Right radial arterial line. NG tube in the right naris to low intermittent suction. Indwelling Foley catheter. Neuro: Responds to sound and follows commands. Squeezes hands and moves all four extremities on command. Circulation: Pulses palpable, 2+ in all four extremities. Skin: Within normal limits and intact, other than the surgical site. Wound vac dressing over the midline umbilical incision intact, no signs of skin breakdown. Safety: Soft restraints to bilateral upper extremities to prevent removal of the ETT and lines, per order, assessed every 2 hours (see flowsheet)."
+    }
+   ],
+   "n": 11
+  },
+  {
+   "title": "Shift events",
+   "section": "End of shift note, trauma ICU patient",
+   "parts": [
+    {
+     "label": "",
+     "text": "20:13: Critical lactate 6.49, reported to the trauma nurse practitioner and acknowledged. No new orders. Otherwise no significant events. MAPs maintained at goal of 65 to 70."
+    }
+   ],
+   "n": 12
+  },
+  {
+   "title": "Output",
+   "section": "End of shift note, trauma ICU patient",
+   "parts": [
+    {
+     "label": "",
+     "text": "Foley draining an average of about 240 mL per hour (see flowsheet). At end of shift, about 250 mL orange-yellow drainage from the wound vac and 300 mL green-brown from the NG tube."
+    }
+   ],
+   "n": 13
+  },
+  {
+   "title": "Throughout the shift",
+   "section": "End of shift note, trauma ICU patient",
+   "parts": [
+    {
+     "label": "",
+     "text": "I-TRACE completed with each line access. Routine care every 4 hours. Hygiene care provided once this shift."
+    }
+   ],
+   "n": 14
+  },
+  {
+   "title": "Family",
+   "section": "End of shift note, trauma ICU patient",
+   "parts": [
+    {
+     "label": "",
+     "text": "Family called throughout the shift and were updated on the patient's status and condition. Informed that he is the first surgical case at 07:30 for abdominal closure. Family requested that Dr. ________ be present during the surgery. Surgeon made aware of the request in the morning."
+    }
+   ],
+   "n": 15
+  },
+  {
+   "title": "Handoff",
+   "section": "End of shift note, trauma ICU patient",
+   "parts": [
+    {
+     "label": "",
+     "text": "Bedside shift report given to ________, RN, at 07:15. Sedation and narcotic infusions verified at bedside with the oncoming day-shift RN, including drug, concentration, rate, and volume remaining."
+    }
+   ],
+   "n": 16
+  }
+ ],
+ "copy_section": true,
+ "section_label": "Copy this whole note"
+}
