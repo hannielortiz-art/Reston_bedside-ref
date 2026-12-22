@@ -423,7 +423,7 @@ s = re.sub(r',"In the iPhone app, [^"]*"', '', s)
 #       his 2026 performance plan self-evaluation; route #/selfeval; data self_eval.json.
 #     - End of shift note (Hanniel 12/22, temporary: he types it into Expanse at work, then asks for it to be removed;
 #       already de-identified, add nothing); route #/eosnote; data end_of_shift_note.json. Remove = delete the file.
-#     A set whose data file is missing is skipped. Optional data keys: copy_all (show Copy all), numbered (false hides 1., 2.), and per question
+#     A set whose data file is missing is skipped. Optional data keys: copy_all (show Copy all), numbered (false hides 1., 2.), copy_section + section_label (a copy button under each section heading), and per question
 #     section / section_note (a heading before the first question of each section; numbering restarts per section).
 _here = _os.path.dirname(_os.path.abspath(__file__))
 ANSETS = []   # (key, route, ch, menu label, menu note, file)
@@ -467,7 +467,7 @@ if ANSETS:
     let sec = '';
     D.questions.forEach((q, i) => {
       const multi = q.parts.length > 1;
-      if (q.section && q.section !== sec) { sec = q.section; h += '<h3 class="mpsec">' + esc(sec) + '</h3>' + (q.section_note ? '<p class="rvnote">' + esc(q.section_note) + '</p>' : ''); }
+      if (q.section && q.section !== sec) { sec = q.section; h += '<h3 class="mpsec">' + esc(sec) + '</h3>' + (q.section_note ? '<p class="rvnote">' + esc(q.section_note) + '</p>' : '') + (D.copy_section ? '<div class="ui mpall">' + cb('sec:' + i, D.section_label || 'Copy this section', (D.section_label || 'Copy this section') + ': ' + sec) + '</div>' : ''); }
       h += '<section class="mpq" id="mpq' + (i + 1) + '"><div class="mphead"><h3>' + (D.numbered === false ? '' : q.n + '. ') + esc(q.title) + '</h3>' + cb(String(i), 'Copy', 'Copy answer ' + q.n) + '</div>';
       q.parts.forEach((p, j) => {
         h += '<div class="mppart"><div class="mptext">' + (p.label ? '<b>' + esc(p.label) + ':</b>' + (p.text.indexOf('\n') >= 0 ? '\n' : ' ') : '') + esc(p.text) + '</div>' +
@@ -481,7 +481,8 @@ if ANSETS:
   document.addEventListener('click', (e) => {
     const b = e.target.closest && e.target.closest('.mpcopy'); if (!b) return;
     const D = ansData(b.dataset.set), k = b.dataset.mp; let t = '';
-    if (k === 'all') t = D.questions.map((q) => (D.numbered === false ? q.title + ':' : q.n + '. ' + q.title) + '\n' + mpAnswer(q)).join('\n\n');
+    if (k.indexOf('sec:') === 0) { const s0 = D.questions[+k.slice(4)].section; t = D.questions.filter((q) => q.section === s0).map((q) => (D.numbered === false ? q.title + ':' : q.n + '. ' + q.title) + '\n' + mpAnswer(q)).join('\n\n'); }
+    else if (k === 'all') t = D.questions.map((q) => (D.numbered === false ? q.title + ':' : q.n + '. ' + q.title) + '\n' + mpAnswer(q)).join('\n\n');
     else if (k.indexOf('.') > 0) { const [i, j] = k.split('.').map(Number); t = mpPart(D.questions[i].parts[j]); }
     else t = mpAnswer(D.questions[+k]);
     mpCopyText(t).then((ok) => {
