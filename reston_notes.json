@@ -3,6 +3,7 @@
   "after": "rpiv",
   "items": [
    "Pain Management Policy: reassess pain with an epidural or intrathecal infusion every hour for 24 hours, then every 4 hours. This is the pain check only; follow the order for sedation, breathing, sensory level, and motor checks.",
+   "Urinary Catheter Protocol: an epidural infusion is on its list of reasons to keep a urinary catheter in.",
    "I-TRACE policy: label epidural tubing, and trace it before and after care.",
    "Heparin Infusion policy: it lists an epidural in place as a reason not to run the infusion. Call the provider and pharmacy before you start one.",
    "<strong>Not in the app:</strong> a Reston epidural policy or order set. Ask who manages the epidural at night and which handout patients get."
@@ -18,15 +19,20 @@
  },
  "x27-14": {
   "items": [
-   "Urinary Catheter Protocol: bladder irrigation for gross hematuria is an accepted reason for a catheter. Trace the irrigation tubing (I-TRACE) to the right port, do perineal care every shift, and secure the catheter with a StatLock or leg strap.",
-   "<strong>Not in the app:</strong> Reston set-up steps for continuous irrigation. Ask where the irrigation set and the 3 L bags are kept, and who may irrigate by hand."
+   "<strong>What Reston policy covers.</strong> Of the 132 Reston policies in this app, only the Urinary Catheter Protocol mentions continuous bladder irrigation. It covers catheter care, not how to run the irrigation.",
+   "<strong>Trace it.</strong> While irrigation is infusing, you must do I-TRACE on the irrigation tubing to verify the correct tubing in the correct port.",
+   "<strong>Reason for the catheter.</strong> Irrigation for gross hematuria is an accepted reason to place and to keep one. Assess the need every shift, and document the reason every day. An external collection system (PureWick) is not for a patient with gross hematuria.",
+   "<strong>Every shift and as needed:</strong> urine output, color and concentration, patency of the catheter and drainage system, securement, the meatus, and the position of the bag and tubing. Record intake and output.",
+   "<strong>Drainage bag:</strong> empty it when two-thirds full, before transport, or sooner to keep it flowing. Keep the system closed.",
+   "<strong>Blocked flow:</strong> the protocol lists obstructed urine flow as a reason to change the catheter. It says nothing about clots or hand irrigation. After urologic surgery or bladder injury, call the provider before you change it. (Working practice.)",
+   "<strong>Removal:</strong> after recent urologic or pelvic surgery, or a bladder injury, taking the catheter out needs its own physician order.",
+   "<strong>Not in any Reston policy here:</strong> the solution, bag size, and rate; where the supplies are kept; who may irrigate by hand; how to subtract the irrigant from the output; and when to stop. Use the order and the steps above, and ask your unit."
   ]
  },
  "xPRO-5": {
   "items": [
    "VigiLanz: the Assessment/Reassessment Policy has the primary nurse enter a report for an adverse drug reaction, and the Behavioral Emergency Response Policy has one entered after a behavioral emergency, with the debriefing form.",
-   "Critical Tests and Values policy: an occurrence report is completed when the fail-safe plan is used.",
-   "<strong>Not in the app:</strong> the steps for opening and filing a report. Ask your preceptor to show you once, then write the steps in My unit."
+   "Critical Tests and Values policy: an occurrence report is completed when the fail-safe plan is used."
   ]
  },
  "x41-5": {
@@ -38,8 +44,7 @@
  },
  "x11-msg": {
   "items": [
-   "Reston policies name iMobile for reaching physicians. Codes go to *99999, never to a message.",
-   "<strong>Not in the app:</strong> a Reston rule on what may be sent by email or text, or whether texted orders are allowed. Ask before you send patient information."
+   "Reston policies name iMobile for reaching physicians. Codes go to *99999, never to a message."
   ]
  }
 }

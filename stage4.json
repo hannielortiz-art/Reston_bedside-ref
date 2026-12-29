@@ -1,6 +1,6 @@
 {
  "title": "Stage 4 study map",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-29-2",
  "intro": "Where this app covers 30 items on the MyPath Consolidated Stage 4 form. Tap a section to open it. “Policy” means that one of the sections has a Reston policy box. Tick an item when you have reviewed it; ticks are saved on this device only and are not a sign-off.",
  "groups": [
   {
@@ -486,8 +486,6 @@
   "Transcutaneous pacing: after capture, do we add 10 mA or set the output about 10% above threshold? Two Reston policies differ (33.5).",
   "Epidural: which policy and order set do we use, who manages the epidural at night, and which handout do patients get?",
   "Prone therapy: which checklist do we use, how many people turn the patient, and who holds the head?",
-  "Continuous bladder irrigation: where are the irrigation set and the 3 L bags, and who may irrigate by hand?",
-  "Safety reports: where do I open VigiLanz, and which form or category do I pick? No policy in this app shows the steps.",
-  "Messaging: what may we send in iMobile, and are texted orders allowed?"
+  "Continuous bladder irrigation: where are the irrigation set and the 3 L bags kept, and may nurses irrigate by hand? No Reston policy in this app says (27.14)."
  ]
 }
