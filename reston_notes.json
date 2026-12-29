@@ -46,5 +46,15 @@
   "items": [
    "Reston policies name iMobile for reaching physicians. Codes go to *99999, never to a message."
   ]
+ },
+ "x32-4": {
+  "items": [
+   "<strong>Where Reston’s own doses are.</strong> The IV Medication Administration Guide for Adults (MM-3502) gives common doses and says which units may give each drug by IV push. This app has only its list of drugs, so open the guide in PolicyStat for the dose.",
+   "<strong>What that list shows.</strong> IV push: fentanyl, ketamine, lorazepam, and midazolam. Propofol is listed as an infusion only. Diazepam and dexmedetomidine are listed with no route. Hydromorphone, morphine, remifentanil, and ketorolac are not on the list.",
+   "<strong>Before you push propofol,</strong> check the guide and its IV Medication Restriction List (Addendum A), and ask your preceptor whether nurses may do it here.",
+   "ABCDEF Bundle policy: treat pain first. It encourages opioid boluses before going up on propofol or dexmedetomidine, and it avoids benzodiazepines when possible.",
+   "Pain Management Policy: reassess about 30 minutes after an IV dose, and do not give 2 opioids at the same time unless one is a scheduled long-acting opioid.",
+   "<strong>Not in the app:</strong> the ICU sedation and analgesia order set. Ask which bolus doses, repeat times, and hourly limits it uses."
+  ]
  }
 }
