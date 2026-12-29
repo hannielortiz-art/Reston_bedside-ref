@@ -1,0 +1,493 @@
+{
+ "title": "Stage 4 study map",
+ "as_of": "2026-12-29",
+ "intro": "Where this app covers 30 items on the MyPath Consolidated Stage 4 form. Tap a section to open it. “Policy” means that one of the sections has a Reston policy box. Tick an item when you have reviewed it; ticks are saved on this device only and are not a sign-off.",
+ "groups": [
+  {
+   "h": "Hands-on skills",
+   "items": [
+    {
+     "t": "AED / defibrillator",
+     "links": [
+      [
+       "33.3",
+       "x41-3"
+      ],
+      [
+       "33.4",
+       "x41-4"
+      ],
+      [
+       "33.5",
+       "x41-5"
+      ]
+     ],
+     "pol": 1
+    },
+    {
+     "t": "Behavioral health and suicide risk",
+     "links": [
+      [
+       "41.3",
+       "x49-3"
+      ],
+      [
+       "41.4",
+       "x49-4"
+      ]
+     ],
+     "pol": 1
+    },
+    {
+     "t": "Brain death criteria",
+     "links": [
+      [
+       "36.7",
+       "x44-7"
+      ],
+      [
+       "26.23",
+       "x26-23"
+      ],
+      [
+       "26.24",
+       "x26-24"
+      ]
+     ],
+     "pol": 1
+    },
+    {
+     "t": "Continuous bladder irrigation",
+     "links": [
+      [
+       "27.14",
+       "x27-14"
+      ],
+      [
+       "31.6",
+       "x31-6"
+      ]
+     ],
+     "note": "New: set-up steps, when to call, and stopping.",
+     "pol": 1
+    },
+    {
+     "t": "Difficult airway (laryngeal mask airway, King)",
+     "links": [
+      [
+       "25.8",
+       "x25-8"
+      ],
+      [
+       "53.6",
+       "xEM-6"
+      ]
+     ],
+     "pol": 1
+    },
+    {
+     "t": "Epidural infusion",
+     "links": [
+      [
+       "38.2",
+       "x46-2"
+      ],
+      [
+       "53.40",
+       "xEM-40"
+      ]
+     ],
+     "note": "New: teaching for the patient and family.",
+     "pol": 1
+    },
+    {
+     "t": "Esophagogastric tamponade tube",
+     "links": [
+      [
+       "27.10",
+       "x27-10"
+      ]
+     ],
+     "pol": 1
+    },
+    {
+     "t": "Intra-abdominal pressure",
+     "links": [
+      [
+       "37.3",
+       "x45-3"
+      ],
+      [
+       "27.12",
+       "x27-12"
+      ],
+      [
+       "27.13",
+       "x27-13"
+      ]
+     ],
+     "pol": 1
+    },
+    {
+     "t": "Intracranial pressure monitoring",
+     "links": [
+      [
+       "26.13",
+       "x26-13"
+      ],
+      [
+       "26.16",
+       "x26-16"
+      ],
+      [
+       "36.1",
+       "x44-1"
+      ]
+     ],
+     "pol": 1
+    },
+    {
+     "t": "Peripheral nerve stimulator",
+     "links": [
+      [
+       "25.30",
+       "x25-30"
+      ]
+     ],
+     "pol": 1
+    },
+    {
+     "t": "Post arterial access (FemoStop, TR Band)",
+     "links": [
+      [
+       "Section 15, Post-PCI",
+       "s15-h5"
+      ],
+      [
+       "22.57",
+       "x22-57"
+      ],
+      [
+       "34.6",
+       "x42-6"
+      ]
+     ],
+     "pol": 1
+    },
+    {
+     "t": "Prone therapy",
+     "links": [
+      [
+       "35.4",
+       "x43-4"
+      ],
+      [
+       "25.18",
+       "x25-18"
+      ]
+     ],
+     "note": "New: the turn step by step.",
+     "pol": 1
+    },
+    {
+     "t": "Temporary pacing",
+     "links": [
+      [
+       "33.6",
+       "x41-6"
+      ],
+      [
+       "33.5",
+       "x41-5"
+      ],
+      [
+       "22.3",
+       "x22-3"
+      ]
+     ],
+     "note": "New: what to find out before you need it.",
+     "pol": 1
+    },
+    {
+     "t": "Thrombolytic therapy",
+     "links": [
+      [
+       "36.6",
+       "x44-6"
+      ],
+      [
+       "26.11, stroke",
+       "x26-11"
+      ],
+      [
+       "53.25, STEMI",
+       "xEM-25"
+      ],
+      [
+       "22.48, pulmonary embolism",
+       "x22-48"
+      ]
+     ],
+     "pol": 1
+    }
+   ]
+  },
+  {
+   "h": "Practice behaviors",
+   "items": [
+    {
+     "t": "Clustered care",
+     "links": [
+      [
+       "Section 7, Time Management",
+       "s7-h2"
+      ]
+     ]
+    },
+    {
+     "t": "Urgent and emergent situations",
+     "links": [
+      [
+       "53.1",
+       "xEM-1"
+      ],
+      [
+       "Section 53",
+       "sEM"
+      ],
+      [
+       "Section 10",
+       "s10"
+      ]
+     ]
+    },
+    {
+     "t": "Age, cultural, and developmental care",
+     "links": [
+      [
+       "Section 15, Older Adults",
+       "x15-older"
+      ],
+      [
+       "42.6",
+       "xEOL-6"
+      ],
+      [
+       "45.2",
+       "x36-2"
+      ]
+     ]
+    },
+    {
+     "t": "Nursing judgment",
+     "links": [
+      [
+       "48.4",
+       "x39-4"
+      ],
+      [
+       "48.7",
+       "x39-7"
+      ],
+      [
+       "48.8",
+       "x39-8"
+      ],
+      [
+       "48.9",
+       "x39-9"
+      ]
+     ]
+    },
+    {
+     "t": "Quality and National Patient Safety Goals",
+     "links": [
+      [
+       "Section 14, Prevention Bundles",
+       "s14-h2"
+      ],
+      [
+       "Section 13",
+       "s13"
+      ]
+     ]
+    },
+    {
+     "t": "Adjusting the plan of care",
+     "links": [
+      [
+       "Section 11, Contingency Planning",
+       "x11-cont"
+      ],
+      [
+       "48.8",
+       "x39-8"
+      ]
+     ]
+    },
+    {
+     "t": "Lines, drains, and equipment data",
+     "links": [
+      [
+       "48.9",
+       "x39-9"
+      ],
+      [
+       "16.14",
+       "x16-14"
+      ],
+      [
+       "20.4",
+       "x20-4"
+      ],
+      [
+       "25.36",
+       "x25-36"
+      ],
+      [
+       "27.7",
+       "x27-7"
+      ],
+      [
+       "28.9",
+       "x28-9"
+      ],
+      [
+       "31.15",
+       "x31-15"
+      ]
+     ]
+    },
+    {
+     "t": "Evidence and resources",
+     "links": [
+      [
+       "44.3",
+       "xYRS-3"
+      ],
+      [
+       "Section 6",
+       "s6"
+      ]
+     ]
+    },
+    {
+     "t": "Service recovery",
+     "links": [
+      [
+       "32.4",
+       "x40-4"
+      ]
+     ]
+    },
+    {
+     "t": "Communicating with varied audiences",
+     "links": [
+      [
+       "Section 11, Essential Relationships",
+       "s11-h3"
+      ],
+      [
+       "Section 11, Email, Secure Chat, and Text",
+       "x11-msg"
+      ],
+      [
+       "42.6",
+       "xEOL-6"
+      ]
+     ],
+     "note": "New: email and text."
+    },
+    {
+     "t": "Conflict resolution (CUS, chain of command)",
+     "links": [
+      [
+       "Section 11, Scripts",
+       "x11-scripts"
+      ],
+      [
+       "Section 11, Escalation",
+       "s11-h2"
+      ]
+     ]
+    },
+    {
+     "t": "Teamwork",
+     "links": [
+      [
+       "32.4, Delegation",
+       "x40-4"
+      ],
+      [
+       "Section 11",
+       "s11"
+      ]
+     ]
+    },
+    {
+     "t": "SBAR",
+     "links": [
+      [
+       "Section 11, Calling a Provider",
+       "s11-h1"
+      ]
+     ]
+    },
+    {
+     "t": "Care and charting on time",
+     "links": [
+      [
+       "12.4",
+       "x12-4"
+      ],
+      [
+       "Section 7",
+       "s7"
+      ]
+     ]
+    },
+    {
+     "t": "Medication judgment (heparin, insulin)",
+     "links": [
+      [
+       "Section 19",
+       "s19-h1"
+      ],
+      [
+       "Section 18",
+       "s18"
+      ],
+      [
+       "49.6",
+       "x32-6"
+      ]
+     ]
+    },
+    {
+     "t": "Safety hazards and reporting",
+     "links": [
+      [
+       "43.5",
+       "xPRO-5"
+      ],
+      [
+       "43.3",
+       "xPRO-3"
+      ]
+     ],
+     "note": "New: what belongs in an event report and how to write one."
+    }
+   ]
+  }
+ ],
+ "ask_intro": "The app has no Reston answer for these. Ask your preceptor, charge nurse, or educator, then save the answer in My unit.",
+ "ask": [
+  "Temporary pacing: where are the pulse generator, its cables, and the spare battery kept?",
+  "Transcutaneous pacing: after capture, do we add 10 mA or set the output about 10% above threshold? Two Reston policies differ (33.5).",
+  "Epidural: which policy and order set do we use, who manages the epidural at night, and which handout do patients get?",
+  "Prone therapy: which checklist do we use, how many people turn the patient, and who holds the head?",
+  "Continuous bladder irrigation: where are the irrigation set and the 3 L bags, and who may irrigate by hand?",
+  "Safety reports: where do I open VigiLanz, and which form or category do I pick? No policy in this app shows the steps.",
+  "Messaging: what may we send in iMobile, and are texted orders allowed?"
+ ]
+}

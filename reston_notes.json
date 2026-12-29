@@ -1,0 +1,45 @@
+{
+ "x46-2": {
+  "after": "rpiv",
+  "items": [
+   "Pain Management Policy: reassess pain with an epidural or intrathecal infusion every hour for 24 hours, then every 4 hours. This is the pain check only; follow the order for sedation, breathing, sensory level, and motor checks.",
+   "I-TRACE policy: label epidural tubing, and trace it before and after care.",
+   "Heparin Infusion policy: it lists an epidural in place as a reason not to run the infusion. Call the provider and pharmacy before you start one.",
+   "<strong>Not in the app:</strong> a Reston epidural policy or order set. Ask who manages the epidural at night and which handout patients get."
+  ]
+ },
+ "x43-4": {
+  "items": [
+   "Mechanical Ventilation Guideline: consider proning when the P/F ratio is below 150 within the 12 hours after the ARDS protocol starts, and consider paralysis for a ratio below 150 or dyssynchrony.",
+   "The same guideline has the endotracheal tube resecured with tape for the prone position, per the “Retaping Endotracheal Tubes” policy. That policy is not in this app.",
+   "Nursing care on mechanical ventilation: prone positioning is started per physician order.",
+   "<strong>Not in the app:</strong> a Reston proning procedure or checklist. Ask who calls the turn, how many people come, and which sheets or lift you use."
+  ]
+ },
+ "x27-14": {
+  "items": [
+   "Urinary Catheter Protocol: bladder irrigation for gross hematuria is an accepted reason for a catheter. Trace the irrigation tubing (I-TRACE) to the right port, do perineal care every shift, and secure the catheter with a StatLock or leg strap.",
+   "<strong>Not in the app:</strong> Reston set-up steps for continuous irrigation. Ask where the irrigation set and the 3 L bags are kept, and who may irrigate by hand."
+  ]
+ },
+ "xPRO-5": {
+  "items": [
+   "VigiLanz: the Assessment/Reassessment Policy has the primary nurse enter a report for an adverse drug reaction, and the Behavioral Emergency Response Policy has one entered after a behavioral emergency, with the debriefing form.",
+   "Critical Tests and Values policy: an occurrence report is completed when the fail-safe plan is used.",
+   "<strong>Not in the app:</strong> the steps for opening and filing a report. Ask your preceptor to show you once, then write the steps in My unit."
+  ]
+ },
+ "x41-5": {
+  "items": [
+   "<strong>Two Reston policies differ on the output after capture.</strong> Transcutaneous Pacing (July 2024): raise the output until a QRS follows every spike, then add 10 mA. The Pacemaker policy (June 2025): follow the manufacturer, generally about 10% above threshold. With capture at 60 mA, that is 70 mA or 66 mA. Ask which one your unit follows.",
+   "Transcutaneous Pacing: confirm a femoral or carotid pulse that matches the paced rate. The Pacemaker policy asks for an extra battery and pulse generator to be available.",
+   "<strong>Not in the app:</strong> where the pulse generator, cables, and batteries are kept. Find them on a quiet shift."
+  ]
+ },
+ "x11-msg": {
+  "items": [
+   "Reston policies name iMobile for reaching physicians. Codes go to *99999, never to a message.",
+   "<strong>Not in the app:</strong> a Reston rule on what may be sent by email or text, or whether texted orders are allowed. Ask before you send patient information."
+  ]
+ }
+}

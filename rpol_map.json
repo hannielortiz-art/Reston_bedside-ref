@@ -1,5 +1,5 @@
 {
- "_note": "Book section id -> Reston policy ids. personal_build.py step 11 puts a 'Reston policy' box after the section's first Institutional Variation Alert, or at the end of the section when it has none. Curated by hand 12/05. 12/13 scans added 21 more. 12/15 scans added 8 more.",
+ "_note": "Book section id -> Reston policy ids. personal_build.py step 11 puts a 'Reston policy' box after the section's first Institutional Variation Alert, or at the end of the section when it has none. Curated by hand 12/05. 12/13 scans added 21 more. 12/15 scans added 8 more. 12/29: 38.2, 35.4, 27.14, 43.5, and 33.5 added (Stage 4 gaps).",
  "s7-h1": [
   "17476741"
  ],
@@ -448,5 +448,24 @@
  ],
  "xEM-46": [
   "21148712"
+ ],
+ "x46-2": [
+  "19649923",
+  "12571796"
+ ],
+ "x43-4": [
+  "19307893",
+  "12648816"
+ ],
+ "x27-14": [
+  "20076231"
+ ],
+ "xPRO-5": [
+  "21413936",
+  "21148712"
+ ],
+ "x41-5": [
+  "15981201",
+  "1531608"
  ]
 }
